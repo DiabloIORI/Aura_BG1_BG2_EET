@@ -5,7 +5,7 @@ See("L#1Verr")
 CombatCounter(0)
 !See([ENEMY])
 Global("C0AuraVerr1","GLOBAL",0)~ THEN BC0Aura C0AuraVerr1
-~嘿，嘿，维尔莎，我有件事想问你。~
+~嘿，嘿，维尔萨，我有件事想问你。~
 DO ~SetGlobal("C0AuraVerr1","GLOBAL",1)~
 == L#1VerrB ~最好是有意思的事。我不回答无聊的问题。~
 == BC0Aura ~你到底有多像猫？会自己舔毛？喝奶？玩毛线球？~

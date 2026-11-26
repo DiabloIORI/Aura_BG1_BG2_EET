@@ -2,7 +2,7 @@ CHAIN IF WEIGHT #-1 ~Global("C0AU01Telescope","C0AU01",1)~ THEN C0AU01TK telesco
 ~你*不会相信*，用这么大的望远镜能看多远。造它所需的材料很贵，可为了更清晰的视野，完全值得。~
 DO ~SetGlobal("C0AU01Telescope","C0AU01",2)~
 END
-+ ~Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~比奇迹之殿那台强多了。~ + telescope.1
++ ~Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~比玄奇大厅那台强多了。~ + telescope.1
 ++ ~我能看看吗？~ + telescope.2
 ++ ~我不动它。免得，呃，把上面的抛光弄坏。~ EXIT
 
@@ -38,12 +38,12 @@ DO ~SetGlobal("C0AU01Desk","C0AU01",2)~
 EXIT
 
 CHAIN IF WEIGHT #-1 ~Global("C0AU01Shelf","C0AU01",1)~ THEN C0AU01TK shelf
-~你喜欢那味道吗，<CHARNAME>？那是那边烧着的香。前些时候我在沃金长廊从一个寿人商人那儿买的。我觉得它能安神。~
+~你喜欢那味道吗，<CHARNAME>？那是那边烧着的香。前些时候我在渥金商场从一个寿人商人那儿买的。我觉得它能安神。~
 DO ~SetGlobal("C0AU01Shelf","C0AU01",2)~
 EXIT
 
 CHAIN IF WEIGHT #-1 ~Global("C0AU01Contraption","C0AU01",1)~ THEN C0AU01TK resonator
-~这是詹森牌通灵共振器。这名字不是我编的……你大概也猜得到。~
+~这是姚森牌通灵共振器。这名字不是我编的……你大概也猜得到。~
 DO ~SetGlobal("C0AU01Contraption","C0AU01",2)~
 END
 ++ ~它有什么用？~ + resonator.1
@@ -69,5 +69,5 @@ CHAIN C0AU01TK portal.1
 == C0AU01TK IF ~IsValidForPartyDialog("JAN")~ THEN ~詹，你当初到底为什么造这个？看样子你造到一半就放弃了。~
 == JANJ IF ~IsValidForPartyDialog("JAN")~ THEN ~啊，这可是个又长又不幸的故事。你看，我们家萝卜生意兴旺得很，自家那点收成的地方根本不够用了。自然，我断定最简单的解决办法就是造一道跨次元传送门，通往传说中那个蔬菜丰收之界，好扩大我们的生意。可惜，我试着给传送门供能时，蒙面法师会听说了我的计划，把我那块……呃，通过不太合法的手续弄来的传送水晶没收了。不止如此，他们还顺手加了一笔重罚。他们真是太无礼了。~
 == C0AU01TK IF ~IsValidForPartyDialog("JAN")~ THEN ~所以，你是想开一个位面口袋，建个萝卜农场。*叹气* 我大概该料到。~
-== C0AU01TK ~总之，它现在实在不太有用。说到造魔法传送门，我并不特别在行，就算在行，它也缺个能源。可惜，我本来真想把它调好，送我回兰坦探一次亲。~
+== C0AU01TK ~总之，它现在实在不太有用。说到造魔法传送门，我并不特别在行，就算在行，它也缺个能源。可惜，我本来真想把它调好，送我回兰檀探一次亲。~
 EXIT

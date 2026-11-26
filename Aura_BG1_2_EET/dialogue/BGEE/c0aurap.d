@@ -31,7 +31,7 @@ IF ~~ DO ~EscapeArea() ActionOverride("C0AUIN3",EscapeArea())~ EXIT
 END
 
 IF ~!Dead("C0Saito") Global("%KICKED_OUT%","LOCALS",0)~ THEN BEGIN kicked.1
-SAY ~哦，拜托，真的？一个姑娘家独自能做什么？好吧，你要是改主意……我就回友善之臂旅店。宾利叔叔要是有空房，会免费租给我。~
+SAY ~哦，拜托，真的？一个姑娘家独自能做什么？好吧，你要是改主意……我就回友善之臂旅店。班特力叔叔要是有空房，会免费租给我。~
 ++ ~那就走吧。我再需要你时，会去那儿找你。~ + kicked.2
 ++ ~先待在这儿吧。我回来接你。~ + kicked.0
 ++ ~其实，我改主意了。~ + kicked.3

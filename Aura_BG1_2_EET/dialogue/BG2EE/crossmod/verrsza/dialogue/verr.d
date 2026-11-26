@@ -6,7 +6,7 @@ Range("L#2VERR",15)
 !StateCheck("L#2VERR",CD_STATE_NOTVALID)
 !StateCheck("C0Aura",CD_STATE_NOTVALID)
 Global("C0AuraL#2Verr1","GLOBAL",0)~ THEN BC0AURA2 C0AuraVerr1
-~维尔莎，来块饼干吗？~ [C0BLANK]
+~维尔萨，来块饼干吗？~ [C0BLANK]
 DO ~SetGlobal("C0AuraL#2Verr1","GLOBAL",1)~
 == L#2VERRB ~我对你那些掉渣、甜得发腻的点心没兴趣，不。~
 == BC0AURA2 ~那是你的损失。不过你那口牙大概也咬不动，对吧？~

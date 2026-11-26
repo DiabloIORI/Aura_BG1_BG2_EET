@@ -24,7 +24,7 @@ I_C_T L#NDMAI 62 C0AuraL#NDMAI62
 END
 
 INTERJECT L#NDNIB 0 C0AuraL#NDNIB0
-== C0AURA2J IF ~IsValidForPartyDialog("C0Aura") Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~尼布？查尔斯顿·尼布！剑湾的那位史学家？我上个月读过你研究资料的出版物！~
+== C0AURA2J IF ~IsValidForPartyDialog("C0Aura") Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~尼伯？查尔斯顿·尼伯！剑湾的那位史学家？我上个月读过你研究资料的出版物！~
 EXTERN L#NDNIB 1
 
 I_C_T2 L#NDNIB 14 C0AuraL#NDNIB14

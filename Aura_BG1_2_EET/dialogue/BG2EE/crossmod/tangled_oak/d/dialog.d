@@ -26,7 +26,7 @@ CHAIN C0AURA2J tangledoak-2
 EXTERN C0AURA2J tangledoak-5
 
 CHAIN C0AURA2J tangledoak-3
-~哦，对。颜色和构造当然完全不一样，可安科里尔一向以捕鱼和种茶的文化自豪。只是你会见到比这里多得多的人，因为它也是兰坦的贸易中心。~
+~哦，对。颜色和构造当然完全不一样，可安科里尔一向以捕鱼和种茶的文化自豪。只是你会见到比这里多得多的人，因为它也是兰檀的贸易中心。~
 EXTERN C0AURA2J tangledoak-5
 
 CHAIN C0AURA2J tangledoak-4

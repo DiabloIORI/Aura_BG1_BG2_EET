@@ -8,31 +8,31 @@ IF
 	Switch("C02AuraBaeloth1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Baeloth",~Your pesky perkiness is a perplexity to my pontiferous personage, gnome. I would prefer if you pleased to pause.~)
+	DisplayStringHead("Baeloth",~你那恼人的活泼劲儿，真叫本座这位庄重之士百思不解，侏儒。能否请你发发善心，稍稍消停片刻？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~"Pontiferous"? That's not a word, you know.~)
+	DisplayStringHead("C0Aura",~“庄重之士”？根本没这个词，你知道吧。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Baeloth",~I should imagine an inferior intellect to be ignorant of the intricacies of my idiolect. Perhaps you are envious?~)
+	DisplayStringHead("Baeloth",~我想，智力低下的人自然不懂我这独特措辞的精妙之处。莫非你是在嫉妒？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Me? No way, I'd lose way too much brain space trying to think of ways to compose my words like you. You must have way too much time on your hands.~)
+	DisplayStringHead("C0Aura",~我？才不会。要像你这样遣词造句，我得浪费多少脑细胞啊。你一定是闲得发慌了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Baeloth",~Er, perhaps. It HAS been ever so dull since my reign over the Black Pits was cheated from me...~)
+	DisplayStringHead("Baeloth",~呃，也许吧。自从我在死斗黑坑的统治被人用诡计夺走后，日子实在无聊透顶……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~Oh! You actually broke character! I was wondering when it'd happen.~)
+	DisplayStringHead("C0Aura",~哦！你终于不端着了！我还一直纳闷你什么时候会露馅呢。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("Baeloth",~Don't get used to it, you impudent little imp.~)
+	DisplayStringHead("Baeloth",~别习惯成这样，你这可恶的小鬼。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraBaeloth1","MYAREA",-1)
 END
@@ -47,23 +47,23 @@ IF
 	Switch("C02AuraCorwin1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Corwin",~I'm surprised you're this committed to keeping up with us. This isn't your fight.~)
+	DisplayStringHead("Corwin",~没想到你这么坚持要跟上我们。这本不是你的战斗。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~You were kind enough to let me stay under the Flaming Fist's protection, captain. I'm just doing my part.~)
+	DisplayStringHead("C0Aura",~队长，你好心让我留在焰拳的庇护之下，我只是尽自己的一份力。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Corwin",~I never meant to demand anything in exchange for your safety. It's part of the Fist's duty to protect others.~)
+	DisplayStringHead("Corwin",~我从没想过要用你的安全换取任何报答。保护他人本就是焰拳的职责。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~And I appreciate it. But my conscience tells me that I should repay my debts.~)
+	DisplayStringHead("C0Aura",~我很感激。但我的良心告诉我，欠下的人情就该偿还。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Corwin",~Then you have a strong conscience. I can respect that.~)
+	DisplayStringHead("Corwin",~那你有一颗坚定的良心。我尊重这一点。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin1","MYAREA",-1)
 END
@@ -76,19 +76,19 @@ IF
 	Switch("C02AuraCorwin2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~I think you're one of the best archers I've ever seen, captain Corwin.~)
+	DisplayStringHead("C0Aura",~科温队长，我觉得你是我见过的最出色的弓箭手之一。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Corwin",~Thank you. I've worked hard to become as skilled as I am right now.~)
+	DisplayStringHead("Corwin",~谢谢。为了练到今天这个水平，我付出了很多努力。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~Could you... maybe give me some tips, when we have more time? Just watching you has inspired me to try and improve.~)
+	DisplayStringHead("C0Aura",~等我们有了更多时间，你能不能……给我指点一二？光是看着你，就让我想努力进步了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Corwin",~I'd be happy to. Next time we rest, I'll set up some training targets. We'll train for as long as you'd like.~)
+	DisplayStringHead("Corwin",~我很乐意。下次休息时，我会摆些训练靶。你想练多久，我们就练多久。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraCorwin2","MYAREA",-1)
 END
@@ -103,23 +103,23 @@ IF
 	Switch("C02AuraDorn1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Dorn",~You are more tenacious than I imagined.~)
+	DisplayStringHead("Dorn",~你比我想象中更顽强。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I— I'm not sure what you mean by that.~)
+	DisplayStringHead("C0Aura",~我——我不太明白你这话是什么意思。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Dorn",~For one so lacking in strength and strength of will, surviving so long as you have is notable.~)
+	DisplayStringHead("Dorn",~一个既缺乏力量、意志又如此薄弱的人，竟能像你一样活这么久，确实值得注意。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~That's because I don't actively seek conflict. I'm not like you.~)
+	DisplayStringHead("C0Aura",~那是因为我不会主动寻求冲突。我和你不一样。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Dorn",~No. But if you were, you may even have my respect.~)
+	DisplayStringHead("Dorn",~确实。但若你像我一样，或许还能赢得我的尊重。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn1","MYAREA",-1)
 END
@@ -132,23 +132,23 @@ IF
 	Switch("C02AuraDorn2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~Aren't you ever afraid of retribution, Dorn?~)
+	DisplayStringHead("C0Aura",~多恩，你从来都不怕报应吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Dorn",~Many have tried to enact retribution upon me. None have succeeded.~)
+	DisplayStringHead("Dorn",~许多人曾试图让我遭受报应。没有一个成功。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~But... evil begets evil. You'll never be free of the cycle. Someone will always be after you for what you've done.~)
+	DisplayStringHead("C0Aura",~可是……恶会滋生恶。你永远摆脱不了这个循环。总会有人因为你的所作所为追杀你。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Dorn",~Then I will slay every fool that comes, until there are none left. It is just that simple.~)
+	DisplayStringHead("Dorn",~那我就把每一个来犯的蠢货都杀光，直到一个不剩。就这么简单。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~If that's true, then I guess you'll never have peace. That's a sad thought.~)
+	DisplayStringHead("C0Aura",~如果真是这样，我想你永远也得不到安宁了。想想真可悲。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDorn2","MYAREA",-1)
 END
@@ -163,19 +163,19 @@ IF
 	Switch("C02AuraDynaheir1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Dynaheir",~Thou'rt an exemplary member of thy kin, Aura.~)
+	DisplayStringHead("Dynaheir",~奥拉，你堪称同族中的典范。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I— thank you, miss Dynaheir, but I wouldn't go so far as to say that.~)
+	DisplayStringHead("C0Aura",~我——谢谢你，戴娜黑女士，但我不敢当这样的称赞。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Dynaheir",~'Tis not of thy ingenuity that I speak. 'Tis of compassion. Thou worketh with thy morals in hand at all times.~)
+	DisplayStringHead("Dynaheir",~我说的不是你的才智，而是你的仁心。你行事始终恪守自己的道德准则。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~That's very kind of you. It's reassuring to know that I can work towards a better future without going too far.~)
+	DisplayStringHead("C0Aura",~你这么说真是太好了。知道自己可以朝着更好的未来努力，又不至于走得太远，让我很安心。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir1","MYAREA",-1)
 END
@@ -188,19 +188,19 @@ IF
 	Switch("C02AuraDynaheir2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Dynaheir",~Smokepowder is a truly dangerous weapon.~)
+	DisplayStringHead("Dynaheir",~烟粉确实是一种危险的武器。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Yes. it is.~)
+	DisplayStringHead("C0Aura",~是的，确实如此。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Dynaheir",~Perhaps 'tis our fortune that Lantan is not a warlike nation. Were the knowledge of its creation fall into the wrong hands...~)
+	DisplayStringHead("Dynaheir",~兰檀不是一个好战的国家，或许这是我们的幸运。若是制造烟粉的知识落入恶人之手……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~It won't. We know all too well what would happen. I'd defend the secret with my life— any of us would.~)
+	DisplayStringHead("C0Aura",~不会的。我们太清楚那会造成什么后果了。我会用生命守护这个秘密——我们任何人都会。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDynaheir2","MYAREA",-1)
 END
@@ -215,23 +215,23 @@ IF
 	Switch("C02AuraEdwin1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Edwin",~Your clothing have a certain youthful appeal, gnome. But if you wished to appear respectable, red would be a far more prudent choice.~)
+	DisplayStringHead("Edwin",~你的衣着倒是有几分青春的魅力，侏儒。但若你想显得体面些，红色才是更明智的选择。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I tried wearing red for a while. It's pretty cute, but I need to wear paler colors, so I can notice in case I splash something dangerous on myself.~)
+	DisplayStringHead("C0Aura",~我穿过一阵子红色。是挺可爱的，但我得穿更浅淡的颜色，这样万一溅上什么危险的东西，我能及时发现。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Edwin",~Hmph. Such precautions would be redundant with the right magical enchantments. A pity your skill in the arcane is rudimentary at best.~)
+	DisplayStringHead("Edwin",~哼。只要有合适的魔法附魔，这种预防措施根本多余。可惜你的奥术造诣最多也只能算粗浅。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Maybe you could teach me?~)
+	DisplayStringHead("C0Aura",~也许你可以教教我？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Edwin",~Me? What a ridiculous proposition. I teach no one of what I know. (after all, I cannot have any competitors surpassing my skill...)~)
+	DisplayStringHead("Edwin",~我？这提议真是荒唐。我绝不把自己的知识传授给任何人。（毕竟，我绝不能让任何竞争者超越我的本领……）~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin1","MYAREA",-1)
 END
@@ -244,23 +244,23 @@ IF
 	Switch("C02AuraEdwin2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Edwin",~You. Have you been stealing notes from my spellbook? Do not try and lie to me.~)
+	DisplayStringHead("Edwin",~你。你是不是一直在偷抄我法术书里的笔记？别想对我撒谎。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Huh, stealing? I thought you didn't mind me looking over your shoulder while you were memorizing. Your spellbook's very well organized, by the way.~)
+	DisplayStringHead("C0Aura",~啊，偷抄？我以为你不介意我在你记忆法术时从旁边看呢。顺便说一句，你的法术书整理得真好。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Edwin",~So you admit it! Hmm... I will interpret this as a sign of attempting to emulate in my spellweaving magnificence, but I expect to be well recompensated for my generosity.~)
+	DisplayStringHead("Edwin",~所以你承认了！嗯……我就把这当作你想效仿我辉煌织法技艺的表现吧，但我的慷慨必须得到丰厚报偿。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~I'll trade you one half of my share of custard tarts if you let me take a glance at page five, row eleven...~)
+	DisplayStringHead("C0Aura",~只要你让我看一眼第五页、第十一列……我就把我那份奶黄挞分你一半……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Edwin",~Done. You may have exactly three minutes. And I will be counting.~)
+	DisplayStringHead("Edwin",~成交。你只有整整三分钟。我会计时。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraEdwin2","MYAREA",-1)
 END
@@ -275,31 +275,31 @@ IF
 	Switch("C02AuraGlint1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Glint",~Say, Aura... are you, by any chance, related to the Mideveningwalkers?~)
+	DisplayStringHead("Glint",~我说，奥拉……你不会正巧和暮行家族有亲戚关系吧？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Huh? Yes, my mother's of the Mideveningwalker family. However did you know?~)
+	DisplayStringHead("C0Aura",~啊？是啊，我母亲就出身暮行家族。你究竟是怎么知道的？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Glint",~Have I mentioned that I have relatives in Waterdeep? One of my cousin-in-laws from Lantan has that name. You both have the same nose.~)
+	DisplayStringHead("Glint",~我提过我在深水城有亲戚吗？我有个来自兰檀的姻亲表亲就姓这个姓。你们俩的鼻子一模一样。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Yeah, most Mideveningwalker children are born with smaller noses. We get teased for it a lot. "Ooh, here comes the pixie, here comes the button nose... et cetera."~)
+	DisplayStringHead("C0Aura",~是啊，大多数暮行家的孩子天生鼻子都比较小。我们常因此被人取笑。“哦，小不点来了，纽扣鼻子来了……诸如此类。”~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Glint",~"Button nose?" Why, that's just cruel.~)
+	DisplayStringHead("Glint",~“纽扣鼻子”？哎呀，这也太刻薄了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~I know, right? Always hated it. Anyways, what does your cousin-in-law - technically, my cousin too - do, anyway?~)
+	DisplayStringHead("C0Aura",~就是说啊，我一直讨厌这个外号。话说回来，你那位姻亲表亲——严格来说也是我表亲——究竟是做什么的？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("Glint",~She makes fireworks. The Waterdhavian upper class loves them. When this is over, I should take you along to visit her. I'm sure you'll get along splendidly.~)
+	DisplayStringHead("Glint",~她做烟花。深水城的上流社会可喜欢了。等这一切结束，我该带你一起去看看她。你们肯定相处得很好。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint1","MYAREA",-1)
 END
@@ -312,39 +312,39 @@ IF
 	Switch("C02AuraGlint2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Glint",~I think I saw a hot air balloon flying over my home once. That wasn't you, was it?~)
+	DisplayStringHead("Glint",~我想我曾看见一只热气球从我家上空飞过。那不是你吧？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Nah, it couldn't have been. I've never flown a balloon outside of Lantan before. Too dangerous.~)
+	DisplayStringHead("C0Aura",~不，不可能。我以前从没在兰檀以外驾驶过热气球。太危险了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Glint",~Hmm. I must say, I was stunned by all the vibrant colors on that magnificent thing.~)
+	DisplayStringHead("Glint",~嗯。不得不说，那华丽玩意儿上鲜艳的色彩真让我看呆了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraGlint2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Glint",~Well, at least BEFORE it crashed into the Ducal Palace and burst into flames. I must say, I've never saw the Flaming Fist more angry in my life.~)
+	DisplayStringHead("Glint",~嗯，至少是在它撞上公爵官邸、燃起大火之前。不得不说，我这辈子还没见过焰拳那么生气。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Glint",~Whoever it was survived though, that much I heard.~)
+	DisplayStringHead("Glint",~不过我听说，不管是谁驾驶的，那人活了下来。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~See? Dangerous. Clearly whoever was piloting the thing didn't take the right precautions.~)
+	DisplayStringHead("C0Aura",~看吧？很危险。显然，驾驶那东西的人没有采取正确的预防措施。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Aura",~Wind speed, altitude, fuel quantity, and so on. Get one thing wrong, and you'll end up like that poor fellow.~)
+	DisplayStringHead("C0Aura",~风速、高度、燃料量，等等。只要弄错一项，你就会落得和那个可怜家伙一样的下场。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("Glint",~You're probably right. Still, I wish I could've rode on one of those. Without the crashing, of course.~)
+	DisplayStringHead("Glint",~你说得可能对。不过，我还是想坐坐那种东西。当然，不要坠毁。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("Glint",~Actually, even with the crashing, I'd do it. I've healed broken bones before.~)
+	DisplayStringHead("Glint",~其实，就算会坠毁，我也想试。我以前可是治好过断骨的。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint2","MYAREA",-1)
 END
@@ -357,27 +357,27 @@ IF
 	Switch("C02AuraGlint3","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~Hey, Glint. Is it a family tradition of yours to dye your hair too?~)
+	DisplayStringHead("C0Aura",~嘿，格林特。染头发也是你们家的传统吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Glint",~Well... no, not really. At least, it's not part of any tradition that I know of. I just felt like doing it one day. Blue hair! What an idea! And that was that.~)
+	DisplayStringHead("Glint",~嗯……不，不算是。至少据我所知，这不是什么传统。我只是有一天突然想染。蓝头发！多棒的主意！然后就这么染了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~It's kind of funny. My little brother - he's adorable, by the way - he chose to dye his hair blue too.~)
+	DisplayStringHead("C0Aura",~真巧。我弟弟——他特别可爱——也选择把头发染成蓝色。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Almost the same color as yours. Although you're a lot older than him. Probably me, too.~)
+	DisplayStringHead("C0Aura",~几乎和你的颜色一样。不过你比他年长不少。大概也比我年长。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Glint",~Wait, are you meaning to imply that I'm old? I'll have you know I'm at the prime of my life, Aura!~)
+	DisplayStringHead("Glint",~等等，你是在暗示我老吗？我告诉你，我正处在人生的黄金时期，奥拉！~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~Hee hee. Sorry, Glint. I had to say it.~)
+	DisplayStringHead("C0Aura",~嘿嘿。抱歉，格林特。我忍不住想说。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraGlint3","MYAREA",-1)
 END
@@ -402,31 +402,31 @@ IF
 	Switch("C02AuraJaheira1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Jaheira",~You should let that kitten out more frequently, Aura. It is not healthy for him to be kept in your bag for so long at a time.~)
+	DisplayStringHead("Jaheira",~你该多让那只小猫出来活动，奥拉。一直把它关在你的包里，对它的健康没好处。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I know, but... I'm scared I'll lose him in case we end up attacked or something. Besides, he likes it in there.~)
+	DisplayStringHead("C0Aura",~我知道，可是……我怕万一遇到袭击什么的，会把它弄丢。而且，它喜欢待在里面。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Jaheira",~Cats are intelligent animals. They know danger and where to hide to avoid it. Keeping him contained will only stunt his growth.~)
+	DisplayStringHead("Jaheira",~猫是很聪明的动物。它们知道什么是危险，也知道该躲到哪里去。一直把它关着只会妨碍它成长。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Okay, Jaheira. I suppose you do know best.~)
+	DisplayStringHead("C0Aura",~好吧，贾希拉。我想你最懂这些。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Hey, could you share a few tips on giving Koko-chan a better diet? I've been feeding him dried meat mostly, since he won't eat anything else...~)
+	DisplayStringHead("C0Aura",~嘿，你能教我怎样让可可酱吃得更健康吗？我主要一直喂它肉干，因为它别的东西都不肯吃……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("Jaheira",~Meat is fine, but you should give him opportunities to hunt.~)
+	DisplayStringHead("Jaheira",~肉可以，但你也该给它一些捕猎的机会。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("Jaheira",~Also, allow him to eat some grass occasionally, as it helps with digestion, and remember to give plenty of water. I will teach you more when we have time.~)
+	DisplayStringHead("Jaheira",~另外，偶尔让它吃点草，有助于消化，还要记得给它充足的水。等有时间，我再教你更多。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira1","MYAREA",-1)
 END
@@ -439,23 +439,23 @@ IF
 	Switch("C02AuraJaheira2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Jaheira",~Perhaps you should keep both eyes on the road, instead of alternating between it and your notes, Aura. This place is not a safe one.~)
+	DisplayStringHead("Jaheira",~奥拉，也许你该把双眼都放在路上，而不是一会儿看路、一会儿看笔记。这里可不安全。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Ugh. Sorry, I've just been so behind schedule with my designs... there's never enough time, whether I'm at the camp or with the group.~)
+	DisplayStringHead("C0Aura",~唉。抱歉，我的设计进度落后太多了……无论待在营地还是跟着队伍，时间总是不够。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Jaheira",~I think you should be more concerned with what would happen should you be caught off guard. Worse, what would happen should your designs fall into the wrong hands.~)
+	DisplayStringHead("Jaheira",~我觉得你更该担心措手不及会发生什么。更糟的是，你的设计若落入恶人之手，又会怎样。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~*sigh* You have a point. No more multitasking for me, then.~)
+	DisplayStringHead("C0Aura",~*叹气* 你说得有道理。那我以后不再一心多用了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Jaheira",~Very good.~)
+	DisplayStringHead("Jaheira",~很好。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraJaheira2","MYAREA",-1)
 END
@@ -470,23 +470,23 @@ IF
 	Switch("C02AuraKhalid1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Khalid",~I h-heard that you joined <CHARNAME> for p-protection from the crusade, Aura. Is that t-true?~)
+	DisplayStringHead("Khalid",~我、我听说你加入<CHARNAME>的队伍，是为了躲避十字军的追、追捕，奥拉。是、是真的吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Yeah, that's true. I was avoiding crusaders all the way while travelling to the north, up until I met <CHARNAME>.~)
+	DisplayStringHead("C0Aura",~是啊，是真的。一路往北旅行时，我始终在躲避十字军，直到遇见<CHARNAME>。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Khalid",~It's a g-good thing the crusade d-didn't take you. If they had your technology, B-bridgefort would have fallen l-long before <CHARNAME> arrived.~)
+	DisplayStringHead("Khalid",~幸、幸好十字军没有抓走你。如果他们得到你的技术，桥、桥头堡早、早在<CHARNAME>到来前就陷落了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~That's a dreadful thought... I'm glad we've ended up on the same side.~)
+	DisplayStringHead("C0Aura",~这想法太可怕了……幸好我们最后站在了同一边。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Khalid",~A-as am I.~)
+	DisplayStringHead("Khalid",~我、我也这么觉得。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid1","MYAREA",-1)
 END
@@ -499,23 +499,23 @@ IF
 	Switch("C02AuraKhalid2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~When was the last time you and Jaheira had some quiet private time?~)
+	DisplayStringHead("C0Aura",~你和贾希拉上一次安安静静地独处是什么时候？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Khalid",~Oh, l-last time was... actually, I c-can't remember. It has been so long.~)
+	DisplayStringHead("Khalid",~哦，上、上次是……其实，我、我记不清了。已经太久了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~I think it's a pity you can't share some time together in peace together. You two work too hard, and that's coming from me.~)
+	DisplayStringHead("C0Aura",~我觉得你们没法一起平静地度过一段时光，实在很遗憾。你们俩工作得太辛苦了——连我都这么说。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Khalid",~The d-duties of a Harper are never fully c-complete, I fear...~)
+	DisplayStringHead("Khalid",~恐、恐怕竖琴手的职责永远也做、做不完……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Khalid",~Though, I would like s-some peace and quiet... p-perhaps such an opportunity will come after the c-crusade is stopped.~)
+	DisplayStringHead("Khalid",~不过，我也想享、享受一点安宁……也、也许等十、十字军被阻止后，就会有这样的机会。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraKhalid2","MYAREA",-1)
 END
@@ -540,23 +540,23 @@ IF
 	Switch("C02AuraMkhiin1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Mkhiin",~Goblins didn't keep cats at pets. Too messy. Also, smarter than them. Can't have that.~)
+	DisplayStringHead("Mkhiin",~地精不养猫当宠物。太邋遢。还比它们聪明。不能容忍。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Umm... you don't have a problem with them, though, right?~)
+	DisplayStringHead("C0Aura",~嗯……不过你不讨厌它们，对吧？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Mkhiin",~Haven't thought about it. They don't taste good, though.~)
+	DisplayStringHead("Mkhiin",~没想过。反正它们不好吃。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~I— oh, ugh. I wish I hadn't heard that.~)
+	DisplayStringHead("C0Aura",~我——哦，恶。我真希望没听过这话。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Mkhiin",~At least now you'll never try eating 'em yourself. No need to thank me.~)
+	DisplayStringHead("Mkhiin",~至少现在你自己也不会想吃它们了。不用谢我。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin1","MYAREA",-1)
 END
@@ -569,31 +569,31 @@ IF
 	Switch("C02AuraMkhiin2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Mkhiin",~So, you been in there long? Can't be comfortable.~)
+	DisplayStringHead("Mkhiin",~那么，你在里面待很久了吧？肯定不舒服。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I— I beg your pardon?~)
+	DisplayStringHead("C0Aura",~我——你说什么？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Mkhiin",~Not you. The thing inside of that stone you're wearing. Don't you know?~)
+	DisplayStringHead("Mkhiin",~不是说你。是你戴着的那块石头里面的东西。你不知道吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~You're talking about my magatama? Are you... trying to tell me there's a spirit in there?~)
+	DisplayStringHead("C0Aura",~你说的是我的勾玉？你是……想告诉我里面有灵体吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Mkhiin",~Maybe spirit. Maybe god. I don't know, never seen anything like it.~)
+	DisplayStringHead("Mkhiin",~也许是灵体。也许是神。我不知道，从没见过这样的东西。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~I... I see. I had no idea. What has it told you?~)
+	DisplayStringHead("C0Aura",~我……明白了。我完全不知道。它对你说了什么？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("Mkhiin",~Dunno. It doesn't answer my questions. That's fine. Can't understand its language anyway.~)
+	DisplayStringHead("Mkhiin",~不知道。它不回答我的问题。没关系。反正我也听不懂它的语言。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMkhiin2","MYAREA",-1)
 END
@@ -618,23 +618,23 @@ IF
 	Switch("C02AuraMinsc1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~Hey, Minsc...~)
+	DisplayStringHead("C0Aura",~嘿，明斯克……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Minsc",~No, Aura! Come no closer!~)
+	DisplayStringHead("Minsc",~不，奥拉！别再靠近了！~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~*meow*~ [FAMCAT01])
+	DisplayStringHead("C0Aura",~*喵*~ [FAMCAT01])
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Minsc",~Remain calm, Boo! Minsc is sure the nice kitty has no wish to hurt you... though Minsc does not like the look in his eyes...~)
+	DisplayStringHead("Minsc",~冷静，布布！明斯克相信这只乖猫咪不想伤害你……不过明斯克不喜欢它眼神里的表情……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Uh, never mind, Minsc. I'll save what I wanted to say for later...~)
+	DisplayStringHead("C0Aura",~呃，没事，明斯克。我想说的话还是留到以后吧……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc1","MYAREA",-1)
 END
@@ -647,31 +647,31 @@ IF
 	Switch("C02AuraMinsc2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~You know, Minsc, I don't think I've ever heard of a miniature giant space hamster before. And I've researched a lot.~)
+	DisplayStringHead("C0Aura",~你知道吗，明斯克，我以前从没听说过迷你巨型太空仓鼠。我可是查过很多资料的。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Minsc",~*squeak*~ [GAM_48])
+	DisplayStringHead("Minsc",~*吱*~ [GAM_48])
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Minsc",~Boo says his kind are not of this world. Miniature giant space hamsters belong... well, in space, of course!~)
+	DisplayStringHead("Minsc",~布布说它的种族不属于这个世界。迷你巨型太空仓鼠属于……嗯，当然属于太空！~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Space, as in, the stars, I assume? I've studied that too.~) 
+	DisplayStringHead("C0Aura",~你说的太空，是指群星之间吧？这个我也研究过。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~But then again, I don't think many scholars have travelled to the stars themselves... I'm not even sure if it's possible.~)
+	DisplayStringHead("C0Aura",~不过话说回来，我觉得亲自去过群星的学者应该不多……我甚至不确定那是否可能。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("Minsc",~Minsc thinks it is possible. But even Boo does not remember how he came here. If he did, he would be happy to help.~)
+	DisplayStringHead("Minsc",~明斯克认为有可能。但连布布也不记得自己是怎么来到这里的。如果它记得，一定很乐意帮忙。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Aura",~Tell you what, Minsc, if I ever find a way to travel to space, I'll keep my eyes open for a space hamster. Who knows? It could happen one day.~)
+	DisplayStringHead("C0Aura",~这样吧，明斯克，要是我哪天找到前往太空的方法，我会留意太空仓鼠的。谁知道呢？也许真会有那么一天。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraMinsc2","MYAREA",-1)
 END
@@ -696,23 +696,23 @@ IF
 	Switch("C02AuraNeera1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Neera",~Oh, what a cute little kitty! Can I pet him?~)
+	DisplayStringHead("Neera",~哦，多可爱的小猫咪！我能摸摸它吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Sure, go ahead. I don't think he'll scratch... will you, Koko-chan?~)
+	DisplayStringHead("C0Aura",~当然，摸吧。我想它不会抓人……对吧，可可酱？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Neera",~Naw, just listen to him purr...~)
+	DisplayStringHead("Neera",~不会啦，听听它的呼噜声……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~*meow*~ [CAT01])
+	DisplayStringHead("C0Aura",~*喵*~ [CAT01])
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Neera",~I love cats, but I don't dare stay near them too long. Last time, I turned one of the poor things green.~)
+	DisplayStringHead("Neera",~我喜欢猫，但不敢在它们身边待太久。上次我就把一只可怜的小猫变绿了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera1","MYAREA",-1)
 END
@@ -725,23 +725,23 @@ IF
 	Switch("C02AuraNeera2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Neera",~Candied figs. Lemon tarts. Chocolate chip cookies.~)
+	DisplayStringHead("Neera",~蜜饯无花果。柠檬挞。巧克力豆饼干。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Chocolate cake. Cheesecake. Red bean mochi...~)
+	DisplayStringHead("C0Aura",~巧克力蛋糕。芝士蛋糕。红豆麻薯……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Neera",~What's that?~)
+	DisplayStringHead("Neera",~那是什么？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~It's a sort of Kozakuran sweet. A sticky rice cake filled with sweet red bean paste. It's delicious.~)
+	DisplayStringHead("C0Aura",~那是一种山樱国甜点。用甜红豆沙做馅的糯米糕。可好吃了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Neera",~Ooh, now you're making my mouth water. Stop that, I need to use this mouth to cast spells...~)
+	DisplayStringHead("Neera",~哦，你说得我口水都要流出来了。别说了，我还得用这张嘴施法呢……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraNeera2","MYAREA",-1)
 END
@@ -756,39 +756,39 @@ IF
 	Switch("C02AuraRasaad1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~Hey, Rasaad. Care for a donut?~)
+	DisplayStringHead("C0Aura",~嘿，拉萨德。要来块甜甜圈吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Rasaad",~A... donut?~)
+	DisplayStringHead("Rasaad",~甜……甜甜圈？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~It's a sort of sweet pastry. You've been running about and fighting all day, you must be hungry. Would you like a few?~)
+	DisplayStringHead("C0Aura",~那是一种甜糕点。你整天奔波战斗，一定饿了。要不要来几块？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Rasaad",~I admit I am feeling rather peckish. Thank you, Aura. Is there anything I can do in return?~)
+	DisplayStringHead("Rasaad",~我承认，我确实有点饿了。谢谢你，奥拉。我能为你做点什么作为回报吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~You don't need to do anything. I'm happy to help out.~)
+	DisplayStringHead("C0Aura",~你什么都不用做。能帮上忙我就很开心了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("Rasaad",~Are you certain? I feel as though I must do something, even if it is minor.~)
+	DisplayStringHead("Rasaad",~你确定吗？我总觉得该做点什么，哪怕是件小事。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Aura",~Well, if you insist... could I take your pulse while you're eating?~)
+	DisplayStringHead("C0Aura",~好吧，如果你坚持……你吃东西的时候，我能给你把把脉吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("C0Aura",~I'm curious about how your monk training has affected your body and energy flow. It'd help a lot in my research.~)
+	DisplayStringHead("C0Aura",~我很好奇，你的武僧训练怎样影响了身体和能量流动。这对我的研究很有帮助。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("Rasaad",~Of course. If it helps you, then I am willing to oblige.~)
+	DisplayStringHead("Rasaad",~当然。只要对你有帮助，我愿意配合。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad1","MYAREA",-1)
 END
@@ -801,31 +801,31 @@ IF
 	Switch("C02AuraRasaad2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~Thanks for sitting through all of my poking and prodding, Rasaad. I've collected a lot of information.~)
+	DisplayStringHead("C0Aura",~谢谢你一直忍受我又戳又按的检查，拉萨德。我收集到了很多资料。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("Rasaad",~There is no problem. I had no idea you kept such a wide variety of confections, however. You certainly kept me interested.~)
+	DisplayStringHead("Rasaad",~没什么。不过，我没想到你带着这么多种糖果点心。你可真是让我一直兴致勃勃。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~I won't need you to subject yourself to my testing anymore. But you're still welcome to try my desserts any time.~)
+	DisplayStringHead("C0Aura",~以后不需要你再配合我的试验了。不过，你仍然随时欢迎来尝尝我的甜点。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Rasaad",~Were your results satisfactory?~)
+	DisplayStringHead("Rasaad",~你的结果令人满意吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Yes, very satisfactory. I've mapped out exactly how you regulate your inner energy, or 'ki' as I know it, how it flows through your body, how you channel it, and so on...~)
+	DisplayStringHead("C0Aura",~是的，非常满意。我已经弄清了你是怎样调节内在能量——也就是我所知的“气”——它怎样在你体内流动，你又怎样引导它，等等……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("Rasaad",~Out of curiosity, what purpose does such information serve?~)
+	DisplayStringHead("Rasaad",~出于好奇，这些资料有什么用途？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Aura",~I'm not sure yet... but a form of power that you channel naturally, allowing you to perform things other bodies never could... that's got to be worth understanding.~)
+	DisplayStringHead("C0Aura",~我还不确定……但这种你能自然引导、让你做到其他身体绝对做不到之事的力量……一定值得探究。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraRasaad2","MYAREA",-1)
 END
@@ -840,23 +840,23 @@ IF
 	Switch("C02AuraSafana1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Safana",~Too much pink is a turn-off, Aura, I just thought you should know that.~)
+	DisplayStringHead("Safana",~奥拉，粉红色太多会倒人胃口，我只是觉得应该告诉你。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Huh? B-but I like it.~)
+	DisplayStringHead("C0Aura",~啊？可、可是我喜欢啊。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Safana",~You'll never get anywhere just focusing on what looks good to you, girl. Not if you want to find yourself a rich, strapping gnome boy... or girl, whatever your tastes.~)
+	DisplayStringHead("Safana",~姑娘，只在乎自己觉得好看，是不会有出息的。尤其是想找个有钱又健壮的侏儒小伙……或者姑娘，随你的口味。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Oh. I wouldn't like that. Changing myself to be someone I'm not happy with to appease others... it just doesn't seem right.~)
+	DisplayStringHead("C0Aura",~哦。我可不想那样。为了取悦别人，把自己变成不喜欢的样子……这似乎不对。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Safana",~Of course it's right. Nobody gets anywhere solely by being themselves.~)
+	DisplayStringHead("Safana",~当然是对的。只靠做自己，谁也成不了事。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana1","MYAREA",-1)
 END
@@ -869,27 +869,27 @@ IF
 	Switch("C02AuraSafana2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Safana",~Don't you ever get tired, darling?~)
+	DisplayStringHead("Safana",~亲爱的，你难道从来不累吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I'm sorry?~)
+	DisplayStringHead("C0Aura",~你说什么？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Safana",~I've seen you work from day to evening non-stop. The noise keeps me awake at night.~)
+	DisplayStringHead("Safana",~我看见你从早到晚不停地工作。那动静吵得我晚上睡不着。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("Safana",~Your hair's a mess, your makeup is uneven, and you've even managed to chip at least four of your fingernails. It's rather painful to look at.~)
+	DisplayStringHead("Safana",~你的头发乱糟糟，妆容也不匀，甚至还弄崩了至少四个指甲。看着都让人难受。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Oh... to be honest, I've barely noticed. I usually take better care of myself than this.~)
+	DisplayStringHead("C0Aura",~哦……说实话，我几乎没注意到。我平时可比现在注重打理自己。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("Safana",~You can thank me for the reminder later.~)
+	DisplayStringHead("Safana",~你可以以后再谢我提醒。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSafana2","MYAREA",-1)
 END
@@ -904,23 +904,23 @@ IF
 	Switch("C02AuraViconia1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Viconia",~I think, yingil, that you could survive awhile among the drow.~)
+	DisplayStringHead("Viconia",~英吉尔，我觉得你就算在卓尔之中，也能生存一阵子。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I— I would? It doesn't seem like you to say something like that.~)
+	DisplayStringHead("C0Aura",~我——我可以吗？这可不像你会说的话。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Viconia",~You would make a valuable slave. Your skills may amuse the matron mothers.~)
+	DisplayStringHead("Viconia",~你会是个有价值的奴隶。你的技艺或许能取悦主母们。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Oh... that wasn't what I was hoping to hear.~)
+	DisplayStringHead("C0Aura",~哦……这可不是我希望听到的答案。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Viconia",~Be thankful that you have that much worth. Most surface slaves are not so fortunate.~)
+	DisplayStringHead("Viconia",~你该庆幸自己还有这点价值。大多数地表奴隶可没这么幸运。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia1","MYAREA",-1)
 END
@@ -933,23 +933,23 @@ IF
 	Switch("C02AuraViconia2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Viconia",~You fear the destruction your powder causes, yet you craft it eagerly at <CHARNAME>'s demand?~)
+	DisplayStringHead("Viconia",~你害怕自己的火药造成毁灭，却仍在<CHARNAME>的要求下热切地制造它？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~I trust <CHARNAME> not to abuse my skills.~)
+	DisplayStringHead("C0Aura",~我相信<CHARNAME>不会滥用我的技艺。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Viconia",~Jal khaless zhah waela. Do you truly believe <CHARNAME> is above abusing your trust?~)
+	DisplayStringHead("Viconia",~信任皆愚行。你真的相信<CHARNAME>绝不会辜负你的信任吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~I— I don't know. But I do know that <HESHE>'s given me no reason to doubt <PRO_HIMHER>, not yet.~)
+	DisplayStringHead("C0Aura",~我——我不知道。但我知道<HESHE>从没给过我怀疑<CHARNAME>的理由，至少现在还没有。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Viconia",~L'alurl abbil zhah dosstan, Aura. I have learned not to place my full trust in anyone... save for myself.~)
+	DisplayStringHead("Viconia",~最好的朋友就是你自己，奥拉。我已学会不完全信任任何人……除了我自己。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraViconia2","MYAREA",-1)
 END
@@ -964,43 +964,43 @@ IF
 	Switch("C02AuraVoghiln1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("Voghiln",~Hail, Aura! I see your pretty little hands at work once again! Care to share a little bit of your genius with Voghiln?~)
+	DisplayStringHead("Voghiln",~你好啊，奥拉！我看到你漂亮的小手又在忙活了！愿意和沃格林分享一点你的天才本领吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraVoghiln1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Well, I could, but... not to be rude, but you're not the most sophisticated person.~)
+	DisplayStringHead("C0Aura",~嗯，可以是可以，不过……不是想冒犯你，但你不是那种特别精于技术的人。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraVoghiln1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("Voghiln",~Nonsense. Voghiln is an oaf, but he is a quick learner, and an excellent listener. Perhaps he will learn a thing or two, ja?~)
+	DisplayStringHead("Voghiln",~胡说。沃格林虽然是个粗人，但学得很快，也很会听。也许他能学到一两手，是吧？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraVoghiln1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Okay, if you're sure... as you can see, I'm using my spanner to tighten the bolt on this turbine...~)
+	DisplayStringHead("C0Aura",~好吧，如果你确定……如你所见，我正在用扳手拧紧这台涡轮机上的螺栓……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("Voghiln",~Mhm... I see...~)
+	DisplayStringHead("Voghiln",~嗯哼……我懂了……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~...and then I flip the switches to turn the rotary speed to maximum...~)
+	DisplayStringHead("C0Aura",~……然后我拨动开关，把旋转速度调到最大……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("Voghiln",~Uhm...~)
+	DisplayStringHead("Voghiln",~呃……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("C0Aura",~...then the convergence of energy on the locireceptors charge up the engine to turn on the turboencabulator. Did that all make sense?~)
+	DisplayStringHead("C0Aura",~……接着，能量汇聚到位置感应器上，为引擎充能，从而启动涡轮包络机。都听懂了吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("Voghiln",~Vot? Oh, uh... yes, yes of course it does! I think...~)
+	DisplayStringHead("Voghiln",~啥？哦，呃……懂，当然懂了！我想……~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraVoghiln1","MYAREA",90)
 RESPONSE #90
-	DisplayStringHead("C0Aura",~No it doesn't. Hee hee... I made that last part up.~)
+	DisplayStringHead("C0Aura",~才怪。嘿嘿……最后那段是我瞎编的。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraVoghiln1","MYAREA",-1)
 END
@@ -1025,35 +1025,35 @@ IF
 	Switch("C02AuraSirene1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~You don't look too happy.~)
+	DisplayStringHead("C0Aura",~你看起来不太开心。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraSirene1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Sirene",~*sigh* I am not. Too much blood has been shed over this misguided crusade.~)
+	DisplayStringHead("C0Sirene",~*叹气* 我确实不开心。这场误入歧途的十字军东征已经让太多人流血了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~You're right. We're here because we're needed, but there's plenty of places I'd rather be.~)
+	DisplayStringHead("C0Aura",~你说得对。我们来这里是因为有人需要我们，但我宁愿待在许多别的地方。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Sirene",~Where would you rather be, Aura?~)
+	DisplayStringHead("C0Sirene",~你宁愿待在哪里，奥拉？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Sitting on a nice, soft armchair with me feet dipped in rosewater and an open book in my lap. Maybe with some hot cocoa in hand.~)
+	DisplayStringHead("C0Aura",~坐在柔软舒适的扶手椅里，双脚泡着玫瑰水，腿上摊着一本书。也许手里再捧一杯热可可。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6) 
 	SetGlobal("C02AuraSirene1","MYAREA",50)
 RESPONSE #41
-	DisplayStringHead("C0Drake",~I've always been partial to a cup of mint tea, personally.~)
+	DisplayStringHead("C0Drake",~就我个人来说，我一直更喜欢一杯薄荷茶。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6) 
 	SetGlobal("C02AuraSirene1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~Ooh, that sounds like a good idea. We should do that together after we're done here!~)
+	DisplayStringHead("C0Aura",~哦，这主意听起来不错。等这里的事情结束，我们该一起这么做！~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraSirene1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Sirene",~*laughs*~)
+	DisplayStringHead("C0Sirene",~*轻笑*~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene1","MYAREA",-1)
 END
@@ -1066,39 +1066,39 @@ IF
 	Switch("C02AuraSirene2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Sirene",~Aura?~)
+	DisplayStringHead("C0Sirene",~奥拉？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraSirene2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~Yep?~)
+	DisplayStringHead("C0Aura",~嗯？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Sirene",~I just wanted to ask... does my presence not unnerve you?~)
+	DisplayStringHead("C0Sirene",~我只是想问……我在你身边，不会让你感到不安吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Huh? Well, it's never crossed my mind... no, should it?~)
+	DisplayStringHead("C0Aura",~啊？这个，我从没想过……不会呀，应该吗？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Sirene",~I know you have a gentle soul. Still... I have a history of not being well-liked.~)
+	DisplayStringHead("C0Sirene",~我知道你心地善良。不过……我一向不怎么讨人喜欢。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~I like you.~)
+	DisplayStringHead("C0Aura",~我喜欢你。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Sirene",~Truly? But... you know what I am.~)
+	DisplayStringHead("C0Sirene",~真的吗？可是……你知道我是什么。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6) 
 	SetGlobal("C02AuraSirene2","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("C0Aura",~That doesn't matter. I know you're kind. I can see it in your eyes.~)
+	DisplayStringHead("C0Aura",~那不重要。我知道你很善良。我从你的眼睛里看得出来。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraSirene2","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("C0Sirene",~Thank you, Aura.~)
+	DisplayStringHead("C0Sirene",~谢谢你，奥拉。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraSirene2","MYAREA",-1)
 END
@@ -1113,46 +1113,46 @@ IF
 	Switch("C02AuraDrake1","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Aura",~"I once met a pixie down at the lake
-	With silver gossamer wings as bright as the day
-	Who bid me open my palm and shared me my fate
-	La-la-dee-do-la-dee-la-lay..."~)
+	DisplayStringHead("C0Aura",~“我曾在湖畔遇见小不点，
+	银纱双翼明亮如昼。
+	她让我摊开手掌，为我道出命运，
+	啦—啦—嘀—嘟—啦—嘀—啦—嘞……”~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraDrake1","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Drake",~There's a tune I haven't heard in a long time.~)
+	DisplayStringHead("C0Drake",~这曲子我已经很久没听过了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDrake1","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Aura",~Oh, you know this one, Drake?~)
+	DisplayStringHead("C0Aura",~哦，你也知道这首，德雷克？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDrake1","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Drake",~My sister used to sing it. Where did it come from... that children's book? "The Faeries of Shallowdale Spring"?~)
+	DisplayStringHead("C0Drake",~我妹妹以前常唱。它是从哪里来的……那本童话书？《浅谷泉的妖精》？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake1","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Aura",~Ooh, yes, that's the one. I remember my mother reading it to me before bedtime.~)
+	DisplayStringHead("C0Aura",~哦，对，就是那本。我记得母亲以前在睡前读给我听。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6) 
 	SetGlobal("C02AuraDrake1","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Drake",~Claudia made me read it to her every night. Though she didn't care much for my singing voice.~)
+	DisplayStringHead("C0Drake",~克劳迪娅以前让我每晚都读给她听。不过她可不太喜欢我的歌声。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake1","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Drake",~If I tried, I could likely recite most of it by memory.~)
+	DisplayStringHead("C0Drake",~如果试试，我大概还能凭记忆背出大半本。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDrake1","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("C0Aura",~I don't suppose you'd be willing to tell it to *me* at bedtime...?~)
+	DisplayStringHead("C0Aura",~那你愿不愿意在睡前讲给*我*听……？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",8)
 	SetGlobal("C02AuraDrake1","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("C0Drake",~...No. Never again, not in a million years. *shudder* I feel emasculated at the very thought.~)
+	DisplayStringHead("C0Drake",~……不。再也不了，一百万年也不。*发抖* 光是想想，我就觉得自己男子气概全无。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake1","MYAREA",90)
 RESPONSE #90
-	DisplayStringHead("C0Aura",~Ha ha.~)
+	DisplayStringHead("C0Aura",~哈哈。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake1","MYAREA",-1)
 END
@@ -1165,39 +1165,39 @@ IF
 	Switch("C02AuraDrake2","MYAREA")
 THEN
 RESPONSE #1
-	DisplayStringHead("C0Drake",~Drafting your latest invention, little lady?~)
+	DisplayStringHead("C0Drake",~在画最新发明的图纸吗，小女士？~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",3)
 	SetGlobal("C02AuraDrake2","MYAREA",10)
 RESPONSE #10
-	DisplayStringHead("C0Aura",~No, not this time. It's a letter to my family.~)
+	DisplayStringHead("C0Aura",~不，这次不是。这是写给家人的信。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",4)
 	SetGlobal("C02AuraDrake2","MYAREA",20)
 RESPONSE #20
-	DisplayStringHead("C0Drake",~Is that so? We can pass our letters together to the next courier we meet.~)
+	DisplayStringHead("C0Drake",~是吗？下次遇到信使，我们可以把信一起交给他。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",30)
 RESPONSE #30
-	DisplayStringHead("C0Aura",~Oh, that'd be great. This is the fifty-fourth one I've written now. I've had to keep them in this box.~)
+	DisplayStringHead("C0Aura",~哦，那太好了。这是我写的第五十四封了。我一直只能把它们收在这个盒子里。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",40)
 RESPONSE #40
-	DisplayStringHead("C0Drake",~...Ye gods. That is quite a pile.~)
+	DisplayStringHead("C0Drake",~……诸神啊。这可真有一大摞了。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6) 
 	SetGlobal("C02AuraDrake2","MYAREA",50)
 RESPONSE #50
-	DisplayStringHead("C0Aura",~Yep. I've been writing for a while, but I haven't been able to send them since this crusade happened.~)
+	DisplayStringHead("C0Aura",~是啊。我已经写了一阵子，但自从十字军东征开始，就一直没能寄出去。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",60)
 RESPONSE #60
-	DisplayStringHead("C0Drake",~*sigh* If the gods are good, this whole mess will be over soon.~)
+	DisplayStringHead("C0Drake",~*叹气* 若诸神仁慈，这场乱局很快就会结束。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",70)
 RESPONSE #70
-	DisplayStringHead("C0Aura",~I hope so too. I miss my family.~)
+	DisplayStringHead("C0Aura",~我也希望如此。我想念我的家人。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",80)
 RESPONSE #80
-	DisplayStringHead("C0Drake",~Let us fight for those awaiting our safe return, then.~)
+	DisplayStringHead("C0Drake",~那么，就让我们为等待我们平安归来的人而战吧。~)
 	SetGlobalTimer("BD_BANTER_DELAY","MYAREA",6)
 	SetGlobal("C02AuraDrake2","MYAREA",-1)
 END

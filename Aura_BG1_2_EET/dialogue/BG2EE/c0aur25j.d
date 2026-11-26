@@ -22,12 +22,12 @@ END
 // Elminster
 
 I_C_T AMELM01 0 C0AuraAMELM01
-== C0AUR25J IF ~IsValidForPartyDialog("C0Aura") Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~哦，埃尔明斯特大师！再次见到您真是太荣幸了，先生！~
+== C0AUR25J IF ~IsValidForPartyDialog("C0Aura") Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~哦，伊尔明斯特大师！再次见到您真是太荣幸了，先生！~
 == AMELM01 ~荣幸的是我，年轻的建筑师。哟，看来自上次见面你长大了，无论身量还是自信。~
 END
 
 I_C_T AMELM01 16 C0AuraAMELM0116
-== AMELM01 IF ~IsValidForPartyDialog("C0Aura")~ THEN ~啊，不过在我走之前……还有最后一件事。我有东西要交给你……嗯，更准确地说，是交给你的同伴奥瑞莉亚。~
+== AMELM01 IF ~IsValidForPartyDialog("C0Aura")~ THEN ~啊，不过在我走之前……还有最后一件事。我有东西要交给你……嗯，更准确地说，是交给你的同伴奥蕾莉亚。~
 == C0AUR25J ~给我，先生？那会是什么呢？~
 == AMELM01 ~那得你自己看，亲爱的。我不过是在扮演一个谦卑的信使，受你那迷人的祖母密涅瓦之托。~
 == C0AUR25J ~我祖母？！您最近见过她？您能告诉我她在哪儿——~
@@ -51,7 +51,7 @@ END
 CHAIN C0AUR25J C0AuraAMSMITH-TALK
 ~不认识。可我叔叔讲过些他在职时的故事。这位前辈破了留职察看次数的旧纪录——因为屡次失职、课堂上不负责任的行为，还有宣扬并教授，呃……“有争议”的设计方法。倒不是我知道，武器工程本来就不是我特别感兴趣的课……~
 == AMSMITH ~哼！全是诽谤，*诽谤*，我告诉你，是我那些势利又嫉妒的老同事想毁我名声。学生们可*爱*我，我告诉你！~
-== C0AUR25J ~我，呃，就信你说的吧。那你离开兰坦以后都在做什么？~
+== C0AUR25J ~我，呃，就信你说的吧。那你离开兰檀以后都在做什么？~
 EXTERN AMSMITH 3
 
 I_C_T AMSMITH 19 C0AuraAMSMITH19
@@ -144,7 +144,7 @@ CHAIN C0AUR25J C0AuraSolarPers1.1
 EXTERN C0AUR25J C0AuraSolarPers1.5
 
 CHAIN C0AUR25J C0AuraSolarPers1.2
-~我知道你那么在意我，<CHARNAME>。可是……嘿嘿，身为一个负责任的兰坦人，我还是得看事情的两面，哪怕我不想，对吧？~
+~我知道你那么在意我，<CHARNAME>。可是……嘿嘿，身为一个负责任的兰檀人，我还是得看事情的两面，哪怕我不想，对吧？~
 EXTERN C0AUR25J C0AuraSolarPers1.5
 
 CHAIN C0AUR25J C0AuraSolarPers1.3
@@ -241,19 +241,19 @@ EXTEND_TOP SARVOLO 9 #1
 END
 
 CHAIN SARVOLO C0AuraVoloBio
-~奥瑞莉亚·格利默夏恩以她在科技与法术上无可匹敌的才能，证明了一颗有创造力的头脑足以匹敌任何刀剑，她确实成了<CHARNAME>最珍视的同伴之一，也是兰坦有史以来最伟大的头脑之一。~
+~奥蕾莉亚·荧烁以她在科技与法术上无可匹敌的才能，证明了一颗有创造力的头脑足以匹敌任何刀剑，她确实成了<CHARNAME>最珍视的同伴之一，也是兰檀有史以来最伟大的头脑之一。~
 END
 IF ~~ EXTERN SARVOLO 9
 IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ EXTERN C0AUR25J C0AuraVoloBioReact
 
 CHAIN SARVOLO C0AuraVoloBioRom
-~从兰坦到科祖库拉再到安姆，奥瑞莉亚·格利默夏恩走遍费伦大地寻求知识，而她最宝贵的发现，无疑是她与可爱的<CHARNAME>之间发展出的情谊与爱。~
+~从兰檀到山樱再到安姆，奥蕾莉亚·荧烁走遍费伦大地寻求知识，而她最宝贵的发现，无疑是她与可爱的<CHARNAME>之间发展出的情谊与爱。~
 END
 IF ~~ EXTERN SARVOLO 9
 IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ EXTERN C0AUR25J C0AuraVoloBioReact
 
 CHAIN C0AUR25J C0AuraVoloBioReact
-~哦，我要进伏罗大师的书里了！我不是在做梦吧？求你说我没做梦！~
+~哦，我要进瓦罗大师的书里了！我不是在做梦吧？求你说我没做梦！~
 EXTERN SARVOLO 9
 
 // Watcher's Keep
@@ -269,12 +269,12 @@ END
 CHAIN C0AUR25J aura-lum
 ~嗯，这真是堆古怪的乐子，对吧？“疯”绝对是我会用的词——它完全不讲设计的一致性、直观性，甚至基本的安全性。~
 END
-  ++ ~你能看懂这东西吗，奥拉？~ DO ~喂，<CHARNAME>！别担心，我不会忘了去找你。我只在这儿待一会儿叙叙。~ + aura-lum-1
+  ++ ~你能看懂这东西吗，奥拉？~ DO ~SetGlobal("C0AuraLumTheMad","GLOBAL",1)~ + aura-lum-1
 
 CHAIN C0AURA2J aura-lum
 ~嗯，这真是堆古怪的乐子，对吧？“疯”绝对是我会用的词——它完全不讲设计的一致性、直观性，甚至基本的安全性。~
 END
-  ++ ~你能看懂这东西吗，奥拉？~ DO ~喂，<CHARNAME>！别担心，我不会忘了去找你。我只在这儿待一会儿叙叙。~ + aura-lum-1
+  ++ ~你能看懂这东西吗，奥拉？~ DO ~SetGlobal("C0AuraLumTheMad","GLOBAL",1)~ + aura-lum-1
 
 CHAIN C0AUR25J aura-lum-1
 ~呃……~
@@ -473,11 +473,11 @@ INTERJECT GORMAD1 8 C0AuraGORMAD18
 EXTERN GORMAD1 11
 
 INTERJECT JAN25J 13 C0AuraJAN25J13
-== C0AUR25J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) GlobalGT("Chapter","GLOBAL",%bg2_chapter_7%)~ THEN ~呃，扬！真不是时候，你知道吗？！~
+== C0AUR25J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) GlobalGT("Chapter","GLOBAL",%bg2_chapter_7%)~ THEN ~呃，姚恩！真不是时候，你知道吗？！~
 EXTERN JAN25J 14
 
 INTERJECT JANJ 187 C0AuraJAN25J13
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) GlobalLT("Chapter","GLOBAL",%bg2_chapter_8%)~ THEN ~呃，扬！真不是时候，你知道吗？！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) GlobalLT("Chapter","GLOBAL",%bg2_chapter_8%)~ THEN ~呃，姚恩！真不是时候，你知道吗？！~
 EXTERN JANJ 188
 
 I_C_T GORODR1 35 C0AuraGORODR135
@@ -529,7 +529,7 @@ CHAIN C0AUR25J tob-pocketplane-3
 EXIT
 
 CHAIN IF WEIGHT #-1 ~Global("C0AuraToBBowstring","GLOBAL",1)~ THEN C0AUR25J tob-bowstring
-~这……这是贡德的弓弦！在动荡之年，奇迹缔造者亲自把它赐给我们兰坦人，酬谢我们的款待。我……我见过它的图样，可从没想到能亲手握着它！~ [C0BLANK]
+~这……这是贡德的弓弦！在动荡之年，奇迹缔造者亲自把它赐给我们兰檀人，酬谢我们的款待。我……我见过它的图样，可从没想到能亲手握着它！~ [C0BLANK]
 DO ~SetGlobal("C0AuraToBBowstring","GLOBAL",2)~
 END
   ++ ~它怎么会在卓尔手里？~ + tob-bowstring-1
@@ -538,7 +538,7 @@ END
 
 CHAIN C0AUR25J tob-bowstring-1
 ~……~
-= ~我过去听见过叔叔跟我父亲谈话。有些兰坦人怀疑，我们的人在国外丧命的那些案子，不只是意外。我不愿去想。~
+= ~我过去听见过叔叔跟我父亲谈话。有些兰檀人怀疑，我们的人在国外丧命的那些案子，不只是意外。我不愿去想。~
 EXTERN C0AUR25J tob-bowstring-2
 
 CHAIN C0AUR25J tob-bowstring-2
@@ -597,7 +597,7 @@ DO ~SetGlobal("C0AuraAbazigalWater","GLOBAL",2)~
 END
   ++ ~抱歉。可看来这是我们唯一的选择。~ + C0AuraAbazigalWater.1
   ++ ~除非你手艺够好、能撬开那些大门，是的。~ + C0AuraAbazigalWater.1
-  ++ ~你想的话可以留在这儿。或者我送你回口袋位面。~ + C0AuraAbazigalWater.2
+  ++ ~你想的话可以留在这儿。或者我送你回袖珍位面。~ + C0AuraAbazigalWater.2
 
 CHAIN C0AUR25J C0AuraAbazigalWater.1
 ~*叹气* 不管我怎么努力，就是躲不开它，对吧……~

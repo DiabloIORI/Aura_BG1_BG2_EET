@@ -52,7 +52,7 @@ Wait(2)
 StartDialogueNoSet(Player1)~ EXIT
 
 CHAIN IF WEIGHT #-1 ~Global("C0AuraAutocannon","GLOBAL",2)~ THEN C0AURA2J autocannon1
-~哈哈！我呈上：兰坦自动炮！那是一台自触发的构造体，能以极快速度向目标开，呃，开火。我等材料等了好久才造出一台！~
+~哈哈！我呈上：兰檀自动炮！那是一台自触发的构造体，能以极快速度向目标开，呃，开火。我等材料等了好久才造出一台！~
 DO ~SetGlobal("C0AuraAutocannon","GLOBAL",3)~
 = ~它跟我平常带在身边的构造体有点不同。我用的是跟陷阱一样的触发机构，所以极适合设伏、向敌人倾泻火力。唯一的问题是它一耗尽动力就停。之后我得修它，趁我们休息时让它再能上战场。~
 = ~我父亲说他从祖母密涅瓦那里学会怎么造它们。那是很老的设计，可仍有效。你随时想，我都能在真实环境里再布置一次给你看。~
@@ -81,7 +81,7 @@ EXTERN C0AURA2J bridge-2
 CHAIN C0AURA2J bridge-2
 ~这儿有不少人从没学过写字，或者学的词不够写出一封自己满意的信，可他们仍想联系远方重要的人……起初多半只是副业，可过了一阵我开始喜欢它。~
 = ~有些客人有挺有意思的故事。我不是想多管闲事、探人私事，你别误会！可那让事情有趣多了。~
-= ~更别说五弦琴就在那儿。老板塞缪尔喜欢我，我收摊后请我喝酒。当然是不含酒精的……我真喝不了酒。~
+= ~更别说五酒壶旅店就在那儿。老板山谬喜欢我，我收摊后请我喝酒。当然是不含酒精的……我真喝不了酒。~
 = ~我们若不忙，何不进去看看？他们还有个很棒的戏台……你有时该看看他们的演出。~
 EXIT
 
@@ -112,17 +112,17 @@ EXIT
 CHAIN IF WEIGHT #-1 ~Global("C0AuraSamuel","GLOBAL",0)
 Range("C0Aura",15)
 InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN FFBART C0AuraSamuel
-~哟，这不是从这儿到谷区最甜美的侏儒吗！你好吗，奥拉？我好久没荣幸招待你了！~
+~哟，这不是从这儿到谷地最甜美的侏儒吗！你好吗，奥拉？我好久没荣幸招待你了！~
 DO ~SetGlobal("C0AuraSamuel","GLOBAL",1)~
-== C0AURA2J ~你好，塞缪尔！抱歉我近来没来。~
+== C0AURA2J ~你好，山谬！抱歉我近来没来。~
 == FFBART ~嗯，既然你来了，让我再谢你一次，上月你帮下面戏台出的那些力。~
-== C0AURA2J ~不，一点不！能帮印记剧团是我的荣幸，而且我真没做多少……~
+== C0AURA2J ~不，一点不！能帮印记城剧团是我的荣幸，而且我真没做多少……~
 == FFBART ~你肯定在开玩笑，亲爱的！阿斯卡特拉能修机械、还能弄烟火的人，我一只手数得过来，没一个比得上你的本事。剧团肯定也同意我！~
-== C0AURA2J ~哦……*轻笑* 你太客气了，塞缪尔。就一次，你知道？我甚至没机会跟任何演员本人说话……~
+== C0AURA2J ~哦……*轻笑* 你太客气了，山谬。就一次，你知道？我甚至没机会跟任何演员本人说话……~
 == FFBART ~啊……我该代他们道歉，他们一直没机会来集市摊子亲自谢你。尤其雷利斯女士想见你，可剧团近来出了些麻烦……~
 == C0AURA2J ~我明白。能被这么有名望的剧团认可，就已经是一切了。我是他们演出的忠实戏迷。~
 == FFBART ~雷利斯女士把这个留给你，作谢礼，万一你哪天来。她说她不接受拒绝，所以你现在连想都别想推辞，否则我得亲自去找她求她原谅。*笑*~
-== C0AURA2J ~雷利斯·沙伊送的……礼物……？天哪，我不敢信！谢谢你，塞缪尔！我会永远珍藏！~
+== C0AURA2J ~雷利斯·沙伊送的……礼物……？天哪，我不敢信！谢谢你，山谬！我会永远珍藏！~
 DO ~GiveItemCreate("clck07","C0Aura",1,0,0)~
 == FFBART ~你确定不要我拿最好的香料葡萄酒引诱你一下？刚从阿拉贝尔运来的！~
 == C0AURA2J ~哦不，我不能。我很想，可我一碰酒就犯困。给我来点清淡的吧，谢谢。~
@@ -138,7 +138,7 @@ END
 CHAIN C0AURA2J AURA-ELEPHANT-HIDE-1
 ~象皮。你见过大象吗，<CHARNAME>？它们巨大，有长鼻子、大角、大耳朵……还会发出这种声音，像：“叭——啦——！”~
 = ~不，等等，不是那样。更像……~
-= ~哦，算了，这不是重点。总之，大象不是随处能见的野兽。我知道兰坦曾有过*一头*大象，那是某个行会用荒唐的价钱从扎卡拉进口的。~
+= ~哦，算了，这不是重点。总之，大象不是随处能见的野兽。我知道兰檀曾有过*一头*大象，那是某个行会用荒唐的价钱从扎卡拉进口的。~
 = ~而……*嗅* 这块皮处理过，所以肯定是来自某件外套之类。~
 = ~我看我们该去问问本地的剥皮匠和制革匠。谁处理过这么稀罕的东西，肯定记得。~
 DO ~SetGlobal("MerchantHide","GLOBAL",1)
@@ -206,7 +206,7 @@ END
 I_C_T RAELIS 37 C0AuraRAELIS37
 == C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~雷——雷利斯·沙伊？~
 == RAELIS ~是，我就是……可等等，你不就是不久前来用你的手艺好心帮剧团的那个小姑娘？~
-== C0AURA2J ~对——对，是我，雷利斯女士！我——我——我是奥拉·格利默夏恩。我是你的大戏迷——我，我是说，我是你戏的大戏迷！*脸红*~
+== C0AURA2J ~对——对，是我，雷利斯女士！我——我——我是奥拉·荧烁。我是你的大戏迷——我，我是说，我是你戏的大戏迷！*脸红*~
 == RAELIS ~谢谢你，孩子。我要有办法好好谢你就好了，可唉，剧团如今这样，我只能说抱歉，我能给的只有这些话……~
 END
 
@@ -215,7 +215,7 @@ I_C_T YUSUF 2 C0AuraYUSUF2
 END
 
 I_C_T FFRECEP 0 C0AuraFFRECEP0
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~去吧，<CHARNAME>，印记剧团的演出值每一枚硬币！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~去吧，<CHARNAME>，印记城剧团的演出值每一枚硬币！~
 END
 
 I_C_T HAERDA 109 C0AuraHAERDA109
@@ -249,11 +249,11 @@ I_C_T PPAPHRIL 0 C0AuraPPAPHRIL0
 END
 
 I_C_T JANJ 152 C0AuraJANJ152
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~呃，你确定是黑杖大人让你叔叔失常的吗，扬？听着他一开始就有点螺丝松了。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~呃，你确定是黑杖大人让你叔叔失常的吗，姚恩？听着他一开始就有点螺丝松了。~
 END
 
 I_C_T PPCOWLED 1 C0AuraPPCOWLED1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~他不对劲。单调的语调、没有生气的眼睛……这满是附魔魔法的味道。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~他不对劲。单调的语调、没有生气的眼睛……这满是附魔系魔法的味道。~
 END
 
 I_C_T PPDILI 0 C0AuraPPDILI0
@@ -267,7 +267,7 @@ I_C_T PPIRENI1 4 C0AuraPPIRENI14
 END
 
 I_C_T PPTIAX 6 C0AuraPPTIAX6
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~提亚克斯？可你为什么在这儿？嗯，再想想……我想这也不那么奇怪……~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~提亚斯？可你为什么在这儿？嗯，再想想……我想这也不那么奇怪……~
 END	
 
 I_C_T PPSTAT01 5 C0AuraPPSTAT015
@@ -280,20 +280,20 @@ I_C_T2 PPWANEV 5 C0AuraPPWANEV5
 END
 
 I_C_T YOSHJ 113 C0AuraYOSHJ113
-== C0AURA2J IF ~!GlobalGT("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~什——什么？吉野，你怎么能？~
+== C0AURA2J IF ~!GlobalGT("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~什——什么？善最，你怎么能？~
 END
 
 I_C_T YOSHJ 113 C0AuraYOSHJ113
-== C0AURA2J IF ~GlobalGT("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~吉——吉野……？不……不，不可能……~
+== C0AURA2J IF ~GlobalGT("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~吉——善最……？不……不，不可能……~
 END
 
 I_C_T YOSHIMOX 0 C0AuraYOSHIMOX0
-== C0AURA2J IF ~Global("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~你为什么要这么做，吉野？~
+== C0AURA2J IF ~Global("C0AuraYoshimo2","GLOBAL",4) InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~你为什么要这么做，善最？~
 DO ~SetGlobal("C0AuraYoshimoBetrayal","GLOBAL",1)~
 == YOSHIMOX ~小奥拉……求你别。我不能停手。我已等得太久了。~
 == C0AURA2J ~我知道……在这一切之前很久，我就知道你在藏秘密，尽管我们是朋友……就算那时，我也想相信你会在觉得时机对时告诉我。~
 == YOSHIMOX ~……~
-== YOSHIMOX ~你太天真了，奥拉。你以为爱瑞尼库斯会随便挑个蠢货去取得<CHARNAME>的信任？我说的每一句话、在你们身边做的每一件事，都为了导向这个结局。跟你交朋友，自然也只是达成目的的另一手段。~
+== YOSHIMOX ~你太天真了，奥拉。你以为艾瑞尼卡斯会随便挑个蠢货去取得<CHARNAME>的信任？我说的每一句话、在你们身边做的每一件事，都为了导向这个结局。跟你交朋友，自然也只是达成目的的另一手段。~
 == C0AURA2J ~我——我不信你。你从不想事情变成这样。你现在也不想。~
 == YOSHIMOX ~你凭什么以为自己知道——~
 == C0AURA2J ~我只是……不明白。我们信过你。为什么……为什么你不能信我们？<CHARNAME>本会帮你……*我们*本会帮你。~
@@ -306,17 +306,17 @@ DO ~SetGlobal("C0AuraYoshimoBetrayalTalk","GLOBAL",2)~
 = ~……什么时候？我们的苦难什么时候结束，<CHARNAME>？~
 END
   ++ ~对不起，奥拉。我希望事情能有不同结局。~ + C0AURA-YOSHIMOB-1
-  ++ ~你对吉野之死的处理比我预想的要好。~ + C0AURA-YOSHIMOB-2
+  ++ ~你对善最之死的处理比我预想的要好。~ + C0AURA-YOSHIMOB-2
   ++ ~我不知道。可这一切总该有个尽头。~ + C0AURA-YOSHIMOB-3
-  ++ ~事已至此。我们能做的只有向爱瑞尼库斯复仇。~ + C0AURA-YOSHIMOB-4
+  ++ ~事已至此。我们能做的只有向艾瑞尼卡斯复仇。~ + C0AURA-YOSHIMOB-4
 
 CHAIN C0AURA2J C0AURA-YOSHIMOB-1
 ~我也一样。可我们无能为力，<CHARNAME>。我已经接受了。~
 EXTERN C0AURA2J C0AURA-YOSHIMOB-2
 
 CHAIN C0AURA2J C0AURA-YOSHIMOB-2
-~我……我已经接受了关于吉野的真相。听到他说的那些……我知道他的背叛一定从里面毁了他，就像毁了我们一样。~
-== C0AURA2J ~若爱瑞尼库斯真从一开始就慑令他……那吉野这些时候大概一直过着不由自己的生活。而也许……死在<CHARNAME>手里，是他很久以来能做的第一个选择。~
+~我……我已经接受了关于善最的真相。听到他说的那些……我知道他的背叛一定从里面毁了他，就像毁了我们一样。~
+== C0AURA2J ~若艾瑞尼卡斯真从一开始就对他下了慑令……那善最这些时候大概一直过着身不由己的生活。而也许……死在你手里，是他很久以来第一次能为自己做出的选择。~
 == C0AURA2J ~这……是他能恢复一丝荣誉的唯一办法。也许你无法这样看，<CHARNAME>……我也不怪你。他参与对你做的事……不可原谅。可他自己也知道。~
 == C0AURA2J ~*叹气* 我需要些时间想这一切。对不起，<CHARNAME>。就算他背叛了我们……我到现在仍在意他。~
 == C0AURA2J IF ~!GlobalGT("YoshimoBodhiServant","GLOBAL",0) PartyHasItem("miscbu")~ THEN ~我们把他的心带给伊尔马特的祭司吧，<CHARNAME>。你若能原谅他……也许他还有机会得到安宁。~
@@ -522,14 +522,14 @@ DO ~SetGlobal("C0AuraVampire","GLOBAL",2)~
 == C0AURA2J ~……~
 END
   ++ ~奥拉！你在做什么？~ EXTERN BODHIAMB C0AuraBodhiKidnap.1
-  ++ ~你敢碰她，波蒂！~ EXTERN BODHIAMB C0AuraBodhiKidnap.1
+  ++ ~你敢碰她，芭荻！~ EXTERN BODHIAMB C0AuraBodhiKidnap.1
 
 CHAIN BODHIAMB C0AuraBodhiKidnap.1
 ~可恶的异邦邪术！我保证你会为此永远受苦，侏儒。可我要先让你看着<CHARNAME>受苦。~
 COPY_TRANS BODHIAMB 5
 
 CHAIN IF WEIGHT #-1 ~Global("C0AuraVampire","GLOBAL",2)~ THEN C0AURA2J AURA-VAMPIRE
-~什么……发生了什么，<CHARNAME>？那些吸血鬼……波蒂去哪儿了？~ [C0BLANK]
+~什么……发生了什么，<CHARNAME>？那些吸血鬼……芭荻去哪儿了？~ [C0BLANK]
 DO ~SetGlobal("C0AuraVampire","GLOBAL",3)~
 END
   ++ ~你不记得你怎么开始发光，还不知从哪儿召来一个灵体护住你？~ + AURA-VAMPIRE-1
@@ -637,9 +637,9 @@ CHAIN SAHKNG01 C0AuraSahuagin.5
 EXTERN SAHBAR03 2
 
 I_C_T SAHBEH01 2 C0AuraSAHBEH012
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~一个观察者！我以前见过……它们是机械境的守序生物，不是恶性的。有些甚至在兰坦为贡德教团做事。~
-== SAHBEH01 ~兰坦，嗯？那个满是侏儒和人类、搞些古怪实验的小岛？我听说我的同族被他们雇去送特别重要又危险的货。~
-== SAHBEH01 ~那些是低阶的，可老实说，我宁愿干他们的活。至少*他们*能跑各处、见人，一边送你们兰坦聪明脑袋里出来的最抢手的小玩意儿。比盯着一个死气沉沉、毫无表情的箱子几千年有意思多了。他们真能拿到报酬？~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~一个观察者！我以前见过……它们是机械境的守序生物，不是恶性的。有些甚至在兰檀为贡德教团做事。~
+== SAHBEH01 ~兰檀，嗯？那个满是侏儒和人类、搞些古怪实验的小岛？我听说我的同族被他们雇去送特别重要又危险的货。~
+== SAHBEH01 ~那些是低阶的，可老实说，我宁愿干他们的活。至少*他们*能跑各处、见人，一边送你们兰檀聪明脑袋里出来的最抢手的小玩意儿。比盯着一个死气沉沉、毫无表情的箱子几千年有意思多了。他们真能拿到报酬？~
 == C0AURA2J ~是，不过我始终没弄清他们的薪水到底用来干什么。~
 == SAHBEH01 ~哦，你会吃惊的。就连我们也不是不享受夜生活。唉……~
 == SAHBEH01 ~*咳* 我该停止白日梦了。我还有活要干，尽管无聊得要命。我说到哪儿了？~
@@ -775,7 +775,7 @@ EXTERN MADAM 17
 // Cowled Wizards
 
 I_C_T COWENF2 4 C0AuraCOWENF24
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~小心，<CHARNAME>……据我所听，兜帽法师利用他们对魔法的管控能拿什么就拿什么。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~小心，<CHARNAME>……据我所听，蒙面法师会利用他们对魔法的管控能拿什么就拿什么。~
 END
 
 // de'Arnise Keep
@@ -798,7 +798,7 @@ CHAIN C0AURA2J DEARNISE-HOLD-2
 DO ~GiveItemCreate("c0auaro4",Myself,20,0,0)~ EXIT
 
 I_C_T2 KPGLAI01 0 C0AuraKPGLAI01
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~<CHARNAME>！我探到一股强烈的附魔魔法！这人一定中了某种魅惑！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~<CHARNAME>！我探到一股强烈的附魔系魔法！这人一定中了某种魅惑！~
 END
 
 // Docks District
@@ -814,7 +814,7 @@ END
 
 CHAIN C0AURA2J AURA-DOCKS-1
 ~他们说墓园区半夜会有死者从地里爬出来……我希望只是故事。光墓穴里满是虫就够糟了。~
-= ~我进去过一两次。不——不是去偷东西，你若在想这个！我只是好奇……兰坦可没有这么奢华的陵墓。~
+= ~我进去过一两次。不——不是去偷东西，你若在想这个！我只是好奇……兰檀可没有这么奢华的陵墓。~
 EXTERN C0AURA2J AURA-DOCKS-3
 
 CHAIN C0AURA2J AURA-DOCKS-2
@@ -874,7 +874,7 @@ CHAIN C0AURA2J AURA-DOCKS-DRAGON
 EXTERN C0AURA2J AURA-DOCKS-4
 
 CHAIN C0AURA2J AURA-DOCKS-ANKHEG
-~我确定你若把那块臭烘烘的旧安克赫壳给他看，他会知道怎么弄。他的本事大概比贝雷戈斯特的泰罗姆大师还强。~
+~我确定你若把那块臭烘烘的旧安克赫壳给他看，他会知道怎么弄。他的本事大概比贝尔苟斯特的泰龙大师还强。~
 EXTERN C0AURA2J AURA-DOCKS-4
 
 CHAIN C0AURA2J AURA-DOCKS-ILLITHIUM
@@ -1144,7 +1144,7 @@ I_C_T CORNEIL 9 C0AuraCORNEIL9
 END
 
 I_C_T MARIA 5 C0AuraMARIA5
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~哦不，多可怕……没什么比亲近的家人更重要，现在这样……可怜的凯尔东爵士。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~哦不，多可怕……没什么比亲近的家人更重要，现在这样……可怜的凯东爵士。~
 END
 
 I_C_T VICG1 2 C0AuraVICG12
@@ -1180,23 +1180,23 @@ I_C_T PLAYER1 25 C0AuraEnteringHell1
 END
 
 I_C_T HELLJON 7 C0AuraThirdBattleWithIrenicus1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，爱瑞尼库斯！~
-== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于吉野……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，艾瑞尼卡斯！~
+== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于善最……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
 END
 
 I_C_T HELLJON 8 C0AuraThirdBattleWithIrenicus1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，爱瑞尼库斯！~
-== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于吉野……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，艾瑞尼卡斯！~
+== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于善最……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
 END
 
 I_C_T HELLJON 9 C0AuraThirdBattleWithIrenicus1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，爱瑞尼库斯！~
-== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于吉野……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，艾瑞尼卡斯！~
+== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于善最……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
 END
 
 I_C_T HELLJON 10 C0AuraThirdBattleWithIrenicus1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，爱瑞尼库斯！~
-== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于吉野……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我从不为结束一条生命而兴奋……可那要面对自己罪业因果的灵魂，将是你的，艾瑞尼卡斯！~
+== C0AURA2J IF ~Global("C0AuraRomanceActive","GLOBAL",2) GlobalGT("C0AuraRomanceYRGlob","GLOBAL",0)~ THEN ~至于善最……我一定让他的灵魂得到安宁，哪怕为此得往你身上射进一千支箭！~
 END
 
 // Jansens
@@ -1220,10 +1220,10 @@ EXIT
 CHAIN IF WEIGHT #-1 ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) !Global("C0AuraBG2Quest3","GLOBAL",5) Global("C0AuraMaJansen","LOCALS",0)~ THEN MAJAN majansen
 ~啊，这不是亲爱的小奥拉吗。难得见你出门走动。这些是你的朋友？~
 DO ~SetGlobal("C0AuraMaJansen","LOCALS",1)~
-== C0AURA2J ~是，简森太太。我要跟他们一起旅行一阵。谢谢你这么久收留我。~
+== C0AURA2J ~是，姚森太太。我要跟他们一起旅行一阵。谢谢你这么久收留我。~
 == MAJAN ~不用谢我，亲爱的。你的故事和发明让我们有了个愉快的客人。希望我侄子没烦你。~
 == C0AURA2J ~不，一点不！皮可帮了大忙。我不在时他能照看工坊。~
-== MAJAN IF ~IsValidForPartyDialog("Jan")~ THEN ~我看你终于也见着我扬了！希望你好好相处，小子。~
+== MAJAN IF ~IsValidForPartyDialog("Jan")~ THEN ~我看你终于也见着我姚恩了！希望你好好相处，小子。~
 == JANJ IF ~IsValidForPartyDialog("Jan")~ THEN ~是，妈。哎呀，凭我们合力想出的更高效耕作方案，我们的芜菁成本利润比会大幅提升，只是时间问题，你看着吧。~
 == MAJAN ~好，好。那么，你来还有别的事吗？~
 END
@@ -1237,11 +1237,11 @@ CHAIN IF WEIGHT #-1 ~Global("C0AuraMaJansen","LOCALS",1) IsGabber("C0Aura")~ THE
 EXIT
 
 CHAIN C0AURA2J majansen.1
-~是，简森太太，还有件事，可……嗯，我想你最好跟扬说。~
+~是，姚森太太，还有件事，可……嗯，我想你最好跟姚恩说。~
 EXTERN MAJAN 0
 
 CHAIN C0AURA2J majansen.2
-~我想没有，简森太太。我们这就走。~
+~我想没有，姚森太太。我们这就走。~
 == MAJAN ~那再见，丫头。记得回来看看，好吗？我们家门永远为你开。~
 EXIT
 
@@ -1255,7 +1255,7 @@ EXIT
 CHAIN IF WEIGHT #-1 ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID) Global("C0AuraTot","LOCALS",0)~ THEN TOT tot
 ~嘿，嘿，是奥拉！让你的松鼠耍把戏给我看！来个烟火怎么样？~
 DO ~SetGlobal("C0AuraTot","LOCALS",1)~
-== C0AURA2J ~嘿嘿。抱歉，托特。今天没把戏。我忙。~
+== C0AURA2J ~嘿嘿。抱歉，托特。这个<DAYNIGHT>可没什么把戏。我忙着呢。~
 == TOT ~唉。好吧，那我去揪塔特的鼻子。~
 EXIT
 
@@ -1263,11 +1263,11 @@ I_C_T JAN 1 C0AuraJAN1
 == C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~蔬菜贩子，嗯……等等，你不是皮可的堂亲吗？~
 == JAN ~小腌瓜鼻子？他回城了？我猜这说明他给那鞋匠当助手那段没赚到什么，跟之前那二十来份零工一样。那家伙跟任何比他大的人都干不长。我猜他现在又在四处找下一条出路？可怜的小子。~
 == C0AURA2J ~其实，皮可在家里帮了大忙。顺便，你母亲一直在打听你。~
-== JAN ~啊，是，我一直想回家看看。可惜，我说过，市场跌得比一辆缺了轮子的芜菁车还快，而我一直忙得不可开交，替那些需要一点简森家招牌特产的倒霉冒险者跑腿。嗯，那是芜菁之后的招牌，可唉，芜菁贩子这高贵行当如今不受赏识了。~
+== JAN ~啊，是，我一直想回家看看。可惜，我说过，市场跌得比一辆缺了轮子的芜菁车还快，而我一直忙得不可开交，替那些需要一点姚森家招牌特产的倒霉冒险者跑腿。嗯，那是芜菁之后的招牌，可唉，芜菁贩子这高贵行当如今不受赏识了。~
 END
 
 I_C_T2 GERHAR 20 C0AuraGERHAR20
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~呃……别管他，<CHARNAME>。简森太太说格哈特脑子一直有点怪。我尽量不下来这儿。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~呃……别管他，<CHARNAME>。姚森太太说格哈特脑子一直有点怪。我尽量不下来这儿。~
 END
 
 I_C_T JAN 3 C0AuraJAN3
@@ -1311,7 +1311,7 @@ CHAIN IF WEIGHT #-1 ~!Dead("Lavok")
 Global("C0AuraLavok","GLOBAL",1)~ THEN C0AURA2J C0AuraLavok
 ~我……拉沃克大师？关于这本书……~
 DO ~SetGlobal("C0AuraLavok","GLOBAL",2)~
-== LAVOK ~那是……？啊，《伊玛斯卡魔像制造手册》？嗯——嗯……看见它，我脑子里满是那些我献给寻访失落之地知识的宝贵时光……为保存古老社会的智慧所费的心力……让它活过来……~
+== LAVOK ~那是……？啊，《伊马斯卡魔像制造手册》？嗯——嗯……看见它，我脑子里满是那些我献给寻访失落之地知识的宝贵时光……为保存古老社会的智慧所费的心力……让它活过来……~
 == LAVOK ~……拿去吧，姑娘，尽管拿。你若能让它比一个垂死老人更有价值，那就值得……~
 == C0AURA2J ~谢——谢谢你……~
 == LAVOK ~不过，再次看见它，而且是在一位奇械师手里——我看得出你是——更不必说……我想起一位老通信人，很久以前……她有个极好奇的头脑，被对支配这世界之力量的知识渴求所驱使……她把这用在冶金学上……~
@@ -1428,7 +1428,7 @@ END
 // Temple District
 
 I_C_T TCYRANDO 2 C0AuraTCYRANDO2
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~嘿，别失去信心。人类与侏儒的恋情在兰坦不算罕见，而且你有一颗诗人的心。我想你有机会！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~嘿，别失去信心。人类与侏儒的恋情在兰檀不算罕见，而且你有一颗诗人的心。我想你有机会！~
 == TCYRANDO ~嘿嘿……我会想想。谢谢。~
 END
 
@@ -1445,7 +1445,7 @@ I_C_T TIRLANA 15 C0AuraTIRLANA15
 END
 
 I_C_T2 JANJ 133 C0AuraJANJ133
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~*轻笑* 我希望我在兰坦的教授们讲贡德的故事能那么有意思。哪怕完全荒唐也好。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~*轻笑* 我希望我在兰檀的教授们讲贡德的故事能那么有意思。哪怕完全荒唐也好。~
 END
 
 // Trademeet
@@ -1473,7 +1473,7 @@ I_C_T NEEBER 10 C0AuraNEEBER10
 END
 
 I_C_T EDWINJ 40 C0AuraEDWINJ40
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~嗯，若这能安慰你，埃德温，我不觉得你慌乱时脸看着有多凶。只是挺好笑。哦，就像现在这样！~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~嗯，若这能安慰你，艾德温，我不觉得你慌乱时脸看着有多凶。只是挺好笑。哦，就像现在这样！~
 == EDWINJ ~我很难决定哪个小鬼更烦人，这个还是我们身边已经有的那个厚脸皮的！~
 END
 
@@ -1488,11 +1488,11 @@ CHAIN PLAYER1 TREEOFLIFE
 DO ~SetGlobal("C0AuraTreeOfLife","GLOBAL",1)~
 END
 ++ ~奥拉，你还有家人和家在等你。你真想在这儿丢掉性命吗？~ EXTERN C0AURA2J TREEOFLIFE.1
-++ ~你从不是为这些暴力而生的，奥拉，而爱瑞尼库斯将是我们最难的一战。你不必让自己涉险。~ EXTERN C0AURA2J TREEOFLIFE.1
+++ ~你从不是为这些暴力而生的，奥拉，而艾瑞尼卡斯将是我们最难的一战。你不必让自己涉险。~ EXTERN C0AURA2J TREEOFLIFE.1
 ++ ~你准备好拿出全力面对我们前面的东西了吗，奥拉？这一战决定一切。~ EXTERN C0AURA2J TREEOFLIFE.1
 
 CHAIN C0AURA2J TREEOFLIFE.1
-~你是我认识的最好的朋友和老师，<CHARNAME>。就算我没你那么勇敢，看见爱瑞尼库斯对你和所有人做的事……不，我现在不能离开你。不管会发生什么，我都留下来陪你。~
+~你是我认识的最好的朋友和老师，<CHARNAME>。就算我没你那么勇敢，看见艾瑞尼卡斯对你和所有人做的事……不，我现在不能离开你。不管会发生什么，我都留下来陪你。~
 END
 COPY_TRANS PLAYER1 33
 
@@ -1521,7 +1521,7 @@ COPY_TRANS PLAYER1 33
 CHAIN IF WEIGHT #-1 ~Global("C0AuraUmarHills","GLOBAL",1)~ THEN C0AURA2J C0AURA-UMARHILLS
 ~我们能让这村子恢复些安宁，真好……既然它回到了该有的样子，我才能真正欣赏它多朴素可爱。~ [C0BLANK]
 DO ~SetGlobal("C0AuraUmarHills","GLOBAL",2)~
-= ~山和房屋的样式不同，可我在科祖库拉时感到的同一种田园气息。人也是……谦卑、勤劳，可也各有自己的故事。~
+= ~山和房屋的样式不同，可我在山樱时感到的同一种田园气息。人也是……谦卑、勤劳，可也各有自己的故事。~
 = ~*叹气* 这让我希望自己还在那儿，沿海走走，跟渔民待着……嘿，<CHARNAME>。你觉得钓鱼怎么样？我突然很想钓。~
 END
   ++ ~你想去钓鱼？~ + C0AURA-UMARHILLS-1
@@ -1629,7 +1629,7 @@ END
   ++ ~自己找地方，马杜夫。~ EXTERN UHOGRE01 C0AURA-UMARHILLS2-MADULF-2
 
 CHAIN UHOGRE01 C0AURA-UMARHILLS2-MADULF-1
-~谢谢你，<PRO_RACE>。马杜夫去另一边钓。马杜夫不会给<PRO_RACE>或朋友添麻烦。~
+~谢谢你，<PRO_RACE>。马杜夫会去另一边钓鱼。马杜夫不会给你或朋友添麻烦。~
 EXTERN C0AURA2J C0AURA-UMARHILLS2-1
 
 CHAIN UHOGRE01 C0AURA-UMARHILLS2-MADULF-2
@@ -1778,12 +1778,12 @@ END
 CHAIN C0AURA2J C0AuraBookMerchant
 ~唉……我还真希望也能找到点新东西读。真可惜。~
 == IMNBOOK1 ~同好藏书人，嗯？我这儿倒也留了些私人的读物，不过大多是更随意的类型。~
-== IMNBOOK1 ~比如这本。《幸运的莉拉与翡翠溪》。“幸运的莉拉”童书系列第三卷，我猜源自兰坦。~
+== IMNBOOK1 ~比如这本。《幸运的莉拉与翡翠溪》。“幸运的莉拉”童书系列第三卷，我猜源自兰檀。~
 == C0AURA2J ~哦……啊，“幸运的莉拉”？那，呃，勾起回忆了，啊哈哈……~
 == IMNBOOK1 ~其实这些书不比它们娱乐的小家伙们年长多少。据脚注，只连载不到二十年。著绘者是，呃，谁来着……？~
-== C0AURA2J ~……“奥瑞莉亚·怀特”……~
-== IMNBOOK1 ~啊，对。奥瑞莉亚·怀特，就是这名字。她的来历不多，据我所知。人们只知道她是兰坦作者。~
-== C0AURA2J ~嗯，这，呃，没错。就连兰坦人也不怎么谈，呃，谈她。先生，你觉得“幸运的莉拉”怎么样？~
+== C0AURA2J ~……“奥蕾莉亚·怀特”……~
+== IMNBOOK1 ~啊，对。奥蕾莉亚·怀特，就是这名字。她的来历不多，据我所知。人们只知道她是兰檀作者。~
+== C0AURA2J ~嗯，这，呃，没错。就连兰檀人也不怎么谈，呃，谈她。先生，你觉得“幸运的莉拉”怎么样？~
 == IMNBOOK1 ~嗯，我有些同行会觉得这些读起来太幼稚，可老实说，我觉得它们朴素又迷人，很讨喜。那些故事、那些插图！那位画师真把灵魂放进了作品。~
 == C0AURA2J ~呃，哈哈。谢——我是说，这真有意思。~
 == IMNBOOK1 ~你知道，小人儿，你看着跟封面上的女主角没那么不同。至少头发几乎是同一种粉色。我猜你不是读着这些书长大的吧？~
@@ -1915,7 +1915,7 @@ DO ~LeaveParty()
 EscapeArea()~ END
 
 I_C_T UDSOLA01 101 C0AuraUDSOLA01101
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~求你别让我们干这个，<CHARNAME>。也许我们把他送走，就能跟斯维尔夫内布林谈谈，找办法让他们安宁……值得一试……~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~求你别让我们干这个，<CHARNAME>。也许我们把他送走，就能跟斯沃夫奈布林谈谈，找办法让他们安宁……值得一试……~
 == UDSOLA01 ~你在那边嘀咕什么，雌性？我倒高兴赶紧把这烦人的任务了结，越快越好。~
 END
 
@@ -1997,7 +1997,7 @@ I_C_T KALAH2 4 C0AuraKALAH24
 END
 
 I_C_T SHOP08 0 C0AuraSHOP080
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~哦，这本不错。我猜你没有《伏罗魔法万物指南》吧？我那本旧书都快散架了。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~哦，这本不错。我猜你没有《瓦罗魔法万物指南》吧？我那本旧书都快散架了。~
 == SHOP08 ~那本书在本地当权者眼里不怎么受待见，小姐，可……呃，我想我也许存了一两本。我去后面找时，你想看看我别的书吗？~
 END
 
@@ -2053,7 +2053,7 @@ CHAIN C0AURA2J wilsonconflict.2
 EXTERN WILSONJ wilsonconflict.4
 
 CHAIN C0AURA2J wilsonconflict.3
-~我——我恨熊！兰坦从没让我应付过这种可怕东西，可自从我离开，就到处都碰见，糟透了！现在你告诉我得跟一头称兄道弟？~
+~我——我恨熊！兰檀从没让我应付过这种可怕东西，可自从我离开，就到处都碰见，糟透了！现在你告诉我得跟一头称兄道弟？~
 == WILSONJ ~呜？哼。~
 == C0AURA2J ~呃！就看他的嘴！看那些大牙！看口水从他嘴唇往下滴！他在想怎么吃我，我知道！~
 EXTERN WILSONJ wilsonconflict.4
@@ -2063,7 +2063,7 @@ CHAIN WILSONJ wilsonconflict.4
 == C0AURA2J ~啊啊啊啊！我——我受不了了！把他弄走，趁他还没决定拿我当小点心！~
 END
 ++ ~回家吧，奥拉。你显然完全不适合冒险。~ EXTERN C0AURA2J wilsonconflict.5
-++ ~抱歉，我口才了得的朋友威尔森，可我真的、真的很需要奥拉。你得回树林去。~ EXTERN WILSONJ wilsonconflict.6
+++ ~抱歉，我口才了得的朋友威尔逊，可我真的、真的很需要奥拉。你得回树林去。~ EXTERN WILSONJ wilsonconflict.6
 
 CHAIN C0AURA2J wilsonconflict.5
 ~真的？真的？~
@@ -2071,7 +2071,7 @@ CHAIN C0AURA2J wilsonconflict.5
 == WILSONJ ~低吼。~
 END
 ++ ~你……想让她留下？~ EXTERN WILSONJ wilsonconflict.5a
-++ ~她想走，威尔森。~ EXTERN WILSONJ wilsonconflict.5a
+++ ~她想走，威尔逊。~ EXTERN WILSONJ wilsonconflict.5a
 ++ ~我无所谓。你们快点决定。~ EXTERN WILSONJ wilsonconflict.5a
 
 CHAIN WILSONJ wilsonconflict.5a

@@ -268,7 +268,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ClassLevelGT(Lasttalkedtoby(Myself),ROGUE,11)
 PartyHasItem("scrl6m")
 PartyGoldGT(4999)
-PartyHasItem("sw1h42")~ + ~\[杂种剑 +2\] 升级为强化锋刃 II。~ DO ~SetGlobal("C0AutoUpgradeOffense1","GLOBAL",1)
+PartyHasItem("sw1h42")~ + ~\[混种剑 +2\] 升级为强化锋刃 II。~ DO ~SetGlobal("C0AutoUpgradeOffense1","GLOBAL",1)
 TakePartyItem("sw1h42")
 DestroyItem("sw1h42")
 TakePartyItemNum("scrl6m",1)
@@ -598,9 +598,9 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-KEEN-EDGE-1
-~锐锋 I：本机的刃类攻击造成额外 5% 挥砍伤害，且其挥砍攻击获得 +5% 暴击率。
+~锐锋 I：本机的刃类攻击造成额外 5% 挥砍伤害，且其挥砍攻击获得 +5% 致命一击率。
 
-需求：9 级奇械师，杂种剑 +1 一把，长剑 +1 一把，4,000 金币~
+需求：9 级奇械师，混种剑 +1 一把，长剑 +1 一把，4,000 金币~
 END
 + ~Kit(Lasttalkedtoby(Myself),C0AURA)
 ClassLevelGT(Lasttalkedtoby(Myself),ROGUE,8)
@@ -621,7 +621,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-KEEN-EDGE-2
-~锐锋 II：本机的刃类攻击造成额外 10% 挥砍伤害，且其挥砍攻击获得 +10% 暴击率。
+~锐锋 II：本机的刃类攻击造成额外 10% 挥砍伤害，且其挥砍攻击获得 +10% 致命一击率。
 
 需求：13 级奇械师，长剑 +2 一把，钻石一颗，8,000 金币~
 END
@@ -644,7 +644,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-KEEN-EDGE-3
-~锐锋 III：本机的刃类攻击造成额外 15% 挥砍伤害，且其挥砍攻击获得 +15% 暴击率。
+~锐锋 III：本机的刃类攻击造成额外 15% 挥砍伤害，且其挥砍攻击获得 +15% 致命一击率。
 
 需求：18 级奇械师，长剑 +3 一把，灾难黑刃卷轴一张，12,000 金币~
 END
@@ -753,7 +753,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ANTIMAGIC-SHIELDING-1
-~反魔法护盾 I：本机所有豁免检定 +1，魔法抗性 +10%。
+~反魔法护盾 I：本机所有豁免检定 +1，魔法抗力 +10%。
 
 需求：12 级奇械师，魔法防护药水一瓶，4,000 金币~
 END
@@ -773,7 +773,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ANTIMAGIC-SHIELDING-2
-~反魔法护盾 II：本机所有豁免检定 +2，魔法抗性 +20%。
+~反魔法护盾 II：本机所有豁免检定 +2，魔法抗力 +20%。
 
 需求：17 级奇械师，星光蓝宝石一颗，法术偏转卷轴一张，8,000 金币~
 END
@@ -796,7 +796,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ANTIMAGIC-SHIELDING-3
-~反魔法护盾 III：本机所有豁免检定 +3，魔法抗性 +30%。
+~反魔法护盾 III：本机所有豁免检定 +3，魔法抗力 +30%。
 
 需求：23 级奇械师，星光蓝宝石两颗，防护魔法卷轴一张，法术陷阱卷轴一张，10,000 金币~
 END
@@ -822,7 +822,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-SELFREPAIRING-THAUMATURGY-1
-~自修复奇术 I：本机生命值上限 +10，每 2 回合恢复 1 点生命值。
+~自修复奇术 I：本机生命值上限 +10，每 2 轮恢复 1 点生命值。
 
 需求：13 级奇械师，翡翠一颗，再生药水一瓶，3,000 金币~
 END
@@ -845,7 +845,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-SELFREPAIRING-THAUMATURGY-2
-~自修复奇术 II：本机生命值上限 +20，每回合恢复 1 点生命值。
+~自修复奇术 II：本机生命值上限 +20，每轮恢复 1 点生命值。
 
 需求：17 级奇械师，翡翠一颗，珍珠白艾恩石一颗，5,000 金币~
 END
@@ -868,7 +868,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-SELFREPAIRING-THAUMATURGY-3
-~自修复奇术 III：本机生命值上限 +30，每回合恢复 2 点生命值。
+~自修复奇术 III：本机生命值上限 +30，每轮恢复 2 点生命值。
 
 需求：22 级奇械师，翡翠两颗，再生之戒一枚，8,000 金币~
 END
@@ -956,7 +956,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 CHAIN C0AUIN3 UPGRADE-GASCLOUD
 ~毒气云：本机每天可施放一次毒气云。
 
-需求：16 级奇械师，死亡之雾卷轴一张，死云卷轴一张，6,000 金币~
+需求：16 级奇械师，死亡之雾卷轴一张，死云术卷轴一张，6,000 金币~
 END
 + ~Kit(Lasttalkedtoby(Myself),C0AURA)
 ClassLevelGT(Lasttalkedtoby(Myself),ROGUE,15)
@@ -977,7 +977,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ARCANE-1
-~奥术增幅 I：借助拉沃克的《伊玛斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 2 级法术。
+~奥术增幅 I：借助拉沃克的《伊马斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 2 级法术。
 
 需求：11 级奇械师，2,000 金币。队伍中必须有至少 5 级法师。~
 END
@@ -999,7 +999,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ARCANE-2
-~奥术增幅 II：借助拉沃克的《伊玛斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 4 级法术。 
+~奥术增幅 II：借助拉沃克的《伊马斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 4 级法术。
 
 需求：16 级奇械师，5,000 金币。队伍中必须有至少 9 级法师。~
 END
@@ -1021,7 +1021,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ARCANE-3
-~奥术增幅 III：借助拉沃克的《伊玛斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 6 级法术。 
+~奥术增幅 III：借助拉沃克的《伊马斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 6 级法术。
 
 需求：22 级奇械师，10,000 金币。队伍中必须有至少 14 级法师。~
 END
@@ -1043,7 +1043,7 @@ SetGlobal("Upgraded","LOCALS",1)~ EXIT
 ++ ~返回。~ + upgrades2
 
 CHAIN C0AUIN3 UPGRADE-ARCANE-4
-~奥术增幅 IV：借助拉沃克的《伊玛斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 8 级法术。 
+~奥术增幅 IV：借助拉沃克的《伊马斯卡魔像制造手册》研究资料，可为自动机械注入足够的魔力，使其能施放至多 8 级法术。
 
 需求：28 级奇械师，20,000 金币。队伍中必须有至少 18 级法师。~
 END
@@ -1073,18 +1073,18 @@ CHAIN C0AUIN3 CHECK-UPGRADES
 == C0AUIN3 IF ~Global("C0AutoUpgradeOffense2","GLOBAL",1)~ THEN ~冲击武器 I：钝击伤害 +5%。钝击攻击有 30% 几率使目标在对抗死亡豁免 -3 的检定失败时陷入震慑。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeOffense2","GLOBAL",2)~ THEN ~冲击武器 II：钝击伤害 +10%。钝击攻击有 35% 几率使目标在对抗死亡豁免 -4 的检定失败时陷入震慑。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeOffense2","GLOBAL",3)~ THEN ~冲击武器 III：钝击伤害 +15%。钝击攻击有 40% 几率使目标在对抗死亡豁免 -5 的检定失败时陷入震慑。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",1)~ THEN ~锐锋 I：挥砍伤害 +5%。挥砍攻击获得 +5% 暴击率。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",2)~ THEN ~锐锋 II：挥砍伤害 +10%。挥砍攻击获得 +10% 暴击率。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",3)~ THEN ~锐锋 III：挥砍伤害 +15%。挥砍攻击获得 +15% 暴击率。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",1)~ THEN ~锐锋 I：挥砍伤害 +5%。挥砍攻击获得 +5% 致命一击率。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",2)~ THEN ~锐锋 II：挥砍伤害 +10%。挥砍攻击获得 +10% 致命一击率。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeOffense3","GLOBAL",3)~ THEN ~锐锋 III：挥砍伤害 +15%。挥砍攻击获得 +15% 致命一击率。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeDefense1","GLOBAL",1)~ THEN ~强化装甲 I：防御等级 +2。伤害抗性 +5%。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeDefense1","GLOBAL",2)~ THEN ~强化装甲 II：防御等级 +4。伤害抗性 +10%。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeDefense1","GLOBAL",3)~ THEN ~强化装甲 III：防御等级 +6。伤害抗性 +15%。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",1)~ THEN ~反魔法护盾 I：豁免检定 +1。魔法抗性 +10%。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",2)~ THEN ~反魔法护盾 II：豁免检定 +2。魔法抗性 +20%。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",3)~ THEN ~反魔法护盾 III：豁免检定 +3。魔法抗性 +30%。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",1)~ THEN ~自修复奇术 I：生命值上限 +10。每 2 回合恢复 1 点生命值。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",2)~ THEN ~自修复奇术 II：生命值上限 +20。每回合恢复 1 点生命值。~
-== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",3)~ THEN ~自修复奇术 III：生命值上限 +30。每回合恢复 2 点生命值。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",1)~ THEN ~反魔法护盾 I：豁免检定 +1。魔法抗力 +10%。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",2)~ THEN ~反魔法护盾 II：豁免检定 +2。魔法抗力 +20%。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense2","GLOBAL",3)~ THEN ~反魔法护盾 III：豁免检定 +3。魔法抗力 +30%。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",1)~ THEN ~自修复奇术 I：生命值上限 +10。每 2 轮恢复 1 点生命值。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",2)~ THEN ~自修复奇术 II：生命值上限 +20。每轮恢复 1 点生命值。~
+== C0AUIN3 IF ~Global("C0AutoUpgradeDefense3","GLOBAL",3)~ THEN ~自修复奇术 III：生命值上限 +30。每轮恢复 2 点生命值。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeSpecial1","GLOBAL",1)~ THEN ~传送：本机可随意传送到视野内任何地点。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeSpecial2","GLOBAL",1)~ THEN ~魔像缓慢：本机每天可施放两次魔像缓慢。~
 == C0AUIN3 IF ~Global("C0AutoUpgradeSpecial3","GLOBAL",1)~ THEN ~魔像疾行：本机每天可施放两次魔像疾行。~

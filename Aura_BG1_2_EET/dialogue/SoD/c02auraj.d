@@ -28,11 +28,11 @@ IF ~!Alignment(Player1,MASK_EVIL)~ EXTERN C02AURAJ t1a.4
 IF ~Alignment(Player1,MASK_EVIL)~ EXTERN C02AURAJ t1a.5
 
 CHAIN C02AURAJ t1a.4
-~我听说过……关于你的各种事，我在博德之门的时候。关于你和你……和那个恶徒萨雷沃克的关系。知道你到底是谁之后，我不确定该期待什么，可是……你看着像是个善良的人，而且你这么快就肯接纳我……~
+~我听说过……关于你的各种事，我在博德之门的时候。关于你和你……和那个恶徒沙洛佛克的关系。知道你到底是谁之后，我不确定该期待什么，可是……你看着像是个善良的人，而且你这么快就肯接纳我……~
 EXTERN C02AURAJ t1a.6
 
 CHAIN C02AURAJ t1a.5
-~我听说过……关于你的各种事，我在博德之门的时候。关于你和你……和那个恶徒萨雷沃克的关系。知道你到底是谁之后，我不确定该期待什么，可是……既然你肯接纳我，那你不至于是那么坏的人……~
+~我听说过……关于你的各种事，我在博德之门的时候。关于你和你……和那个恶徒沙洛佛克的关系。知道你到底是谁之后，我不确定该期待什么，可是……既然你肯接纳我，那你不至于是那么坏的人……~
 EXTERN C02AURAJ t1a.6
 
 CHAIN C02AURAJ t1a.6
@@ -84,8 +84,8 @@ END
 CHAIN C02AURAJ t1b.3
 ~我……一直想问。爱蒙到底出了什么事？她绝不会自愿在这趟旅途中离开你。~
 END
-++ ~十字军在公爵府里给她下了毒。她还在那儿养伤。~ + t1b.5
-++ ~我们……遭到了凯拉·阿金特的刺客袭击。~ + t1b.5
+++ ~十字军在公爵官邸里给她下了毒。她还在那儿养伤。~ + t1b.5
+++ ~我们……遭到了凯拉·白银的刺客袭击。~ + t1b.5
 ++ ~不关你的事。要说完了，那就走吧。~ + t1b.8
 
 CHAIN C02AURAJ t1b.4
@@ -453,7 +453,7 @@ CHAIN C02AURAJ t6.1
 EXTERN C02AURAJ t6.4
 
 CHAIN C02AURAJ t6.2
-~快五年了……两年在世界各地旅行，近三年住在科祖库拉。侏儒虽然命长，可离开最牵挂的人，五年就像永恒。~
+~快五年了……两年在世界各地旅行，近三年住在山樱。侏儒虽然命长，可离开最牵挂的人，五年就像永恒。~
 EXTERN C02AURAJ t6.1
 
 CHAIN C02AURAJ t6.3
@@ -475,11 +475,11 @@ DO ~SetGlobal("C02AuraTalk","GLOBAL",-1)~ EXIT
 
 CHAIN C02AURAJ t6.4
 ~你把那些向日葵给我之后，我想起了老家，想起了家里每一个人。我想是那气味勾起的。太熟悉了。~
-= ~我在科祖库拉被冲上岸时，大部分记忆都没了……我真觉得自己只是个空壳。我笑不出来，哭不出来，连微笑都不行……就像没有了那些我珍视之事的记忆，我的情感也不存在了。~
+= ~我在山樱被冲上岸时，大部分记忆都没了……我真觉得自己只是个空壳。我笑不出来，哭不出来，连微笑都不行……就像没有了那些我珍视之事的记忆，我的情感也不存在了。~
 = ~当我第一次想起什么时的喜悦……当丽华小姐像姐姐们那样刮我鼻子的时候……就像又重生了一次。我在她怀里哭到再也哭不出来，可是……一旦有了那种感觉，我就再也放不下。~
 END
 ++ ~可那样活着一定很可怕。像一幅缺了关键一块、却不知缺什么的拼图。~ + t6.5
-++ ~等我们打垮十字军，你会回兰坦去看他们吗？~ + t6.6
+++ ~等我们打垮十字军，你会回兰檀去看他们吗？~ + t6.6
 ++ ~至少你还有记忆以外的东西可以抓住。~ + t6.7
 ++ ~我宁愿你别说了。这……听得我不舒服。~ + t6.3a
 ++ ~够了。你的话我一个字都不想再听。永远。~ + t6.3b
@@ -763,7 +763,7 @@ END
 // Belegarm
 
 CHAIN IF WEIGHT #-1 ~Global("C02AuraTrollbaneArrow","GLOBAL",2)~ THEN BDBELEGA belegarm.trollbane
-~那个侏儒姑娘……兰坦来的那个，跟我说了她一直在做的屠魔箭。我打赌我们每天能补上二十支。~
+~那个侏儒姑娘……兰檀来的那个，跟我说了她一直在做的屠魔箭。我打赌我们每天能补上二十支。~
 DO ~AddStoreItem("bdbelega","c0auaro4",20,6)
 SetGlobal("C02AuraTrollbaneArrow","GLOBAL",3)~
 = ~我有几个炼金术士在调屠魔毒，可你得替我还这笔开销。整批三千金币。~
@@ -792,7 +792,7 @@ I_C_T BDBELLOW 2 C0AuraBDBELLOW2
 END
 
 I_C_T BDBELLOW 3 C0AuraBDBELLOW3
-== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~“调配者”？你是说……它帮你调配药水？怎么做到的？~
+== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~“调剂师”？你是说……它帮你调配药水？怎么做到的？~
 == BDBELLOW ~嗯，你看，它的孢子和体内液体有炼金特性。它在自己身体里把药水做成，然后，呃……“排泄”出来。~
 == C02AURAJ ~呃！那……真恶心……可又很迷人。我几乎好奇到想多了解一点。~
 == BDBELLOW ~一切都很复杂，至少他是这么说的。你最好自己去问他，小姐。呃……前提是你懂孢子语。至于你，<SIRMAAM>，要来瓶药水吗？~
@@ -852,7 +852,7 @@ CHAIN C02AURAJ coldhearth.1
 ~不……我没事，<CHARNAME>。我只是脑袋里突然一阵剧痛……像是我正想记起什么重要的事……~
 = ~不知为什么，可是……那些管子、那些笔记……就像我来过这地方，或者某个一模一样的地方……一样骇人。可我就是想不起来。~
 END
-+ ~Global("C02AuraWasInBG1","GLOBAL",1) CheckStatGT(Player1,9,INT)~ + ~说起来，你提过你遭遇海难、最后到了科祖库拉时失去了记忆。有没有可能你还缺着一些记忆？~ + coldhearth.2
++ ~Global("C02AuraWasInBG1","GLOBAL",1) CheckStatGT(Player1,9,INT)~ + ~说起来，你提过你遭遇海难、最后到了山樱时失去了记忆。有没有可能你还缺着一些记忆？~ + coldhearth.2
 + ~OR(2)
 !Global("C02AuraWasInBG1","GLOBAL",1)
 !CheckStatGT(Player1,9,INT)~ + ~会不会是你忘了过去某件重要的事？~ + coldhearth.2
@@ -878,7 +878,7 @@ I_C_T BDDOGW01 0 C0AuraBDDOGW01
 END
 
 I_C_T BDJAHEIJ 29 C0AuraBDJAHEIJ29
-== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我，呃，不觉得兰坦的水井鸡是你想的那个样子，贾希拉……~
+== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~我，呃，不觉得兰檀的水井鸡是你想的那个样子，贾希拉……~
 END
 
 // Dosia
@@ -981,7 +981,7 @@ END
 // Ladle
 
 I_C_T BDLADLE 5 C0AuraBDLADLE5
-== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~大勺？叫这种名字的侏儒可不是天天能遇到。你怎么得来的？~
+== C02AURAJ IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~雷德？叫这种名字的侏儒可不是天天能遇到。你怎么得来的？~
 == BDLADLE ~嗯，你看，我老娘在一家饭馆干活，还有……呃，这故事挺丢人的。别问了。~
 END
 
@@ -1029,7 +1029,7 @@ SetGlobal("bd_poison","bd0035",2)~ EXTERN BDBELT 11
 END
 
 CHAIN IF WEIGHT #-1 ~Global("C02AuraPoison","GLOBAL",1)~ THEN C02AURAJ poison
-~<CHARNAME>……关于那桩毒药……德兰西先生在的时候我不想说什么，可要是你宁愿让十字军失能、又不重创他们，我有个主意。~ [C0BLANK]
+~<CHARNAME>……关于那桩毒药……德·兰斯先生在的时候我不想说什么，可要是你宁愿让十字军失能、又不重创他们，我有个主意。~ [C0BLANK]
 DO ~SetGlobal("C02AuraPoison","GLOBAL",2)~
 END
 ++ ~你说，我听着。~ + poison.1
@@ -1109,7 +1109,7 @@ Global("C02AuraSchael","GLOBAL",0)~ + ~奥拉呢？她应该不难找。~ DO ~Se
 END
 
 CHAIN BDSCHAEL bdschael
-~嗯……我最近的情报提到那个兰坦侏儒和她的机械保镖离开了博德之门……奇怪的是，往北去了。据我所记，兰坦群岛在南方。~
+~嗯……我最近的情报提到那个兰檀侏儒和她的机械保镖离开了博德之门……奇怪的是，往北去了。据我所记，兰檀群岛在南方。~
 == BDSCHAEL ~也许她正在往深水城去；既然我们计划与深水城的部队会合，远征队很可能在路上遇到她。找到她之后，她或许愿意重新加入你。~
 COPY_TRANS BDSCHAEL 40
 
@@ -1476,7 +1476,7 @@ IsValidForPartyDialogue("C0Aura")~ EXTERN BDTHRIX ThrixWager1
 END
 
 CHAIN BDTHRIX ThrixWager1
-~兰坦工艺的天才对斯里克斯来说必定是宝贵的资产。是的，她很合适。你怎么说，巴尔之子？~
+~兰檀工艺的天才对斯瑞克斯来说必定是宝贵的资产。是的，她很合适。你怎么说，巴尔之子？~
 END
 ++ ~我接受你的条件，魔鬼。出你的谜题吧，若我输了，我就把奥拉让给你。~ DO ~SetGlobal("C02AuraSacrifice","bd4500",1) SetGlobal("bd_thrix_sacrifice_companion","global",1)~ EXTERN BDTHRIX 116
 + ~OR(2) Global("C02AuraRomanceActive","GLOBAL",1) Global("C02AuraRomanceActive","GLOBAL",2)~ + ~别把奥拉说得像件物品，恶魔！她对我来说远不止如此，对你永远也不会是。~ DO ~SetGlobal("C02_Saved_Aura","bd4500",1) IncrementGlobal("BD_NumInParty","bd4500",1)~ EXTERN C02AURAJ ThrixWager2
@@ -1486,7 +1486,7 @@ END
 
 CHAIN C02AURAJ ThrixWager2
 ~谢了，<CHARNAME>……可是……你为什么会考虑跟这头野兽做交易？~
-== BDTHRIX ~哼。你太残忍了，竟不肯把这么一颗有用的小脑袋给斯里克斯。他本还想扩建他的拷问室。也罢……~
+== BDTHRIX ~哼。你太残忍了，竟不肯把这么一颗有用的小脑袋给斯瑞克斯。他本还想扩建他的拷问室。也罢……~
 END
 IF ~RandomNum(4,1)~ EXTERN BDTHRIX 78
 IF ~RandomNum(4,2)~ EXTERN BDTHRIX 79
@@ -1519,7 +1519,7 @@ IsValidForPartyDialogue("C0Aura")~ EXTERN BDTHRIX ThrixWager4
 END
 
 CHAIN BDTHRIX ThrixWager4
-~嗯……斯里克斯已经看见了。毁灭与征服的机械，让斯里克斯的敌人俯首。来吧，小姑娘，到你的新主人这儿来。~
+~嗯……斯瑞克斯已经看见了。毁灭与征服的机械，让斯瑞克斯的敌人俯首。来吧，小姑娘，到你的新主人这儿来。~
 END
 ++ ~抱歉，奥拉。我想我不够聪明，没能答对。~ DO ~SetGlobal("C02_thrix_mark_Aura","global",1)~ EXTERN C02AURAJ ThrixWager5
 ++ ~我不这么认为。要被制伏的只有你，恶魔！~ EXTERN BDTHRIX 10
@@ -1551,7 +1551,7 @@ END
 ++ ~这才是我留你在队里的理由。~ + trollbane.1
 
 CHAIN C02AURAJ trollbane.1
-~我已经跟军需官贝勒加姆过了一遍炼金流程。他会尽快补货。不过材料不便宜，你得付钱。~
+~我已经跟军需官贝利加姆过了一遍炼金流程。他会尽快补货。不过材料不便宜，你得付钱。~
 = ~我要说的就这些。我们可以继续走了。~
 EXIT
 
@@ -1562,7 +1562,7 @@ EXTEND_TOP BDVICHAN 8 #5
 END
 
 CHAIN C02AURAJ bdvichan
-~您好，先生。呃……您看，我是兰坦来的奇械师，研究魔法已有几年了，还有……我想问问，您能不能给我一个机会，研究您用的那个法术？也许我能用它做出某种奇术发明，助十字军一臂之力。我会感激不尽。~
+~您好，先生。呃……您看，我是兰檀来的奇械师，研究魔法已有几年了，还有……我想问问，您能不能给我一个机会，研究您用的那个法术？也许我能用它做出某种奇术发明，助十字军一臂之力。我会感激不尽。~
 == BDVICHAN ~嗯。~
 == C02AURAJ ~拜托了？~
 EXTERN BDVICHAN 10
@@ -1727,7 +1727,7 @@ SAY ~熊——熊——熊！是——是熊！哦不，它看见我们了！呀
 END
 
 IF ~~ ihatebears3
-SAY ~别——别拿这个开玩笑。你不知道……在科祖库拉，人们说山里有吃人的熊。我这么小，它一口就能吞了我！哦，该死，我干嘛要说出来？这下我一整天都要想那画面了……~
+SAY ~别——别拿这个开玩笑。你不知道……在山樱，人们说山里有吃人的熊。我这么小，它一口就能吞了我！哦，该死，我干嘛要说出来？这下我一整天都要想那画面了……~
 IF ~~ + ihatebears4
 END
 
@@ -1774,7 +1774,7 @@ SAY ~呼！那条龙比塞莉可怕多了，多了，多了。哦，我想她了
 END
 
 IF ~~ dragontalk1
-SAY ~哦，塞莉是条赤铜龙。她全名叫塞里萨莱瑞克森——我们都简称她塞莉。她是我在兰坦最好的朋友之一。我们一起上学！~
+SAY ~哦，塞莉是条赤铜龙。她全名叫塞里萨莱瑞克森——我们都简称她塞莉。她是我在兰檀最好的朋友之一。我们一起上学！~
 ++ ~你跟一条龙一起上学？~ + dragontalk2
 + ~!CheckStatGT(Player1,16,INT)~ + ~塞——里——萨……什么？~ + dragontalk3
 + ~CheckStatGT(Player1,16,INT)~ + ~“星辰与火焰的闪耀之光”？~ + dragontalk4
@@ -2042,7 +2042,7 @@ END
 IF ~~ pid2
 SAY ~太阳射手？嗯——不过那更多是合力做出来的。原设计是我画的，可那些复杂的部分多半是父母帮我做的。~
 = ~看见眼睛高度这个小小的环了吗？那是帮我聚焦瞄准的。分开的关节能减轻我开弓时手臂的负担，也让我不打仗时能把弓折起来，便于携带。~
-= ~在兰坦，我们管它叫机械复合弓。它通常在战场上不算很实用的武器，因为零件太多容易坏、射偏的几率也更高，可秘银的柔韧与坚固避开了这一点。不过秘银不便宜，所以造这张弓很费钱。~
+= ~在兰檀，我们管它叫机械复合弓。它通常在战场上不算很实用的武器，因为零件太多容易坏、射偏的几率也更高，可秘银的柔韧与坚固避开了这一点。不过秘银不便宜，所以造这张弓很费钱。~
 = ~我父母为了保我平安付出了很多……所以我每天练这张弓，直到每一箭都不虚发。~
 ++ ~我明白了。我还有别的事想问。~ + pidtalk
 ++ ~目前就这些。~ + pid.end
@@ -2079,7 +2079,7 @@ SAY ~我是说，我才跟你不久，可是……我想最好的办法就是继
 END
 
 IF ~~ pid3.2
-SAY ~若十字军抓到我，我大概会被逼着造武器去打桥堡。很高兴你先找到了我。~
+SAY ~若十字军抓到我，我大概会被逼着造武器去打桥头堡。很高兴你先找到了我。~
 ++ ~我明白了。我还有别的事想问。~ + pidtalk
 ++ ~目前就这些。~ + pid.end
 END
@@ -2110,29 +2110,29 @@ END
 
 IF ~~ pid4
 SAY ~当然……哪一个？~
-+ ~InParty("Baeloth")~ + ~你觉得贝洛怎么样？~ + pid4.baeloth
++ ~InParty("Baeloth")~ + ~你觉得贝洛斯怎么样？~ + pid4.baeloth
 + ~InParty("Corwin")~ + ~你觉得科温怎么样？~ + pid4.corwin
 + ~InParty("Dorn")~ + ~你觉得多恩怎么样？~ + pid4.dorn
 + ~InParty("C0Drake")~ + ~你觉得德雷克怎么样？~ + pid4.drake
-+ ~InParty("Dynaheir")~ + ~你觉得狄娜希尔怎么样？~ + pid4.dynaheir
-+ ~InParty("Edwin")~ + ~你觉得埃德温怎么样？~ + pid4.edwin
++ ~InParty("Dynaheir")~ + ~你觉得戴娜黑怎么样？~ + pid4.dynaheir
++ ~InParty("Edwin")~ + ~你觉得艾德温怎么样？~ + pid4.edwin
 + ~InParty("X3Emily")~ + ~你觉得艾米莉怎么样？~ + pid4.emily
 + ~InParty("Glint")~ + ~你觉得格林特怎么样？~ + pid4.glint
 + ~InParty("X3Helga")~ + ~你觉得海尔加怎么样？~ + pid4.helga
 + ~InParty("Jaheira")~ + ~你觉得贾希拉怎么样？~ + pid4.jaheira
 + ~InParty("X3Kale")~ + ~你觉得凯尔怎么样？~ + pid4.kale
 + ~InParty("Khalid")~ + ~你觉得卡立德怎么样？~ + pid4.khalid
-+ ~InParty("Mkhiin")~ + ~你觉得姆基恩怎么样？~ + pid4.mkhiin
++ ~InParty("Mkhiin")~ + ~你觉得米金怎么样？~ + pid4.mkhiin
 + ~InParty("Minsc")~ + ~你觉得明斯克怎么样？~ + pid4.minsc
-+ ~InParty("Neera")~ + ~你觉得妮拉怎么样？~ + pid4.neera
-+ ~InParty("Rasaad")~ + ~你觉得拉沙德怎么样？~ + pid4.rasaad
++ ~InParty("Neera")~ + ~你觉得涅拉怎么样？~ + pid4.neera
++ ~InParty("Rasaad")~ + ~你觉得拉萨德怎么样？~ + pid4.rasaad
 + ~InParty("X3Rec")~ + ~你觉得记录者怎么样？~ + pid4.recorder
-+ ~InParty("Safana")~ + ~你觉得萨法娜怎么样？~ + pid4.safana
-+ ~InParty("C0Sirene")~ + ~你觉得塞琳怎么样？~ + pid4.sirene
-+ ~InParty("L#1DVER")~ + ~你觉得维尔莎怎么样？~ + pid4.verr
++ ~InParty("Safana")~ + ~你觉得莎法娜怎么样？~ + pid4.safana
++ ~InParty("C0Sirene")~ + ~你觉得茜琳怎么样？~ + pid4.sirene
++ ~InParty("L#1DVER")~ + ~你觉得维尔萨怎么样？~ + pid4.verr
 + ~InParty("Viconia")~ + ~你觉得维康妮亚怎么样？~ + pid4.viconia
 + ~InParty("X3Vien")~ + ~你觉得维恩赛怎么样？~ + pid4.vienxay
-+ ~InParty("Voghiln")~ + ~你觉得沃吉恩怎么样？~ + pid4.voghiln
++ ~InParty("Voghiln")~ + ~你觉得沃格林怎么样？~ + pid4.voghiln
 ++ ~其实我还有别的事想说。~ + pidtalk
 ++ ~算了。我们走吧。~ EXIT
 END
@@ -2162,7 +2162,7 @@ SAY ~他比我以为的博学得多。我不知他那一半学问是从哪儿学
 END
 
 IF ~~ pid4.dynaheir
-SAY ~狄娜希尔女士是位好老师，也是强大的榜样。我很敬重她。~
+SAY ~戴娜黑女士是位好老师，也是强大的榜样。我很敬重她。~
 ++ ~我明白了。我还有别的事想问。~ + pidtalk
 ++ ~目前就这些。~ + pid.end
 END
@@ -2210,7 +2210,7 @@ SAY ~自从遇见卡立德，他救我的次数数不清。我不愿用别人换
 END
 
 IF ~~ pid4.mkhiin
-SAY ~我——抱歉，可她让我有点发怵。不是因为她是哥布林，是她跟精魂交谈的本事。那让我不安。~
+SAY ~我——抱歉，可她让我有点发怵。不是因为她是地精，是她跟精魂交谈的本事。那让我不安。~
 ++ ~我明白了。我还有别的事想问。~ + pidtalk
 ++ ~目前就这些。~ + pid.end
 END

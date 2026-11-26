@@ -39,7 +39,7 @@ END
 
 IF ~~ AURA-TOB-JOIN-5
 SAY ~哦，你知道的……什么巴尔之子之间的战争、预言应验、我们所知的世界末日……至少有些人这么说。~
-= ~有时候这些我真有点吃不消。毕竟我只是个兰坦来的普通发明家。话虽如此，你要是需要我……嗯，我很乐意帮忙把这团乱局了结。~
+= ~有时候这些我真有点吃不消。毕竟我只是个兰檀来的普通发明家。话虽如此，你要是需要我……嗯，我很乐意帮忙把这团乱局了结。~
 + ~!Global("C0AuraRomanceActive","GLOBAL",2)~ + ~那就加入我，我们一起了结它。~ + AURA-TOB-JOIN-6
 + ~Global("C0AuraRomanceActive","GLOBAL",2)~ + ~那就加入我，我们一起了结它。~ + AURA-TOB-JOIN-ROM-2
 ++ ~先在这儿等一会儿。我需要你时会回来。~ + AURA-TOB-JOIN-7
@@ -84,7 +84,7 @@ IF ~!Global("C0AuraRomanceActive","GLOBAL",2) Global("KickedOut","LOCALS",0)~ AU
 SAY ~嘿，你确定不再需要我了？我还是很想尽力帮忙。~
 ++ ~是我弄错了。求你，别走。~ DO ~JoinParty()~ EXIT
 + ~AreaCheck("AR4500")~ + ~就在这儿等一会儿。~ DO ~SetGlobal("KickedOut","LOCALS",1) MoveToPointNoInterrupt([2307.1171]) Face(0)~ + AURA-TOB-KICKED-1
-+ ~!AreaCheck("AR4500") !AreaCheck("AR4000") !AreaCheck("AR6200")~ + ~我送你回位面口袋……在那儿等我。~ DO ~SetGlobal("KickedOut","LOCALS",1)
++ ~!AreaCheck("AR4500") !AreaCheck("AR4000") !AreaCheck("AR6200")~ + ~我送你回袖珍位面……在那儿等我。~ DO ~SetGlobal("KickedOut","LOCALS",1)
 CreateVisualEffectObject("spdimndr",Myself)
 CreateVisualEffectObject("spdimndr","c0auin3")
 Wait(2)
@@ -97,7 +97,7 @@ IF ~Global("C0AuraRomanceActive","GLOBAL",2) Global("KickedOut","LOCALS",0)~ AUR
 SAY ~啊……你知道除非你觉得那样才对，我绝不会离开你，<CHARNAME>，所以我会等你，等你回来接我……你会回来的，是吧？~
 ++ ~我说错了。我最想让你待的地方就是这儿。~ DO ~JoinParty()~ EXIT
 + ~AreaCheck("AR4500")~ + ~我当然会。就在这儿等我。~ DO ~SetGlobal("KickedOut","LOCALS",1) MoveToPointNoInterrupt([2307.1171]) Face(0)~ + AURA-TOB-KICKED-1
-+ ~!AreaCheck("AR4500") !AreaCheck("AR4000") !AreaCheck("AR6200")~ + ~我送你回位面口袋……在那儿等我。~ DO ~SetGlobal("KickedOut","LOCALS",1)
++ ~!AreaCheck("AR4500") !AreaCheck("AR4000") !AreaCheck("AR6200")~ + ~我送你回袖珍位面……在那儿等我。~ DO ~SetGlobal("KickedOut","LOCALS",1)
 CreateVisualEffectObject("spdimndr",Myself)
 CreateVisualEffectObject("spdimndr","c0auin3")
 Wait(2)

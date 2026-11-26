@@ -1,87 +1,83 @@
 # Aura（Aura_BG1_2_EET）汉化说明
 
 - 模组：**Aura for BG1/BG2/EET**（The Artisan 出品，三合一版）
-- 路径：`E:\GitHub\Aura_BG1_BG2_EET\Aura_BG1_2_EET`
-- 汉化方式：**就地改写源文件**（本模组正文几乎全部硬编码在 `dialogue\*.d` 与 `lib\*.tpa` 的 `~...~` 里，无法走"新增 `tra\schinese` 同名 tra"的常规路子）
-- `Setup-Aura_BG1_2_EET.tp2`：**未改动**（13,038 B，原样）
-- 每个被改的源文件旁边都留有同名 `.bak` 原始备份
+- 模组目录：`E:\GitHub\Aura_BG1_BG2_EET\Aura_BG1_2_EET`
+- 汉化方式：**就地改写源文件**。正文主要硬编码在 `dialogue\*.d`、`lib\*.tpa` 和 TRA 的 `~...~` 中。
+- 名词标准：只读使用 `C:\Users\yuyou\Downloads\BG MODS名词更新记录汇总.xlsx`，不使用在线名词文档。
+- `Setup-Aura_BG1_2_EET.tp2`：**未改动**。
+- 当前工作区不生成 `.bak`；原始版本与回滚以 Git 历史为准。
 
----
+## 一、本轮优化规模
 
-## 一、成果规模
+| 项目 | 结果 |
+| --- | ---: |
+| 源码文件总量（D / BAF / TPA / TPH / TRA / TP2） | 331 个 |
+| 含中文的源码文件 | 86 个 |
+| 本轮改动的源码文件 | **67 个** |
+| 当前工作区相对 HEAD 修改的字符串值 | **2,835 条** |
+| 其中：`c02abant.baf` 新增补译 | **205 条** |
+| BAF 禁用代词标记修正 | **1 处** |
+| 当前中文字符量 | 约 34.0 万汉字 |
 
-| 项 | 数值 |
-| --- | --- |
-| 源文件（`.d` / `.tpa` / `.tph` / `.tra`）总量 | 123 个 |
-| 含中文的文件 | **82 个** |
-| 中文正文总量 | **约 33.6 万汉字** |
-| 抽取到的不重复原文条目 | 12,902 条（16,539 处出现） |
-| 残留英文 | 仅剩脚本代码、安装日志、物品槽位串、拉丁咒语（详见第五节） |
+本轮以既有简体中文的审校和术语统一为主，不代表所有纯英文效果文件、脚本或预编译二进制资源均已完成补译。
 
-## 二、tra 层（7 个文件，`tra\english\` 与 `tra\schinese\` 同步中文）
+## 二、主要修订
 
-`lib\aura_bg1.tpa` 第 572–573 行的 `ADD_JOURNAL … USING ~%MOD_FOLDER%/tra/english/setup.tra~` **把路径硬编码成 `english`**，所以两份都必须中文：
+- 按本地名词表统一原作与模组专名，例如：兰檀、山樱、寂灭、灵眸、艾洛奇、奥蕾莉亚·荧烁、善最、姚恩、姚森、茜琳、凯拉·白银、戴娜黑、涅拉、阿罗拉、科朗。
+- 修正角色、地点、组织与物品的旧译、错字和跨文件异译，包括萨雷沃克／萨瑞沃克等残留变体。
+- 统一物品与法术属性术语：`数据资料`、`零级命中值`、`伤害力`、`使用速度`、`武器特长类别`、`有效距离`、`影响范围`、`特殊功能`。
+- 区分时间单位：英文 `round` 译“轮”，`turn` 译“回合”，修正既有混用。
+- 修正多处生硬或错误的玩家可见译文，并将 `Inspector` 统一为“监察官”、`Bastard Sword` 统一为“混种剑”。
+- 将两个世界地图 TRA 中残留的 `Back Alley` 补为“后巷”，并同步对应语言目录。
+- 修复“分析”“淬毒武器”“织法护手”“木炭烟幕弹”说明中的字面 `↵`，按英文基线恢复真实换行；补译 `Analyze`、`Gauntlets`、`Firebomb` 三个通用名称，并补回“织法护手”说明标题。
+- 完整补译 `scripts\SoD\c02abant.baf` 的 **205 条**队友闲聊，涵盖贝洛斯、科温、多恩、戴娜黑、埃德温、格林特、贾希拉、卡立德、米金、明斯克、涅拉、拉萨德、莎法娜、维康妮亚、沃格林、茜琳与德雷克；三条音效引用原样保留。
 
-- `tra\english\SETUP.TRA`（16 条：BG1 主线日志 10 条、天镜丽花 2 条、意外盟友 2 条、奥拉生平传记 1 篇）
-- `tra\english\BG2\journal.TRA`（16 条：剥皮者凶案、以经验为信 8 条、欲求和平先备战争 5 条、标题 2 条）
-- `tra\english\emily.tra`（24 条，艾米莉闲聊）
-- `tra\english\kale.tra`（20 条，卡莱闲聊）
-- `tra\english\vienxay.tra`（9 条，维恩赛挑衅）
-- `tra\english\worldmap.TRA`、`tra\english\BG2\worldmap.TRA`（各 1 条，地区名）
-- `tra\schinese\` 下全部同名中文副本（`LANGUAGE ~Schinese~` 分支指向这里）
+## 三、WeiDU 标记与脚本
 
-## 三、lib 层（全部就地改）
+- 全部源码中已清除 `<PRO_HIMHER>`。
+- 宾格或反身语境改用重复 `<CHARNAME>` 或自然中文表达，不以主格 `<PRO_HESHE>` 代替。
+- `<CHARNAME>`、`<PRO_HISHER>`、`<PRO_RACE>`、`<DAYNIGHT>`、`<DAYNIGHTALL>` 等其他标记按原句语义保留。
+- 修复了 `c0aura2j.d` 中重复或误用的代词、昼夜标记。
+- `c0aur25j.d` 的两条 `SetGlobal("C0AuraLumTheMad","GLOBAL",1)` 已按英文基线恢复，避免脚本动作被台词替换。
+- 字符串外的脚本条件、动作、变量名、编号与源码结构均未改动。
 
-- `aura_kit.tpa`（175,790 B）：职业名与说明（奇械师 / 幻术师／奇械师 / 女祭司／奇械师）、升级菜单（炼金 - 标准药水 / 爆炸物 / 高级药水）、法术矩阵 UI 串
-- `aura_items.tpa`（67,037 B）：全部物品名与 STATISTICS 描述块
-- `aura_sod.tpa`（8,765 B）：龙矛围攻相关内容
-- `aura_bg1.tpa`（67/67 条）：BG1 奥拉传记三段、樱色皮甲、`I Hate Bears!`、忍者系 NPC 名（凛光 / 迷 / 小太郎 / 斋藤忠桥 / 吹雪 / 卡古土 / 妖 / 蛟 / 空音明道）、冰水晶、奇怪的信、奥拉留字条、吹雪的记录
-- `aura_bg2.tpa`（498 条 + 4 篇长尾声）：法术名与说明、物品名与完整属性块、NPC 与生物名、音效台词、升级菜单、档案（Dossier）四篇、**BG2 四段结局长文**（独自远行 / 与伊莫恩同行 / 与 <CHARNAME> 成婚 / <CHARNAME> 登神）
-- `crossmod.tpa`（26 条安装日志）与 `crossmod_bg1.tpa`（12 条安装日志）
-- `aura_resources.tpa`：`Infusion: Blades/Bludgeon/Piercer/Missiles/Flames/Frost/Acid/Lightning` → 注能：刃 / 钝击 / 穿刺 / 飞弹 / 烈焰 / 冰霜 / 酸蚀 / 闪电
-- `effects\poison_weapon.tpa`（淬毒武器）、`effects\analyze.tpa`（分析）、`dialogue\BG2EE\crossmod\verrsza\verrsza.tpa`（织法护手、木炭烟幕弹）
+## 四、安装日志与 TRA
 
-## 四、对话层
+- `PRINT` 等玩家在游戏里看不到的安装期日志一律保留英文。
+- 本轮将旧汉化误译的 **41 条安装日志**恢复为英文，分布于 `aura_bg1.tpa`、`aura_kit.tpa`、`crossmod.tpa` 和 `crossmod_bg1.tpa`。
+- `tra\english\` 与 `tra\schinese\` 的七组同名 TRA 已逐组核对；当前对应文件内容一致并采用中文。
+- 保留工具库参数、JS/2DA 补丁代码、生物装备槽位串、文件名及拉丁语咒语等非中文内容。
 
-**主线 19 个 `.d`**：`dialogue\BGEE\`（`c0auraj.d`、`bc0aura.d`、`c0aura.d`、`c0aurap.d`、`c0fubuki.d`、`c0saito.d`）、`dialogue\SoD\`（`c02auraj.d`、`c02aura.d`）、`dialogue\BG2EE\`（`bc0aur25.d`、`c0aur25j.d`、`bc0aura2.d`、`c0aura2.d`、`c0aura2j.d`、`dialog.d`、`bg2talk.d`、`c0aura25.d`、`c0au01tk.d`、`fatesp.d`）、`dialogue\c0auin3.d`、`dialogue\c0aubow.d`、`dialogue\misc48_swap.d`、`artificer\dialogue\c0aualch.d`
+## 五、编码与格式
 
-**crossmod 对话 40 个 `.d`**（全部译尽）：
-`ascension`、`brynnlaw`、`dvaradime`、`fade`、`faldorn`、`foundling`、`lhannd`、`ooze_lounge`、`paina`、`sellswords`、`sirene`、`skie`（含 `eddard.d`）、`skitia`、`southern_edge`、`tangled_oak`、`totdg`、`verrsza\verr.d`、`walahnan`、`whin_hill`、`will`、`xan`、`xzele`、`yeslick`、`yoshimo_romance`、`yoshimo_remorse`、`yvette`（以上 BG2EE）；`drake`、`emily`、`glamvrock`、`helga`、`isra`、`kale`、`recorder`、`sirene`、`sotsc`、`vienxay`、`white`、`verrsza`（以上 BGEE）
-其中打油诗、`*拍拍*` `*呼噜*` `*啪 啪 啪*` `*剪*` `*拽*` 等拟声与括号旁白（`（拍拍她的头）`、义桑的"眼角余光"旁白）也都译了。
+- 源文件保持原有 UTF-8 BOM 状态与换行风格。
+- 字符串数量、`~...~` 分隔结构及字符串外代码骨架均与本轮修改前一致。
+- 保留原有多行物品说明和日志段落，仅清理本次改动字符串中的行尾多余空格；四处说明中的字面 `↵` 已按英文基线恢复为真实换行。
+- 未修改主 TP2，未改动名词工作簿。
 
-## 五、刻意保留英文的部分（非游戏内显示文本）
+## 六、验证结果
 
-- `lib\au_sequencer_menu.tpa`（82 处）、`worldmap\add_worldmap_tbl.tpa`（42 处）：JS 代码与 2DA 补丁脚本
-- `lib\a7#add_kit_ex.tpa`、`lib\fl#add_kit_ee.tpa`、`lib\functions.tph`：工具库报错信息与参数名
-- `CHAN09 * HELM07 BAG20 …`、`C0Aura C0Aura2P …`：生物装备槽位表与文件名列表（代码）
-- `SPLPROT.2DA - Stat out of Bounds.`：安装期 2DA 校验警告
-- `dialogue\BG2EE\c0aura2j.d` 的 `Caelum, Iustitia, Invocare！`：拉丁语咒语，按惯例保留原文（感叹号已改为全角）
-- `lib\aura_bg1.tpa` 的 `Installing content for Siege of Dragonspear...` 已改为中文"正在安装《龙矛围攻》内容……"
+- 独立结构审计：检查 **67 个改动源码文件、21,642 个字符串**，未发现字符串数量、非字符串代码、意外换行或占位符差异；四处换行修复均与英文基线一致。
+- `c02abant.baf` 的 205 条 `DisplayStringHead` 文本均含中文，英文漏译残留为 **0**；非文本代码骨架与补译前一致，三条音效引用完整。
+- 禁用标记扫描：`<PRO_HIMHER>` 残留为 **0**，字面 `↵` 残留为 **0**。
+- 中文安装日志扫描：残留为 **0**。
+- 七组 English/Schinese TRA 副本一致性检查通过。
+- `git diff --check` 通过。
+- WeiDU 24500 成功解析主 TP2，并列出 **15 个组件**。
+- WeiDU 批量解析 **48 个改动 D 文件**，未发现语法错误。无游戏环境下的外部 DLG/IDS 依赖警告不属于译文语法错误；BAF 的完整编译仍需实际游戏 IDS 资源。
 
-## 六、编码与格式
+## 七、安装与回滚
 
-- 全部源文件：**UTF-8 无 BOM**，换行保持原样（CRLF 未归一）
-- `~` 一律保持半角英文波浪号，`~` 之内使用中文全角标点
-- 原有多行结构（`↵↵` 空行、日志条目的段落间隔）逐条核对保留
-- WeiDU 变量原样保留：`<CHARNAME>`、`<PRO_HISHER>`、`<PRO_MANWOMAN>`、`<PRO_RACE>`、`<SIRMAAM>` 等
-- 未改任何脚本动作、`Global()`、`SetGlobal()`、`StartDialogueNoSet()` 之类的代码行
+1. 按 `Aura_crossmod与安装顺序.md` 的顺序安装前置 NPC 模组，再安装 Aura，以确保 crossmod 内容生效。
+2. 安装时选择 **Schinese**；游戏使用的 `lang\zh_CN\dialog.tlk` 需支持 UTF-8。
+3. 若安装报 `ERROR: No translation provided for @N`，应检查所选语言的 TRA 编号是否连续。
+4. 若个别物品或生物仍显示旧文本，需检查 `items\`、`spells\`、`creatures\` 中预编译文件的 strref；本轮结构审计不覆盖二进制资源。
+5. 回滚使用 Git 历史，不依赖 `.bak` 文件。
 
-## 七、安装相关
+## 八、术语对照（摘）
 
-1. 先按 `Aura_crossmod与安装顺序.md` 里的 5 步顺序装前置 NPC mod，再装 Aura，crossmod 才会生效。
-2. 语言选 **Schinese**；存档文本写入 `lang\zh_CN\dialog.tlk` 需为 UTF-8。
-3. 若安装报 `ERROR: No translation provided for @N`，说明所选语言的 tra 编号断档——本模组已把 `tra\english` 与 `tra\schinese` 都补齐，不应再出现。
-4. 装完若发现个别台词仍是英文，多半是 `items\` / `spells\` / `creatures\` 预编译文件里的 strref（二进制，未逐条核）；把该文件删掉让 WeiDU 重新编译即可。
+模组专名：奥拉 / 奥蕾莉亚·密涅瓦·伊芙琳·荧烁 / 密涅瓦·荧烁 / 凯罗斯·荧烁 / 兰檀 / 山樱 / 寂灭 / 灵眸 / 艾洛奇 / 桑巴尔学院 / 第十一工坊 / 第四工坊 / 极终会 / 执法者 / 以经验为信 / 欲求和平，先备战争。
 
-## 八、备份与回滚
+原作专名：茜琳 / 伊尔玛特 / 凯拉·白银 / 奥恩·白银 / 沙洛佛克 / 艾瑞尼卡斯 / 善最 / 姚恩 / 姚森 / 戴娜黑 / 涅拉 / 阿罗拉 / 科朗 / 寇根 / 多茂子 / 瓦罗 / 伊尔明斯特。
 
-- 每个被改文件旁有 `<文件名>.bak`；把 `.bak` 覆盖回原名即可恢复英文原版。
-- 译表分片（可复用的中文对照）在 `C:\Users\yuyou\.doubao\lark-chats\2026-11-09\new-chat-1\aura\`，`_zh_u_a.tsv` ～ `_zh_u_em.tsv` 等 127 个。
-
-## 九、术语对照（摘）
-
-档案 / 监察官 / 阿斯克勒庇俄斯·科瓦尔 / 莉莉安·科瓦尔 / 拉菲莉亚枯萎症 / 哈鲁阿 / 波西亚 / 《炼金术二十七论》 / 卡里迪乌斯·米拉索斯·马格努森 / 奥瑞莉亚·密涅瓦·伊芙琳·格利默夏恩（奥瑞莉亚） / 戴达罗斯·迪内尔斯特兰德 / 格拉菲拉·迪内尔斯特兰德 / 凯罗斯·格利默夏恩 / 莉罗 / 桑巴尔学院 / 第十一工坊（兵器设计） / 第四工坊（生涯工艺） / 艾罗奇 / 奥库卢斯 / 执法者 / 吉尔伯特·阿巴坦杰洛 / 里斯·斯普罗克特 / 密涅瓦·格利默夏恩 / 太阳射手 / 泰坦 / 极终会 / 以经验为信 / 欲求和平，先备战争 / 皮可·詹森 / 朱诺 / 露娜 / 埃利达努斯 / 菲洛 / 莉塔
-
-物品法术：洞察护手 / 巨人之锤 / 机关锤 / 烟粉 / 撬棍 / 火焰·霜冻·大地·电击·奥术水晶 / 泰坦之瓶 / 奥拉的狂野浪涌增幅器 / 急速浪涌 / 毒之裹·毒之霾·毒之爆 / 赤铜龙吐息 / 齿轮坠击 / 燃烧之冠 / 火焰之冠"维尔-索恩" / 裂魂 / 魂刃"空诸所有" +5 / 嗜血者 / 第三只眼 / 首读之戒：圣者学者 / 许愿石 / 贵族之刃 / 电击刃 / 睿智 / 感电 / 幽霜之牙 +4 / 无限之钥 +3 / 迅雷 +3 / 冬之长弓"白雪" +3 / 余烬之矛 +2 / 烈焰之帷——"因纳兹-卡瓦" / 织发斗篷 / 处女们的哀嚎 / 织法护手 / 木炭烟幕弹 / 淬毒武器 / 分析
-
-属性块固定译法：`属性数据：` / `装备能力：` / `充能能力：` / `战斗能力：` / `防御等级：` / `零级命中值` / `伤害类型` / `速度值` / `擅长类型` / `类型：单手·双手` / `需求：` / `重量` / `对抗……豁免：+N` / `持续时间：` / `特殊：` / `免疫恐惧` / `副手零级命中值：+4` / `通过对吐息武器豁免（-2）` / `不禁止施法` / `每回合回复 N 点生命值`
+属性块：`数据资料：` / `装备能力：` / `充能能力：` / `战斗能力：` / `防御等级：` / `零级命中值：` / `伤害力：` / `使用速度：` / `武器特长类别：` / `有效距离：` / `影响范围：` / `特殊功能：` / `需求：` / `重量：`。

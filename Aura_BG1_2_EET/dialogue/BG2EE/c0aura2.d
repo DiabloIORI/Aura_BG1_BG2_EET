@@ -132,7 +132,7 @@ CHAIN C0AURA2 a03.4
 ~谢谢帮忙。我刚还在担心若没人插手我得怎么办……我也许得真的伤他们。~
 END
 ++ ~你没事吧？那些人看起来很想伤你。~ + a03.6
-++ ~我猜你就是奥拉，那位兰坦的奇械师？~ + a03.7
+++ ~我猜你就是奥拉，那位兰檀的奇械师？~ + a03.7
 ++ ~嗯，今天算你走运。下次也许就不会了。~ + a03.8
 
 CHAIN C0AURA2 a03.5
@@ -233,7 +233,7 @@ DO ~SetGlobal("C0AuraBegin","GLOBAL",11)~
 == C0APICO ~欢迎回来，奥拉小姐！壶里有茶，想喝就喝。~
 == JANJ IF ~InParty("JAN")~ THEN ~哦，天哪……我不在的时候，这地方改善了不少，不是吗？~
 == JAHEIRAJ IF ~InParty("JAHEIRA") Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN ~看来她混得不错。~
-== C0AURA2 ~我很久没有自己的地方干活了，所以真感激简森家给了我这间屋。它对我帮助极大。~
+== C0AURA2 ~我很久没有自己的地方干活了，所以真感激姚森家给了我这间屋。它对我帮助极大。~
 END
 ++ ~相当不错。~ + b1.1
 ++ ~你这里的东西很有意思。~ + b1.1
@@ -272,9 +272,9 @@ StartCutsceneMode()
 StartCutscene("c0acut2")~ EXIT
 
 CHAIN IF WEIGHT #-1 ~Global("C0AuraBegin","GLOBAL",3) !Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN C0AURA2 INTRO-DIALOG-1-1a
-~呃……<DAYNIGHTALL>好。我该谢哪位？<DAYNIGHTALL>好。~ [C0BLANK]
+~呃……<DAYNIGHTALL>好。我有幸遇见的是哪位？~ [C0BLANK]
 END
-++ ~我叫<CHARNAME>。听说这里有位兰坦的奇械师，想来认识一下。~ + INTRO-DIALOG-2
+++ ~我叫<CHARNAME>。听说这里有位兰檀的奇械师，想来认识一下。~ + INTRO-DIALOG-2
 ++ ~我叫<CHARNAME>。老实说，我只是好奇是什么弄出这么大动静。~ + INTRO-DIALOG-2
 
 CHAIN IF WEIGHT #-1 ~Global("C0AuraBegin","GLOBAL",3) Global("C0AuraKnowsBG1","GLOBAL",1)~ THEN C0AURA2 INTRO-DIALOG-1-1b
@@ -358,7 +358,7 @@ CHAIN IF WEIGHT #-1 ~Global("C0AuraBegin","GLOBAL",11) !Global("C0AuraKnowsBG1",
 ~真抱歉我没能收拾一下。近来我没准备会有客人。~ [C0BLANK]
 DO ~SetGlobal("C0AuraBegin","GLOBAL",12)~
 == C0AURA2 IF ~InParty("JAN")~ THEN ~哦，对了，这是皮可的堂亲吗？我到刚才都没见过他。终于见到你真好。~
-== JANJ IF ~InParty("JAN")~ THEN ~是，也很高兴见到你。我好久没碰到兰坦来的人了。那儿如今怎么样？希望人们还没把自己炸上天。那会是巨大的损失。更别说收拾起来一团糟。~
+== JANJ IF ~InParty("JAN")~ THEN ~是，也很高兴见到你。我好久没碰到兰檀来的人了。那儿如今怎么样？希望人们还没把自己炸上天。那会是巨大的损失。更别说收拾起来一团糟。~
 == C0AURA2 IF ~InParty("JAN")~ THEN ~呃，我很久没回家了，可若我收到的信还算数，那他们确实没有……~
 == JANJ IF ~InParty("JAN")~ THEN ~哦，好。那样的话，我希望不久能听到些老友的消息。那么，别管我。你们跟<CHARNAME>说话，我就享用这壶好茶。<PRO_HESHE>当然没有我的机智与派头，可<PRO_HESHE>毕竟是领头的。*啜* 啊……比不上我们家乡的芜菁叶茶，可排得很近的第二。~
 == C0AURA2 ~总之，很高兴认识你，<CHARNAME>。我从没想到会在这种地方遇上博德之门的著名英雄！~
@@ -371,7 +371,7 @@ CHAIN C0AURA2 INTRO-DIALOG-2-1
 ~其实我不久前也在博德之门。可惜我们没在那儿碰上，可我听过所有你阻止战争的那些英雄事迹！~
 = ~在安姆关于你的传说不多，可我想这也说得通……听说门城那边想对一切保持沉默，所以我在事发时正好在那儿，真是走运。~
 END
-++ ~说起来，我觉得我们以前见过，很短暂……在贝雷戈斯特？~ + INTRO-DIALOG-2-2
+++ ~说起来，我觉得我们以前见过，很短暂……在贝尔苟斯特？~ + INTRO-DIALOG-2-2
 ++ ~那我们以前没见过真是奇迹。我肯定会记得你。~ + INTRO-DIALOG-2-3
 
 CHAIN C0AURA2 INTRO-DIALOG-2-2
@@ -384,7 +384,7 @@ CHAIN C0AURA2 INTRO-DIALOG-2-3
 EXTERN C0AURA2 INTRO-DIALOG-2-4
 
 CHAIN C0AURA2 INTRO-DIALOG-2-4
-~好，我该正式自我介绍。我是奥瑞莉亚·格利默夏恩，请叫我奥拉。我是兰坦的学者与奇械师。~
+~好，我该正式自我介绍。我是奥蕾莉亚·荧烁，请叫我奥拉。我是兰檀的学者与奇械师。~
 END
 + ~!Global("C0AuraBattleTalk","GLOBAL",1)
 CheckStatGT(Player1,11,INT)
@@ -396,8 +396,8 @@ OR(3)
 CheckStatGT(Player1,15,INT)
 Class(Player1,FIGHTER)
 Kit(Player1,FERALAN)~ + ~你是学者，可我注意到你穿着盔甲，也看得出你弓术熟练……我说错了吗？~ DO ~SetGlobal("C0AuraBattleTalk","GLOBAL",1) SetGlobal("C0AuraJoinTalk","MYAREA",1)~ + INTRO-DIALOG-2-5
-+ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰坦学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
-+ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰坦的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
++ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰檀学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
++ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰檀的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
 ++ ~跟你聊得挺愉快，可我怕得走了。~ + INTRO-DIALOG-2-9
 
 CHAIN C0AURA2 INTRO-DIALOG-2-5
@@ -405,15 +405,15 @@ CHAIN C0AURA2 INTRO-DIALOG-2-5
 = ~嘿嘿……好眼力。我不是战士，可作为旅行的学者，有时你需要保护自己的能力……不过我想这不用我说。~
 = ~可我真没那么厉害。我肯定没有你的经验，很多时候我得靠那边那大块头。~
 END
-+ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~说到这个……你那台构造体真了不起。是兰坦的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
-+ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰坦学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
++ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~说到这个……你那台构造体真了不起。是兰檀的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
++ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰檀学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
 + ~Global("C0AuraJoinTalk","MYAREA",1)~ + ~你若路上有经验，我正需要盟友。有兴趣加入我吗？~ + INTRO-JOINME
 ++ ~跟你聊得挺愉快，可我怕得走了。~ + INTRO-DIALOG-2-9
 
 CHAIN C0AURA2 INTRO-DIALOG-2-6
 ~哦……这正是那个问题，不是吗？其实我很久没回家了。我，呃……几年前离开，去游历世界，好了解、体验世界的其余部分。~
-= ~兰坦不算太远，也是个好地方，可它太与世隔绝。这几年我学到的许多东西，在家怎么也学不到。~
-= ~我在安姆待得不算久。可侏儒在这儿找地方不容易，我运气好，简森家好心给了我住处和干活的地方。若不是这样，我大概不会在这儿。~
+= ~兰檀不算太远，也是个好地方，可它太与世隔绝。这几年我学到的许多东西，在家怎么也学不到。~
+= ~我在安姆待得不算久。可侏儒在这儿找地方不容易，我运气好，姚森家好心给了我住处和干活的地方。若不是这样，我大概不会在这儿。~
 END
 ++ ~你说你走遍世界？你还去过哪儿？~ DO ~SetGlobal("C0AuraJoinTalk","MYAREA",1)~ + INTRO-DIALOG-2-7
 + ~!Global("C0AuraBattleTalk","GLOBAL",1)
@@ -426,12 +426,12 @@ OR(3)
 CheckStatGT(Player1,15,INT)
 Class(Player1,FIGHTER)
 Kit(Player1,FERALAN)~ + ~你是学者，可我注意到你穿着盔甲，也看得出你弓术熟练……我说错了吗？~ DO ~SetGlobal("C0AuraBattleTalk","GLOBAL",1) SetGlobal("C0AuraJoinTalk","MYAREA",1)~ + INTRO-DIALOG-2-5
-+ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰坦的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
++ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰檀的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
 + ~Global("C0AuraJoinTalk","MYAREA",1)~ + ~你若路上有经验，我正需要盟友。有兴趣加入我吗？~ + INTRO-JOINME
 ++ ~跟你聊得挺愉快，可我怕得走了。~ + INTRO-DIALOG-2-9
 
 CHAIN C0AURA2 INTRO-DIALOG-2-7
-~嗯，全数出来要些时间，可真是各种各样。谷区、阿格拉隆德、琼达斯……北方去得少些，听说在那儿活下来很苦……也去过费伦以外的几片土地——玛兹特克和卡拉-图……其实我不久前还在科祖库拉住过几年。~
+~嗯，全数出来要些时间，可真是各种各样。谷地、阿格拉隆德、琼达斯……北方去得少些，听说在那儿活下来很苦……也去过费伦以外的几片土地——玛兹提卡和卡拉-图……其实我不久前还在山樱住过几年。~
 DO ~SetGlobal("C0AuraBackgroundTalk","MYAREA",1)~ 
 = ~多半时候我不是一个人，可我很久前失散了随行的人，早在我定居这儿之前……那可是个长故事。~
 END
@@ -445,12 +445,12 @@ OR(3)
 CheckStatGT(Player1,15,INT)
 Class(Player1,FIGHTER)
 Kit(Player1,FERALAN)~ + ~你是学者，可我注意到你穿着盔甲，也看得出你弓术熟练……我说错了吗？~ DO ~SetGlobal("C0AuraBattleTalk","GLOBAL",1) SetGlobal("C0AuraJoinTalk","MYAREA",1)~ + INTRO-DIALOG-2-5
-+ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰坦的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
++ ~!Global("C0AuraConstructTalk","MYAREA",1)~ + ~我注意到那边那台相当了不起的构造体。那是兰檀的手艺吗？~ DO ~SetGlobal("C0AuraConstructTalk","MYAREA",1)~ + INTRO-DIALOG-2-8
 + ~Global("C0AuraJoinTalk","MYAREA",1)~ + ~你若路上有经验，我正需要盟友。有兴趣加入我吗？~ + INTRO-JOINME
 ++ ~跟你聊得挺愉快，可我怕得走了。~ + INTRO-DIALOG-2-9
 
 CHAIN C0AURA2 INTRO-DIALOG-2-8
-~哦，是的。那是兰坦的古老手艺，用金属和钟表机构制成。设计相当复杂，可多数有足够经验的发明家都能不太费劲地造出来。~
+~哦，是的。那是兰檀的古老手艺，用金属和钟表机构制成。设计相当复杂，可多数有足够经验的发明家都能不太费劲地造出来。~
 == JANJ IF ~InParty("JAN")~ THEN ~我得说，我们一进来，那大块头就吸住了我的眼。我在想能不能弄两台来打理我们的园子？~
 == C0AURA2 ~概念上跟法师的魔像差别不大。不过我们不太喜欢冲突，所以多半用于重型建造。不过我这台改成了能上战场的，因为我时不时得进些危险境地。~
 END
@@ -464,7 +464,7 @@ OR(3)
 CheckStatGT(Player1,15,INT)
 Class(Player1,FIGHTER)
 Kit(Player1,FERALAN)~ + ~你是学者，可我注意到你穿着盔甲，也看得出你弓术熟练……我说错了吗？~ DO ~SetGlobal("C0AuraBattleTalk","GLOBAL",1) SetGlobal("C0AuraJoinTalk","MYAREA",1)~ + INTRO-DIALOG-2-5
-+ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰坦学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
++ ~!Global("C0AuraBackgroundTalk","MYAREA",1)~ + ~一位兰檀学者到底在安姆这儿做什么？~ + INTRO-DIALOG-2-6
 + ~Global("C0AuraJoinTalk","MYAREA",1)~ + ~你若路上有经验，我正需要盟友。有兴趣加入我吗？~ + INTRO-JOINME
 ++ ~跟你聊得挺愉快，可我怕得走了。~ + INTRO-DIALOG-2-9
 
@@ -473,7 +473,7 @@ CHAIN C0AURA2 INTRO-DIALOG-2-9
 == C0AURA2 ~其实……我有件事想求你，<CHARNAME>。若不太麻烦你，你愿不愿让我加入？~
 == C0AURA2 IF ~!Class(Myself,MAGE_ALL) !Class(Myself,CLERIC_ALL)~ ~我知道你是经验丰富的旅人，我没有能与你相比的功绩，可我觉得我还有更多要学，光靠我自己的力量，我怕过不了前头的试炼。我擅长机械与炼金，也会使弓。我肯定不拖你后腿！~
 == C0AURA2 IF ~Class(Myself,MAGE_ALL)~ ~我知道你是经验丰富的旅人，我没有能与你相比的功绩，可我觉得我还有更多要学，光靠我自己的力量，我怕过不了前头的试炼。我擅长机械与炼金，也会使弓。除了符文法术，我也懂一点普通魔法。我肯定不拖你后腿！~
-== C0AURA2 IF ~Class(Myself,CLERIC_ALL)~ ~我知道你是经验丰富的旅人，我没有能与你相比的功绩，可我觉得我还有更多要学，光靠我自己的力量，我怕过不了前头的试炼。我擅长机械与炼金，也会使弓。多亏在科祖库拉受的训练，我也懂一点神术。我肯定不拖你后腿！~
+== C0AURA2 IF ~Class(Myself,CLERIC_ALL)~ ~我知道你是经验丰富的旅人，我没有能与你相比的功绩，可我觉得我还有更多要学，光靠我自己的力量，我怕过不了前头的试炼。我擅长机械与炼金，也会使弓。多亏在山樱受的训练，我也懂一点神术。我肯定不拖你后腿！~
 END
 ++ ~我当然不介意多些同伴。~ + INTRO-JOINME
 + ~NumInPartyGT(1)~ + ~我怕我现在需要的同伴都齐了。~ + INTRO-JOINME-NO
@@ -491,14 +491,14 @@ END
 CHAIN C0AURA2 INTRO-DIALOG-3-1
 ~我看见了步道上出的事。嗯……我先听说了，然后去看残局……我吓坏了。看那破坏的惨状，我以为也许是烟火药事故。~
 == C0AURA2 IF ~InParty("JAN")~ THEN ~我也没料到你已经见过了皮可的堂亲。我到刚才自己都没见过他。终于见到你真好。~
-== JANJ IF ~InParty("JAN")~ THEN ~是，也很高兴见到你。我好久没碰到兰坦来的人了。那儿如今怎么样？希望人们还没把自己炸上天。那会是巨大的损失。更别说收拾起来一团糟。~
+== JANJ IF ~InParty("JAN")~ THEN ~是，也很高兴见到你。我好久没碰到兰檀来的人了。那儿如今怎么样？希望人们还没把自己炸上天。那会是巨大的损失。更别说收拾起来一团糟。~
 == C0AURA2 IF ~InParty("JAN")~ THEN ~呃，我很久没回家了，可若我收到的信还算数，那他们确实没有……~
 == JANJ IF ~InParty("JAN")~ THEN ~哦，好。那样的话，我希望不久能听到些老友的消息。那么，别管我。你们跟<CHARNAME>说话，我就享用这壶好茶。<PRO_HESHE>当然没有我的机智与派头，可<PRO_HESHE>毕竟是领头的。*啜* 啊……比不上我们家乡的芜菁叶茶，可排得很近的第二。~
 == C0AURA2 IF ~InParty("JAN")~ THEN ~总之……我刚才说到哪儿了？哦，对。步道上出的事。~
 == C0AURA2 ~这多半是猜的……可我想那跟你有关吧？~
 END
-+ ~Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~事发时我在场。兜帽法师带走了该负责的人……还有爱蒙。~ + INTRO-DIALOG-3-3
-+ ~!Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~事发时我在场。兜帽法师带走了该负责的人……还有我的朋友。~ + INTRO-DIALOG-3-4
++ ~Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~事发时我在场。蒙面法师会带走了该负责的人……还有爱蒙。~ + INTRO-DIALOG-3-3
++ ~!Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~事发时我在场。蒙面法师会带走了该负责的人……还有我的朋友。~ + INTRO-DIALOG-3-4
 + ~Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~这种事好像总只落到我头上，不是吗？~ + INTRO-DIALOG-3-5
 ++ ~我与此事无关。那全是我被抓我的那个法师干的。~ + INTRO-DIALOG-3-6
 ++ ~你说我牵涉其中，也不算全错，我想。~ + INTRO-DIALOG-3-7
@@ -513,7 +513,7 @@ CHAIN C0AURA2 INTRO-DIALOG-3-3
 EXTERN C0AURA2 INTRO-DIALOG-3-7
 
 CHAIN C0AURA2 INTRO-DIALOG-3-4
-~兜帽法师带走了——？哦，对不起。~
+~蒙面法师会带走了——？哦，对不起。~
 EXTERN C0AURA2 INTRO-DIALOG-3-7
 
 CHAIN C0AURA2 INTRO-DIALOG-3-5
@@ -537,19 +537,19 @@ END
 CHAIN C0AURA2 INTRO-DIALOG-3-8
 ~我知道，对吧？我们在剑湾上上下下冒险时，我觉得日子过得飞快，可分开之后，忽然觉得日子长了好多。~
 == C0AURA2 IF ~Global("C0AuraRomanceActive","GLOBAL",1)~ THEN ~我真的想你了，你知道。我总忍不住想还能不能再见到你……~
-== C0AURA2 ~嗯，就像老兰坦语说的：“pasientia cul es sathienae”——呃，就是说，有时你只需要耐心，对吧？~
+== C0AURA2 ~嗯，就像老兰檀语说的：“pasientia cul es sathienae”——呃，就是说，有时你只需要耐心，对吧？~
 END
-++ ~你到底怎么跟简森家住到一起的？~ + INTRO-DIALOG-3-9
+++ ~你到底怎么跟姚森家住到一起的？~ + INTRO-DIALOG-3-9
 + ~Global("C0AuraRomanceActive","GLOBAL",1)~ + ~我现在需要盟友，奥拉。你愿意再与我同行吗？~ + INTRO-JOINME-ROMANCE
 + ~Global("C0AuraKnowsBG1","GLOBAL",1) !Global("C0AuraRomanceActive","GLOBAL",1)~ + ~我现在需要盟友，奥拉。你愿意再与我同行吗？~ + INTRO-JOINME-BG1
 + ~!Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~我现在需要盟友，奥拉。你愿意加入我吗？~ + INTRO-JOINME
 ++ ~暂时没事。抱歉打扰你。~ + INTRO-GOODBYE
 
 CHAIN C0AURA2 INTRO-DIALOG-3-9
-~嗯，老实说……真是撞了大运。我们被迫分开后，我决定南下回兰坦。~
+~嗯，老实说……真是撞了大运。我们被迫分开后，我决定南下回兰檀。~
 = ~我一路到了阿斯卡特拉。这儿的人不待见侏儒，可我想这大概最容易租到回家的船……可当时没有愿意去那边的船。~
 = ~我在城里逛时，在桥区碰见凯莉在摆摊。几个混混不喜欢她卖的东西在骚扰她，我只得插手，用我的发条仆役把他们吓跑。~
-= ~之后我跟凯莉聊，知道了她家的生意，还有近来不太景气。我告诉他们我来自兰坦，他们就把工坊让给我住，从此待我如家人。我甚至有机会好久以来第一次写信回家。我很感激他们。~
+= ~之后我跟凯莉聊，知道了她家的生意，还有近来不太景气。我告诉他们我来自兰檀，他们就把工坊让给我住，从此待我如家人。我甚至有机会好久以来第一次写信回家。我很感激他们。~
 END
 + ~Global("C0AuraRomanceActive","GLOBAL",1)~ + ~我现在需要盟友，奥拉。你愿意再与我同行吗？~ + INTRO-JOINME-ROMANCE
 + ~Global("C0AuraKnowsBG1","GLOBAL",1) !Global("C0AuraRomanceActive","GLOBAL",1)~ + ~我现在需要盟友，奥拉。你愿意再与我同行吗？~ + INTRO-JOINME-BG1
@@ -571,17 +571,17 @@ EXTERN C0AURA2 INTRO-JOINME-1
 CHAIN C0AURA2 INTRO-JOINME-1
 ~我带着便携工具包、炼金本事和我的太阳射手。我也许不是最好的战士，可我肯定还是对你有用的！~
 END
-+ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%) Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~我该先跟你说说我们的任务。步道那场事里，爱蒙被兜帽法师抓走了，我要去救她。会有相当的危险。~ + INTRO-JOINME-2
-+ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%) !Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~我该先跟你说说我们的任务。我的一位老友，爱蒙，在步道那场事里被兜帽法师抓走了，我要去救她。会有相当的危险。~ + INTRO-JOINME-3
-+ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%)~ + ~好。不过你该知道，我在追一个叫爱瑞尼库斯的强大法师。就是他抓了我、折磨我，我打算找到他。会很危险。~ + INTRO-JOINME-4
++ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%) Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~我该先跟你说说我们的任务。渥金商场那场事里，爱蒙被蒙面法师会抓走了，我要去救她。会有相当的危险。~ + INTRO-JOINME-2
++ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%) !Global("C0AuraKnowsBG1","GLOBAL",1)~ + ~我该先跟你说说我们的任务。我的一位老友，爱蒙，在渥金商场那场事里被蒙面法师会抓走了，我要去救她。会有相当的危险。~ + INTRO-JOINME-3
++ ~GlobalLT("chapter","GLOBAL",%bg2_chapter_4%)~ + ~好。不过你该知道，我在追一个叫艾瑞尼卡斯的强大法师。就是他抓了我、折磨我，我打算找到他。会很危险。~ + INTRO-JOINME-4
 ++ ~好，我们走。~ DO ~SetGlobal("C0AuraQuest1","GLOBAL",1) JoinParty()~ + INTRO-JOINME-5
 
 CHAIN C0AURA2 INTRO-JOINME-2
-~爱蒙也是我的朋友，所以若救她意味着冒险，我不怕。我知道兜帽法师很强，可那正说明你需要能得到的全部帮助。我会尽力帮你，<CHARNAME>。~
+~爱蒙也是我的朋友，所以若救她意味着冒险，我不怕。我知道蒙面法师会很强，可那正说明你需要能得到的全部帮助。我会尽力帮你，<CHARNAME>。~
 EXTERN C0AURA2 INTRO-JOINME-5
 
 CHAIN C0AURA2 INTRO-JOINME-3
-~她对你这么重要，那若救她意味着冒险，我不怕。我知道兜帽法师很强，可那正说明你需要能得到的全部帮助。我会尽力帮你，<CHARNAME>。~
+~她对你这么重要，那若救她意味着冒险，我不怕。我知道蒙面法师会很强，可那正说明你需要能得到的全部帮助。我会尽力帮你，<CHARNAME>。~
 EXTERN C0AURA2 INTRO-JOINME-5
 
 CHAIN C0AURA2 INTRO-JOINME-4
@@ -771,14 +771,14 @@ EXIT
 
 CHAIN BC0AURA2 CRAFT
 ~当然！记住，我要造什么，都需要设计图和零件。看看你手上的东西我能做什么……~
-== BC0AURA2 IF ~PartyHasItem("c0anotea")~ THEN ~那是扬写的改进他发射器的设计图。我，呃，不确定能有多成功，可值得一试。~ [C0SCROLL]
+== BC0AURA2 IF ~PartyHasItem("c0anotea")~ THEN ~那是姚恩写的改进他发射器的设计图。我，呃，不确定能有多成功，可值得一试。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote3")~ THEN ~接地符文护甲……是我曾叔祖设计的，你知道。先提醒一句……它比穿上护甲要讲究些技术。你若不够聪明、弄不懂它怎么运作，你被它电着的危险比敌人还大。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote4")~ THEN ~哦，闪现之靴。造起来真好玩，穿在脚上也比相位之靴可靠得多。也不贵。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote5")~ THEN ~还有高等射手护腕。谁戴上它都不会射偏。造起来很棘手，可很强。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote6")~ THEN ~啊……还有加拉林大师的宝珠。我从没试过造它，可它是强大的反魔法工具。不过造起来有点贵。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote7")~ THEN ~公羊之戒，嗯？那是件精巧的魔法物品。照设计图上详述的改进，我能让它的魔力冲击强得多。~ [C0SCROLL]
 == BC0AURA2 IF ~PartyHasItem("c0anote8")~ THEN ~智力头带！马里乌斯叔叔有一条他设计的、带独特强化的。我想我总算把他的技法理出来了，只要有对的零件就能复制。~ [C0SCROLL]
-== BC0AURA2 IF ~PartyHasItem("c0anote9")~ THEN ~还有破法者，由工艺女师阿瓦莉注册专利……那设计在兰坦是受限知识，因为有人滥用力量，可我，呃……自己学会了那技法。别问怎么学的。它能破任何魔法防护。~ [C0SCROLL]
+== BC0AURA2 IF ~PartyHasItem("c0anote9")~ THEN ~还有破法者，由工艺女师阿瓦莉注册专利……那设计在兰檀是受限知识，因为有人滥用力量，可我，呃……自己学会了那技法。别问怎么学的。它能破任何魔法防护。~ [C0SCROLL]
 END
 IF ~OR(8)
 PartyHasItem("c0anote3")
@@ -979,11 +979,11 @@ CHAIN C0AURA2J CHAPTER-2-DEFAULT-1
 EXIT
 
 CHAIN C0AURA2J CHAPTER-2-MAGE
-~你知道贫民区那个大球体吗，就在简森家附近？我听说兜帽法师一直在找进去的办法。我想他们在行政区有个代表。我们何不去见见他们，看有没有活给我们干？~
+~你知道贫民区那个大球体吗，就在姚森家附近？我听说蒙面法师会一直在找进去的办法。我想他们在行政区有个代表。我们何不去见见他们，看有没有活给我们干？~
 EXIT
 
 CHAIN C0AURA2J CHAPTER-2-BARD
-~你知道五弦琴酒馆吗，<CHARNAME>？印记剧团是一班在酒馆下面戏台上演戏的伶人。我看过他们几出戏……太棒了。我们有机会何不去看看？~
+~你知道五酒壶旅店吗，<CHARNAME>？印记城剧团是一班在酒馆下面戏台上演戏的伶人。我看过他们几出戏……太棒了。我们有机会何不去看看？~
 EXIT
 
 CHAIN C0AURA2J CHAPTER-2-CLERIC
@@ -991,7 +991,7 @@ CHAIN C0AURA2J CHAPTER-2-CLERIC
 EXIT
 
 CHAIN C0AURA2J CHAPTER-2-DRUID
-~我来安姆后一直想去贸市。据说它是城外最富的贸易中心之一。也许我们还能找到些兰坦的手艺品！~
+~我来安姆后一直想去商贸集会。据说它是城外最富的贸易中心之一。也许我们还能找到些兰檀的手艺品！~
 EXIT
 
 CHAIN C0AURA2J CHAPTER-2-ALLGOLD
@@ -1003,7 +1003,7 @@ CHAIN C0AURA2J CHAPTER-3-ARAN
 EXIT
 
 CHAIN C0AURA2J CHAPTER-3-BODHI-1
-~你觉得波蒂真打算帮我们吗，<CHARNAME>？~
+~你觉得芭荻真打算帮我们吗，<CHARNAME>？~
 END
 ++ ~我想是的。~ + CHAPTER-3-BODHI-1-1
 ++ ~谁知道。~ + CHAPTER-3-BODHI-1-2
@@ -1041,7 +1041,7 @@ CHAIN C0AURA2J CHAPTER-5
 EXIT
 
 CHAIN C0AURA2J CHAPTER-6-BODHI-ALIVE
-~波蒂对我们和对别人做了这么多之后，我甚至不打算假装我不高兴有机会阻止他们的邪恶。就算这只是留给我们的又一个任务，我们也……尽力把它做完。~
+~芭荻对我们和对别人做了这么多之后，我甚至不打算假装我不高兴有机会阻止他们的邪恶。就算这只是留给我们的又一个任务，我们也……尽力把它做完。~
 EXIT
 
 CHAIN C0AURA2J CHAPTER-6-BODHI-DEAD
@@ -1049,7 +1049,7 @@ CHAIN C0AURA2J CHAPTER-6-BODHI-DEAD
 EXIT
 
 CHAIN C0AURA2J CHAPTER-7-SULDAN
-~苏达尼斯尔，它……很美。太美了，我简直能拿它跟我的故乡比……我只希望没有这么多破坏和死亡。我想阻止它。求你，我们救他们。所有人。~
+~索丹尼斯拉，它……很美。太美了，我简直能拿它跟我的故乡比……我只希望没有这么多破坏和死亡。我想阻止它。求你，我们救他们。所有人。~
 EXIT
 
 CHAIN C0AURA2J CHAPTER-7-HELL
@@ -1126,8 +1126,8 @@ CHAIN C0AURA2J QUESTIONS
 END
 + ~Global("C0AuraBG2Quest1","GLOBAL",40)
    GlobalGT("C0AuraBG2Quest1Retrospective","GLOBAL",0)~ + ~你看到阿斯克勒庇俄斯那些之后似乎很受震动。你想谈吗？~ DO ~SetGlobal("C0AuraBG2Quest1Retrospective","GLOBAL",1)~ + QUEST1RETROSPECTIVE
-+ ~Global("C0AuraBookMerchant","GLOBAL",1)~ + ~那么，跟我说说“奥瑞莉亚·怀特”……~ DO ~SetGlobal("C0AuraBookMerchant","GLOBAL",2)~ + STORYBOOK
-++ ~我想多了解一点兰坦。~ + LANTAN
++ ~Global("C0AuraBookMerchant","GLOBAL",1)~ + ~那么，跟我说说“奥蕾莉亚·怀特”……~ DO ~SetGlobal("C0AuraBookMerchant","GLOBAL",2)~ + STORYBOOK
+++ ~我想多了解一点兰檀。~ + LANTAN
 + ~NumInPartyGT(2)~ + ~你觉得我们的同伴怎么样？~ + COMPANIONS
 ++ ~算了。~ EXIT
 
@@ -1168,43 +1168,43 @@ CHAIN C0AURA2J QUEST1RETROSPECTIVE-2
 
 CHAIN C0AURA2J STORYBOOK-1A
       ~不是——哦，好吧。我讲一点。~
-      = ~从前，在兰坦，有个女孩一辈子都做妹妹。然后有一天，她发现自己成了姐姐……一对全诸国度最可爱的双胞胎忽然进了她的生活。~
+      = ~从前，在兰檀，有个女孩一辈子都做妹妹。然后有一天，她发现自己成了姐姐……一对全诸国度最可爱的双胞胎忽然进了她的生活。~
       = ~那时，她自己的姐姐们早已离家过自己的生活……这对双胞胎的责任就全落在她身上。于是她帮着养他们，教他们走路、跟他们玩、给他们讲故事……~
       = ~哦，他们真爱故事。爱到那女孩再也来不及现编。于是她开始写，开始画。~
       = ~每一幅画她都真的倾注了灵魂。因为她想一直看到双胞胎眼里的光——每当幸运的莉拉找到黄金宝藏，或那唱着精灵歌的小溪，或……~
       = ~*咳* 总之，那就是我……她真为自己盼的。可女孩的爸爸是出版商……虽然他见过贤人和著名学者写的书，他仍爱那些让孩子们心里欢喜的傻小书。~
       = ~所以他对女孩说：“为何不把你的天赋献给世上所有孩子？”女孩答应了……可她太害羞，不肯让人知道那些幼稚的故事真出自谁。于是她想了个笔名……然后，你就猜得到了。~
-      = ~故事就到这里。也许有一天，奥瑞莉亚·怀特会想出她下一个了不起的故事……甚至可能跟你有关，谁知道？可我觉得那还太早。~
+      = ~故事就到这里。也许有一天，奥蕾莉亚·怀特会想出她下一个了不起的故事……甚至可能跟你有关，谁知道？可我觉得那还太早。~
       EXIT
 
 CHAIN C0AURA2J STORYBOOK-1B
-      ~抱歉。也许有一天，你能在奥瑞莉亚·怀特写下一篇时跟她说话……可那是另一个时候的故事了。~
+      ~抱歉。也许有一天，你能在奥蕾莉亚·怀特写下一篇时跟她说话……可那是另一个时候的故事了。~
       EXIT
 
 CHAIN C0AURA2J LANTAN
 ~我很乐意聊聊我的故乡！你具体好奇什么？~
 END
-++ ~能跟我说说兰坦各部分吗？~ DO ~SetGlobal("C0AuraTalkLantanIslands","GLOBAL",1)~ + TOWNS
-+ ~Global("C0AuraTalkLantanIslands","GLOBAL",1)~ + ~兰坦的聚落是什么样？~ + SETTLEMENTS
+++ ~能跟我说说兰檀各部分吗？~ DO ~SetGlobal("C0AuraTalkLantanIslands","GLOBAL",1)~ + TOWNS
++ ~Global("C0AuraTalkLantanIslands","GLOBAL",1)~ + ~兰檀的聚落是什么样？~ + SETTLEMENTS
 + ~Global("C0AuraTalkLantanWorkshops","GLOBAL",1)~ + ~跟我说说那些工坊。~ + LANTAN-WORKSHOPS
-++ ~兰坦人怎么看魔法？~ + LANTANMAGIC
-++ ~兰坦的统治政府是什么样？~ + RULERS
+++ ~兰檀人怎么看魔法？~ + LANTANMAGIC
+++ ~兰檀的统治政府是什么样？~ + RULERS
 ++ ~为什么我们在岛外见不到多少你的族人？~ + OUTSIDE
 ++ ~算了。没什么想知道的。~ EXIT
 
 CHAIN C0AURA2J TOWNS
-~当然。让我想想……你大概想知道最有意思的地方，对吧？那先说吧，有桑巴尔——那是我们的都城。桑巴尔学院是全国主要的研习机构。想在兰坦各大行会占一席之地的，都得去那儿学——当然也包括本人！~
+~当然。让我想想……你大概想知道最有意思的地方，对吧？那先说吧，有桑巴尔——那是我们的都城。桑巴尔学院是全国主要的研习机构。想在兰檀各大行会占一席之地的，都得去那儿学——当然也包括本人！~
 = ~然后是安科里尔。顺便说，我就在那儿出生的。那是座可爱的镇子，就在岛的东岸。它不如大城宏伟，可是全国的对外贸易中心。所以那儿也相当热闹！~
-= ~伊卢尔在兰坦西边，那里有“灵感至上圣工坊”，是贡德教团的核心。我不常去，可我姐姐露娜在那儿做“探求者”……大概算奇械师和女祭司的结合。~
-= ~其余多是各氏族安家的聚落——达尔卢吉、德塔卡尔等等。哦，还有奥尔利尔岛……那是兰坦人最少的地方，可我们的吟游诗人和奥术师住在那里。~
+= ~伊卢尔在兰檀西边，那里有“灵感至上圣工坊”，是贡德教团的核心。我不常去，可我姐姐露娜在那儿做“探求者”……大概算奇械师和女祭司的结合。~
+= ~其余多是各氏族安家的聚落——达尔卢吉、德塔卡尔等等。哦，还有奥利尔岛……那是兰檀人最少的地方，可我们的吟游诗人和奥术师住在那里。~
 END
-++ ~兰坦的聚落是什么样？~ + SETTLEMENTS
+++ ~兰檀的聚落是什么样？~ + SETTLEMENTS
 ++ ~我明白了。我还有别的想知道。~ + LANTAN
 ++ ~很有意思。暂时就这些。~ EXIT
 
 CHAIN C0AURA2J SETTLEMENTS
-~哦，那得你亲眼看看才明白……跟你别处见的城市完全不同。兰坦满是茂密的丛林，越靠近群岛中心越浓密。在地面建聚落会破坏生态，所以我们把家建在树高处。~
-= ~你若没想到抬头看，甚至不会察觉自己在兰坦的城市里。然后你会看见我们房屋所在的平台，全靠桥和梯子相连。真是独一无二。~
+~哦，那得你亲眼看看才明白……跟你别处见的城市完全不同。兰檀满是茂密的丛林，越靠近群岛中心越浓密。在地面建聚落会破坏生态，所以我们把家建在树高处。~
+= ~你若没想到抬头看，甚至不会察觉自己在兰檀的城市里。然后你会看见我们房屋所在的平台，全靠桥和梯子相连。真是独一无二。~
 = ~不过我是在安科里尔长大的，那就在海岸边。它更接近你可能熟悉的港口城镇。我们社区以捕鱼、农业和外贸为主，所以比别的聚落更连着外面的世界。~
 END
 ++ ~我明白了。我还有别的想知道。~ + LANTAN
@@ -1212,25 +1212,25 @@ END
 
 CHAIN C0AURA2J LANTANMAGIC
 ~这……是个难答的问题。就算在同一聚落，每个人对魔法的看法也不一样。真得看你问谁。~
-= ~多数兰坦人一般不太想魔法。我们各氏族多半各有终身专注的专门学问，所以根本不会想到去学魔法这种别的东西。~
-= ~贡德教团对魔法的立场颇为分歧，可大体上并不完全反对。有人认为魔法该像任何工具或手艺一样对待，有人相信魔法所做的一切都有非魔法的替代。也有兰坦人完全反对魔法，可他们……很少，也不受看好。~
-= ~不过我们没有正式研习魔法的机构，所以对魔法有兴趣的人得去无冬城、深水城或银月城等别的地区，或者拜奥尔利尔少数奥术师为师。我弟弟埃里达努斯天生是术士，可身体太弱离不开兰坦，所以在我叔叔马里乌斯门下学习。~
+= ~多数兰檀人一般不太想魔法。我们各氏族多半各有终身专注的专门学问，所以根本不会想到去学魔法这种别的东西。~
+= ~贡德教团对魔法的立场颇为分歧，可大体上并不完全反对。有人认为魔法该像任何工具或手艺一样对待，有人相信魔法所做的一切都有非魔法的替代。也有兰檀人完全反对魔法，可他们……很少，也不受看好。~
+= ~不过我们没有正式研习魔法的机构，所以对魔法有兴趣的人得去无冬城、无冬城或银月城等别的地区，或者拜奥利尔少数奥术师为师。我弟弟埃里达努斯天生是术士，可身体太弱离不开兰檀，所以在我叔叔马里乌斯门下学习。~
 END
 ++ ~我明白了。我还有别的想知道。~ + LANTAN
 ++ ~很有意思。暂时就这些。~ EXIT
 
 CHAIN C0AURA2J RULERS
-~我们有艾罗奇。那是由十二人组成的议会，全是兰坦最有学识和影响力的人。一人被选为“艾拉”，即议长；另一人为“兰塔”，充任我们对其他国度的代表。其余称“桑塔”。~
-= ~我父系的叔叔戴达罗斯曾任艾罗奇的兰塔，可多年前他离任，去做第十一工坊的首席奇械师，那工坊专研保家卫国的武器。~
+~我们有艾洛奇。那是由十二人组成的议会，全是兰檀最有学识和影响力的人。一人被选为“艾拉”，即议长；另一人为“兰塔”，充任我们对其他国度的代表。其余称“桑塔”。~
+= ~我父系的叔叔戴达罗斯曾任艾洛奇的兰塔，可多年前他离任，去做第十一工坊的首席奇械师，那工坊专研保家卫国的武器。~
 DO ~SetGlobal("C0AuraTalkLantanWorkshops","GLOBAL",1)~
 END
-++ ~兰坦有一整座工坊专门研发武器？~ + LANTAN-WEAPONS
+++ ~兰檀有一整座工坊专门研发武器？~ + LANTAN-WEAPONS
 ++ ~跟我说说这些工坊。~ + LANTAN-WORKSHOPS
 ++ ~我明白了。我还有别的想知道。~ + LANTAN
 ++ ~很有意思。暂时就这些。~ EXIT
 
 CHAIN C0AURA2J LANTAN-WEAPONS
-~哦……是。我们其实不该谈他们在那里造什么，因为我们的武器关系国家安全。多数兰坦人对把奇械用作武器没有好看法，可第十一工坊被认为是必要的。~
+~哦……是。我们其实不该谈他们在那里造什么，因为我们的武器关系国家安全。多数兰檀人对把奇械用作武器没有好看法，可第十一工坊被认为是必要的。~
 = ~其实我去过那儿。在我发明太阳射手的时候。那……就跟你预想的差不多。全国最认真、最专注的一些发明家，为国家安全研制破坏性的发明。~
 = ~我父亲不太喜欢它——他总担心我叔叔的健康和安危，毕竟首席奇械师这角色又危险又压人。要亲自监督那些危险实验，绝不是轻松活。~
 END
@@ -1238,11 +1238,11 @@ END
 ++ ~很有意思。暂时就这些。~ EXIT
 
 CHAIN C0AURA2J LANTAN-WORKSHOPS
-~工坊是兰坦最顶尖的专家聚在一起、专攻特定学问以推进兰坦的地方。他们设计、制造，并撰写关于自己作品的论著，再由艾罗奇正式认可。~
+~工坊是兰檀最顶尖的专家聚在一起、专攻特定学问以推进兰檀的地方。他们设计、制造，并撰写关于自己作品的论著，再由艾罗奇正式认可。~
 = ~各工坊专精自己那一面。第一工坊是冶金专家，第二是植物与动物，第三专精炼金，第五、第六、第七研究不同种类的自然能量，等等。第十一专精于用作武器的发明。~
 END
 ++ ~那第四工坊呢？他们专精什么？~ + LANTAN-4TH-WORKSHOP
-++ ~兰坦有一整座工坊专门研发武器？~ + LANTAN-WEAPONS
+++ ~兰檀有一整座工坊专门研发武器？~ + LANTAN-WEAPONS
 ++ ~我明白了。我还有别的想知道。~ + LANTAN
 ++ ~很有意思。暂时就这些。~ EXIT
 
@@ -1255,7 +1255,7 @@ END
 
 CHAIN C0AURA2J OUTSIDE
 ~那……嗯，先说好，你听到的多半只是我一家之言，好吗？我不算我族人及其想法的正式权威，可我能尽力给你个大概。~
-= ~兰坦人……嗯，我不会说我们是孤立主义者，可我们这生活方式传承了几代，受外界影响极少，而且……嗯，我们不太容易适应别处的生活。~
+= ~兰檀人……嗯，我不会说我们是孤立主义者，可我们这生活方式传承了几代，受外界影响极少，而且……嗯，我们不太容易适应别处的生活。~
 END
 IF ~Global("C0AuraTalkLantanOutsiders","GLOBAL",0)~ DO ~SetGlobal("C0AuraTalkLantanOutsiders","GLOBAL",1)~ + OUTSIDE-1
 IF ~!Global("C0AuraTalkLantanOutsiders","GLOBAL",0)~ + OUTSIDE-1
@@ -1300,60 +1300,60 @@ InParty("ANOMEN")~ + ~你觉得阿诺门怎么样？~ + ASKANOMEN-CN
 + ~InParty("DORN")~ + ~你觉得多恩怎么样？~ + ASKDORN
 + ~InParty("C0DRAKE")~ + ~你觉得德雷克怎么样？~ + ASKDRAKE
 + ~Gender("EDWIN",MALE)
-InParty("EDWIN")~ + ~你觉得埃德温怎么样？~ + ASKEDWIN-MALE
+InParty("EDWIN")~ + ~你觉得艾德温怎么样？~ + ASKEDWIN-MALE
 + ~!Gender("EDWIN",MALE)
-InParty("EDWIN")~ + ~你觉得埃德温怎么样？~ + ASKEDWIN-FEMALE
+InParty("EDWIN")~ + ~你觉得艾德温怎么样？~ + ASKEDWIN-FEMALE
 + ~InParty("E3FADE")~ + ~你觉得菲德怎么样？~ + ASKFADE
-+ ~InParty("L#FOU")~ + ~你觉得芬德灵怎么样？~ + ASKFOUNDLING
++ ~InParty("L#FOU")~ + ~你觉得拾得儿怎么样？~ + ASKFOUNDLING
 + ~InParty("C0GLEY")~ + ~你觉得格蕾雅怎么样？~ + ASKGLEYA
 + ~InParty("HAERDALIS")~ + ~你觉得海尔达利怎么样？~ + ASKHAERDALIS
-+ ~InParty("OHHFAK")~ + ~你觉得赫克萨特怎么样？~ + ASKCLARA
-+ ~InParty("HEXXAT")~ + ~你觉得赫克萨特怎么样？~ + ASKHEXXAT
++ ~InParty("OHHFAK")~ + ~你觉得赫克塞特怎么样？~ + ASKCLARA
++ ~InParty("HEXXAT")~ + ~你觉得赫克塞特怎么样？~ + ASKHEXXAT
 + ~!Global("C0AuraKnowsBG1","GLOBAL",1) InParty("IMOEN2")~ + ~你觉得爱蒙怎么样？~ + ASKIMOEN-NOBG1
 + ~Global("C0AuraKnowsBG1","GLOBAL",1) InParty("IMOEN2")~ + ~你觉得爱蒙怎么样？~ + ASKIMOEN-BG1
 + ~InParty("JAHEIRA")~ + ~你觉得贾希拉怎么样？~ + ASKJAHEIRA
-+ ~InParty("JAN")~ + ~你觉得扬怎么样？~ + ASKJAN
-+ ~InParty("KELDORN")~ + ~你觉得凯尔东怎么样？~ + ASKKELDORN
++ ~InParty("JAN")~ + ~你觉得姚恩怎么样？~ + ASKJAN
++ ~InParty("KELDORN")~ + ~你觉得凯东怎么样？~ + ASKKELDORN
 + ~InParty("C0KERAH")~ + ~你觉得凯兰怎么样？~ + ASKKERAHN
-+ ~InParty("KORGAN")~ + ~你觉得库尔甘怎么样？~ + ASKKORGAN
++ ~InParty("KORGAN")~ + ~你觉得寇根怎么样？~ + ASKKORGAN
 + ~InParty("MAZZY")~ + ~你觉得玛兹怎么样？~ + ASKMAZZY
 + ~InParty("MINSC")~ + ~你觉得明斯克怎么样？~ + ASKMINSC
-+ ~InParty("NALIA") Global("C0AuraNalia1","GLOBAL",0)~ + ~你觉得娜莉亚怎么样？~ + ASKNALIA
-+ ~InParty("NALIA") GlobalGT("C0AuraNalia1","GLOBAL",0)~ + ~你觉得娜莉亚怎么样？~ + ASKNALIA-2
-+ ~InParty("NEERA")~ + ~你觉得妮拉怎么样？~ + ASKNEERA
++ ~InParty("NALIA") Global("C0AuraNalia1","GLOBAL",0)~ + ~你觉得娜里亚怎么样？~ + ASKNALIA
++ ~InParty("NALIA") GlobalGT("C0AuraNalia1","GLOBAL",0)~ + ~你觉得娜里亚怎么样？~ + ASKNALIA-2
++ ~InParty("NEERA")~ + ~你觉得涅拉怎么样？~ + ASKNEERA
 + ~InParty("C0OPHEL")~ + ~你觉得奥菲莉亚怎么样？~ + ASKOPHELIA
 + ~InParty("C0PAINA")~ + ~你觉得派娜怎么样？~ + ASKPAINA
 + ~InParty("L#2PHAL")~ + ~你觉得法尔怎么样？~ + ASKPHALH
-+ ~InParty("RASAAD")~ + ~你觉得拉沙德怎么样？~ + ASKRASAAD
-+ ~InParty("C0SIRENE")~ + ~你觉得塞琳怎么样？~ + ASKSIRENE
++ ~InParty("RASAAD")~ + ~你觉得拉萨德怎么样？~ + ASKRASAAD
++ ~InParty("C0SIRENE")~ + ~你觉得茜琳怎么样？~ + ASKSIRENE
 + ~!InParty("L#2PHAL")
-InParty("L#2VERR")~ + ~你觉得维尔莎怎么样？~ + ASKVERRSZA-NOPHALH
+InParty("L#2VERR")~ + ~你觉得维尔萨怎么样？~ + ASKVERRSZA-NOPHALH
 + ~InParty("L#2PHAL")
-InParty("L#2VERR")~ + ~你觉得维尔莎怎么样？~ + ASKVERRSZA-PHALH
+InParty("L#2VERR")~ + ~你觉得维尔萨怎么样？~ + ASKVERRSZA-PHALH
 + ~InParty("VICONIA")~ + ~你觉得维康妮亚怎么样？~ + ASKVICONIA
 + ~InParty("VALYGAR") !Dead("lavok") !Dead("lavok02")~ + ~你觉得瓦里格怎么样？~ + ASKVALYGAR
 + ~InParty("VALYGAR") OR(2) Dead("lavok") Dead("lavok02") Global("C0AuraVALYGARJ107","GLOBAL",1)~ + ~你觉得瓦里格怎么样？~ + ASKVALYGAR-AFTERQUEST-INPARTY
 + ~InParty("VALYGAR") OR(2) Dead("lavok") Dead("lavok02") !Global("C0AuraVALYGARJ107","GLOBAL",1)~ + ~你觉得瓦里格怎么样？~ + ASKVALYGAR-AFTERQUEST-NOTINPARTY
 + ~InParty("L0WILL")~ + ~你觉得威尔怎么样？~ + ASKWILL
 + ~InParty("YOSHIMO")
-Global("C0AuraYoshimoFriendship","GLOBAL",0)~ + ~你觉得吉野怎么样？~ + ASKYOSHIMO-NOFRIEND
+Global("C0AuraYoshimoFriendship","GLOBAL",0)~ + ~你觉得善最怎么样？~ + ASKYOSHIMO-NOFRIEND
 + ~InParty("YOSHIMO")
-GlobalGT("C0AuraYoshimoFriendship","GLOBAL",0)~ + ~你觉得吉野怎么样？~ + ASKYOSHIMO-FRIEND
+GlobalGT("C0AuraYoshimoFriendship","GLOBAL",0)~ + ~你觉得善最怎么样？~ + ASKYOSHIMO-FRIEND
 + ~Global("C0AuraYoshimoBetrayal","GLOBAL",0)
 Dead("YOSHIMO")
 !GlobalGT("C0AuraYoshimo2","GLOBAL",4)
-Global("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",0)~ + ~你觉得吉野怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",-1)~ + ASKYOSHIMO-DEAD-NOFRIEND
+Global("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",0)~ + ~你觉得善最怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",-1)~ + ASKYOSHIMO-DEAD-NOFRIEND
 + ~Global("C0AuraYoshimoBetrayal","GLOBAL",1)
 Dead("YOSHIMO")
 GlobalGT("C0AuraYoshimo2","GLOBAL",4)
 OR(2)
 Global("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",0)
-!GlobalTimerExpired("C0AuraYoshimoFriendshipDeadTimer","GLOBAL")~ + ~你觉得吉野怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",1) SetGlobalTimer("C0AuraYoshimoFriendshipDeadTimer","GLOBAL",THREE_DAYS)~ + ASKYOSHIMO-FRIEND-BEFORETIMER
+!GlobalTimerExpired("C0AuraYoshimoFriendshipDeadTimer","GLOBAL")~ + ~你觉得善最怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",1) SetGlobalTimer("C0AuraYoshimoFriendshipDeadTimer","GLOBAL",THREE_DAYS)~ + ASKYOSHIMO-FRIEND-BEFORETIMER
 + ~Global("C0AuraYoshimoBetrayal","GLOBAL",1)
 Dead("YOSHIMO")
 GlobalGT("C0AuraYoshimo2","GLOBAL",4)
 Global("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",1)
-GlobalTimerExpired("C0AuraYoshimoFriendshipDeadTimer","GLOBAL")~ + ~你觉得吉野怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",2)~ + ASKYOSHIMO-FRIEND-AFTERTIMER
+GlobalTimerExpired("C0AuraYoshimoFriendshipDeadTimer","GLOBAL")~ + ~你觉得善最怎么样？~ DO ~SetGlobal("C0AuraYoshimoFriendshipDeadTalk","GLOBAL",2)~ + ASKYOSHIMO-FRIEND-AFTERTIMER
 + ~InParty("YXYVE")~ + ~你觉得伊薇特怎么样？~ + ASKYVETTE
 ++ ~算了。~ EXIT
 
@@ -1446,7 +1446,7 @@ CHAIN C0AURA2J ASKJAHEIRA
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKJAN
-~扬是……*叹气* 哦，我真不知道。我甩不掉一个感觉：他跟我一样行，可他的心思同时往所有方向跑，简直疯。我奇怪他怎么从不累。~
+~姚恩是……*叹气* 哦，我真不知道。我甩不掉一个感觉：他跟我一样行，可他的心思同时往所有方向跑，简直疯。我奇怪他怎么从不累。~
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKKELDORN
@@ -1458,7 +1458,7 @@ CHAIN C0AURA2J ASKKERAHN
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKKORGAN
-~我在西腹地常遇见矮人，熟了之后他们总对我很好。库尔甘……嗯，他粗鲁，杀人也太轻易，可我不讨厌他。~
+~我在西哈特兰常遇见矮人，熟了之后他们总对我很好。寇根……嗯，他粗鲁，杀人也太轻易，可我不讨厌他。~
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKMAZZY
@@ -1470,11 +1470,11 @@ CHAIN C0AURA2J ASKMINSC
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKNALIA
-~她……我不知道。我总忍不住想起学院里那些上层女孩，跟她们说话总让人怯，可我不确定娜莉亚是那样的人。若我们要合作，我得找机会鼓起勇气跟她说话……~
+~她……我不知道。我总忍不住想起学院里那些上层女孩，跟她们说话总让人怯，可我不确定娜里亚是那样的人。若我们要合作，我得找机会鼓起勇气跟她说话……~
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKNALIA-2
-~娜莉亚真不错。我以为她是贵族，会难亲近，可我们的共同兴趣比我想的多。书、魔法、帮助别人……我越来越喜欢有她在。~
+~娜里亚真不错。我以为她是贵族，会难亲近，可我们的共同兴趣比我想的多。书、魔法、帮助别人……我越来越喜欢有她在。~
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKNEERA
@@ -1549,7 +1549,7 @@ CHAIN C0AURA2J ASKYOSHIMO-FRIEND-BEFORETIMER
 EXTERN C0AURA2J COMPANIONS-NEXT
 
 CHAIN C0AURA2J ASKYOSHIMO-FRIEND-AFTERTIMER
-~我还是不敢信发生的事……知道吉野先生背叛我们已经够糟，可后来……我以为再没机会问他原因，可看他在爱瑞尼库斯之后面对我们……不知怎么，那更糟。~
+~我还是不敢信发生的事……知道吉野先生背叛我们已经够糟，可后来……我以为再没机会问他原因，可看他在艾瑞尼卡斯之后面对我们……不知怎么，那更糟。~
 = ~他说他被慑令束缚，你信吗，<CHARNAME>？我……我觉得那是真的。若我以为知道的关于吉野先生的任何一点是真的，他就不会去打一场毫无胜算的仗。可他不能不打。不管他多想……我不知道，收回一切，或者逃走……他都不能。这不就是可怕之处吗？~
 = ~可——可这不是说他无罪！他做的绝对错了，毫无疑问。可我忍不住明白是什么逼他……舍弃这么多来背叛我们。而现在我们永远也不会知道了……~
 = ~要是……*叹气* 我希望这事没发生。开头结尾都不希望。我大概该觉得被背叛，可现在……我只是后悔发生了。我希望有机会做点什么。~
@@ -1787,7 +1787,7 @@ CHAIN C0AURA2J FLIRT-1-7A
 EXIT
 
 CHAIN C0AURA2J FLIRT-1-7B
-~（这亲昵的触碰让奥拉紧张地笑了一声。你注意到她眼里短暂地闪过兴奋，你收回手时，她抓住你的手，轻轻吻了你的手指。）~
+~（这亲昵的触摸让奥拉紧张地笑了一声。你注意到她眼里短暂地闪过兴奋，你收回手时，她抓住你的手，轻轻吻了你的手指。）~
 EXIT
 
 CHAIN C0AURA2J FLIRT-1-7C
@@ -2090,7 +2090,7 @@ CHAIN C0AUR25J FLIRT-1-7A
 EXIT
 
 CHAIN C0AUR25J FLIRT-1-7B
-~（这亲昵的触碰让奥拉紧张地笑了一声。你注意到她眼里短暂地闪过兴奋，你收回手时，她抓住你的手，轻轻吻了你的手指。）~
+~（这亲昵的触摸让奥拉紧张地笑了一声。你注意到她眼里短暂地闪过兴奋，你收回手时，她抓住你的手，轻轻吻了你的手指。）~
 EXIT
 
 CHAIN C0AUR25J FLIRT-1-7C

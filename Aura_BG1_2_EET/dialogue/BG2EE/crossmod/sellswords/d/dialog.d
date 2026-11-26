@@ -1,5 +1,5 @@
 I_C_T O#LLKIMM 0 C0AuraSellswords1
-== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~唔……那一定是阿达隆魔法的余泽。穿过幽暗地域之后，我确实觉得自己对卓尔的了解多了不少。~
+== C0AURA2J IF ~InParty("C0Aura") InMyArea("C0Aura") !StateCheck("C0Aura",CD_STATE_NOTVALID)~ THEN ~唔……那一定是艾达隆魔法的余泽。穿过幽暗地域之后，我确实觉得自己对卓尔的了解多了不少。~
 END
 
 I_C_T O#LLLAVA 5 C0AuraSellswords2
