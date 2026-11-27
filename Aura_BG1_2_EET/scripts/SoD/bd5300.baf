@@ -9,5 +9,5 @@ THEN
   RESPONSE #100
     SetGlobalTimer("bd_sdd350b_ot_timer","bd2000",THREE_MINUTES)
     SetGlobal("bd_ot_C0Aura","bd5300",1)
-    DisplayStringHead("C0Aura",~We'll stop your vile practices here and now!~)
+    DisplayStringHead("C0Aura",~我们就要在这里阻止你的邪恶行径！~)
 END

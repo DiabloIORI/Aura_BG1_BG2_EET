@@ -5,15 +5,15 @@ THEN
   RESPONSE #10
     SetGlobal("Greeting","LOCALS",1)
     FaceObject("C0ALUNA")
-    DisplayStringHead(Myself,~Lady Seeker.~)
+    DisplayStringHead(Myself,~探求者女士。~)
   RESPONSE #10
     SetGlobal("Greeting","LOCALS",1)
     FaceObject("C0ALUNA")
-    DisplayStringHead(Myself,~Good <DAYNIGHTALL>, Lady Seeker.~)
+    DisplayStringHead(Myself,~<DAYNIGHTALL>好，探求者女士。~)
   RESPONSE #10
     SetGlobal("Greeting","LOCALS",1)
     FaceObject("C0ALUNA")
-    DisplayStringHead(Myself,~Gond's blessings be with you, milady.~)
+    DisplayStringHead(Myself,~愿贡德的祝福与你同在，女士。~)
   RESPONSE #70
     SetGlobal("Greeting","LOCALS",1)
 END

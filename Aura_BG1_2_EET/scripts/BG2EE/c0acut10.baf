@@ -6,7 +6,7 @@ THEN
 		CreateCreatureImpassable("C0AREES2",[116.114],S)
 		ActionOverride("C0AREES",ForceSpellRES("C0AQEF2","C0AQMON2"))
 		Wait(1)
-		DisplayStringHead(Myself,~A—waaahhh!~)
+		DisplayStringHead(Myself,~啊——哇啊啊！~)
 		ActionOverride("C0AREES",DestroySelf())
 		Wait(4)
 		FaceObject(Player1)

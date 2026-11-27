@@ -62,7 +62,7 @@ THEN
 		CreateCreatureEffect("c0aex1","C0AWARP",[735.350],NE)
 		SmallWait(2)
 		ActionOverride("C0Aura",FaceObject("C0AEX1"))
-		DisplayStringHead("C0Aura",~Who... are you?~)
+		DisplayStringHead("C0Aura",~你……是谁？~)
 		MoveViewObject("C0AEX1",2)
 		Wait(1)
 		ActionOverride("C0AEX1",SetSequence(SEQ_CAST))

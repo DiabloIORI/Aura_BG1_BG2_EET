@@ -7,7 +7,7 @@ THEN
   RESPONSE #100
     SetGlobalTimer("bd_mdd1341a_ot_timer","bd4300",4)
     SetGlobal("bd_ot2_C0Aura","bd4300",1)
-    DisplayStringHead("C0Aura",~We're alive? Yes! We're alive! <CHARNAME>, we did it!~)
+    DisplayStringHead("C0Aura",~我们还活着？太好了！我们还活着！<CHARNAME>，我们做到了！~)
 END
 
 IF
@@ -16,7 +16,7 @@ IF
   IfValidForPartyDialog("C0Aura")
 THEN
   RESPONSE #100
-    DisplayStringHead("C0Aura",~It's never going to end, <CHARNAME>! Not unless we shut it down somehow!~)
+    DisplayStringHead("C0Aura",~这永远不会结束，<CHARNAME>！除非我们想办法把它关掉！~)
     SetGlobal("bd_mdd1290d_ot","bd4300",2)
     SetGlobal("bd_mdd1290d_ot_C0Aura","bd4300",1)
 END
@@ -30,7 +30,7 @@ THEN
   RESPONSE #100
     SetGlobalTimer("bd_mdd905a_ot_timer","bd4300",THREE_MINUTES)
     SetGlobal("bd_ot_C0Aura","bd4300",1)
-    DisplayStringHead("C0Aura",~If we don't run, <CHARNAME>, we're going to die in here!~)
+    DisplayStringHead("C0Aura",~如果我们不跑，<CHARNAME>，我们会死在这里！~)
 END
 
 IF
@@ -43,5 +43,5 @@ THEN
   RESPONSE #100
     SetGlobal("bd_MDD892a_ot","bd4300",1)
     SetGlobalTimer("bd_MDD892a_ot_timer","bd4300",2)
-    DisplayStringHead("C0Aura",~Ugh, that was messy... can we try to avoid people like these from now on?~)
+    DisplayStringHead("C0Aura",~呃，刚才真是太惨了……以后能不能尽量别再招惹这种人？~)
 END

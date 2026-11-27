@@ -6,7 +6,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("bd_food_supplies_ot","bd4300",1)
-    DisplayString(Myself,~Sacks of wheat, potatoes, and onions are piled high. With this much food, the gods alone know how long the crusade might hold the castle. If you used the sleeping potion Aura gave you, then you could turn the crusaders' wealth of supplies against them.~)
+    DisplayString(Myself,~小麦、土豆和洋葱袋堆积如山。有这么多粮食，只有诸神才知道十字军能据守城堡多久。如果你使用奥拉给你的催眠药水，就能让十字军充足的物资反过来对付他们。~)
     AddJournalEntry(61944,INFO)
 END
 
@@ -20,7 +20,7 @@ THEN
   RESPONSE #0
     SetGlobal("bd_poisoned_food","global",1)
     IncrementGlobal("C02AuraPoisonedSupplies","global",1)
-    DisplayString(Myself,~You apply a few drops of Aura's sleeping potion to the supplies. A faint aroma lingers in the air before dissipating quickly. Hopefully, any crusaders that eat this food will find themselves too sleepy to fight.~)
+    DisplayString(Myself,~你往补给品上滴了几滴奥拉的催眠药水。空气中残留着淡淡的香气，很快便散去了。希望吃了这些食物的十字军会困得无法战斗。~)
     AddJournalEntry(61943,QUEST)
     AddXPObject(Player1,4000)
     AddXPObject(Player2,4000)
@@ -32,7 +32,7 @@ THEN
   RESPONSE #1
     SetGlobal("bd_poisoned_food","global",1)
     IncrementGlobal("C02AuraPoisonedSupplies","global",1)
-    DisplayString(Myself,~You apply a few drops of Aura's sleeping potion to the supplies. A faint aroma lingers in the air before dissipating quickly. Hopefully, any crusaders that eat this food will find themselves too sleepy to fight.~)
+    DisplayString(Myself,~你往补给品上滴了几滴奥拉的催眠药水。空气中残留着淡淡的香气，很快便散去了。希望吃了这些食物的十字军会困得无法战斗。~)
     AddXPObject(Player1,4000)
     AddXPObject(Player2,4000)
     AddXPObject(Player3,4000)

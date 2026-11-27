@@ -3,7 +3,7 @@ IF
 THEN
 	RESPONSE #100
 	Explore()
-	DisplayStringNoName(Myself,~You have been waylaid by enemies and must defend yourself!~ [ERROR10])
+	DisplayStringNoName(Myself,~你遭遇了敌人的伏击，必须自卫！~ [ERROR10])
 	ClearAllActions()
 	StartCutSceneMode()
 	CreateCreature("c0tamia",[332.610],NE)

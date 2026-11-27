@@ -6,7 +6,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("bd_water_supplies_ot","bd4300",1)
-    DisplayString(Myself,~Barrels line the walls, filled with enough water to sustain Caelar's crusade in Dragonspear Castle for months. If you wished, you could add Aura's sleeping potion into them.~)
+    DisplayString(Myself,~墙边排列着木桶，里面的水足以让凯拉的十字军在龙矛城堡维持数月。如果你愿意，可以把奥拉的催眠药水倒进桶里。~)
     AddJournalEntry(67369,INFO)
 END
 
@@ -18,7 +18,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("bd_poisoned_water","global",1)
-    DisplayString(Myself,~You pour a few drops of Aura's sleeping potion into each water barrel. A minty scent wafts from the water's surface.~)
+    DisplayString(Myself,~你往每个水桶里都倒了几滴奥拉的催眠药水。水面飘来一股薄荷香气。~)
     AddJournalEntry(61943,QUEST)
     AddXPObject(Player1,4000)
     AddXPObject(Player2,4000)

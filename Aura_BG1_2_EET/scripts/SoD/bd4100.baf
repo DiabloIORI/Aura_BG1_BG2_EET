@@ -10,7 +10,7 @@ THEN
   RESPONSE #100
     SetGlobal("bd_C0Aura_ot","bd4100",1)
     SetGlobalTimer("bd_mdd1352_ot_timer","bd4100",ONE_ROUND)
-    DisplayStringHead("C0Aura",~You... I can't believe you! I trusted you! I called you my friend!~)
+    DisplayStringHead("C0Aura",~你……我真不敢置信！我那么信任你！我把你当作朋友！~)
 END
 
 IF
@@ -25,5 +25,5 @@ THEN
   RESPONSE #100
     SetGlobal("bd_C0Aura_ot","bd4100",1)
     SetGlobalTimer("bd_mdd1352_ot_timer","bd4100",9)
-    DisplayStringHead("C0Aura",~No... *NO!* This is a mistake! <CHARNAME>... <CHARNAME> would never do this!~)
+    DisplayStringHead("C0Aura",~不……*不！*这一定弄错了！<CHARNAME>……<CHARNAME>绝不会做出这种事！~)
 END

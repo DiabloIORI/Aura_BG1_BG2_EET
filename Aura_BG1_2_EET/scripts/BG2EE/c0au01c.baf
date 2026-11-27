@@ -7,7 +7,7 @@ IF
 	Global("C0AU01Painting","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This ink painting appears to have been made recently.~)
+	DisplayStringHead(Myself,~这幅水墨画似乎是不久前绘成的。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Painting","C0AU01",1)
-	DisplayStringHead(Myself,~This ink painting appears to have been made recently.~)
+	DisplayStringHead(Myself,~这幅水墨画似乎是不久前绘成的。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END
@@ -29,5 +29,5 @@ IF
 	GlobalGT("C0AU01Painting","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This ink painting appears to have been made recently.~)
+	DisplayStringHead(Myself,~这幅水墨画似乎是不久前绘成的。~)
 END

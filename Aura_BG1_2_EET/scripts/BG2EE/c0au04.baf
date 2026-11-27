@@ -9,5 +9,5 @@ THEN
 	CreateCreatureObject("C0ALUNA",Player1,0,0,0)
 	ActionOverride("C0ALUNA",SetGlobal("Allies","LOCALS",1))
 	Wait(2)
-	DisplayStringHead("C0ALUNA",~Go right from here. That'll take us to the armory.~)
+	DisplayStringHead("C0ALUNA",~从这里往右走，就能到军械库。~)
 END

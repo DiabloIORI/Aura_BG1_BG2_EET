@@ -7,5 +7,5 @@ IF
 THEN
   RESPONSE #100
 	SetGlobal("C02AuraMorenthene","GLOBAL",1)
-	DisplayStringHead("C0Aura",~*barely audible* Oh no, oh no, oh no, oh no, oh no no no...~)
+	DisplayStringHead("C0Aura",~*几乎听不见* 不，不，不，不，不不不……~)
 END

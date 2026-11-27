@@ -22,9 +22,9 @@ THEN
     RESPONSE #100
         SetInterrupt(FALSE)
         SetGlobal("Warning1","C0AURF",1)
-        DisplayStringNoName("C0AICE01",~The bone-chilling wind of the Plane of Ice intensifies with the bheur's presence, lacerating your flesh like countless tiny blades.~)
+        DisplayStringNoName("C0AICE01",~冰妖婆的出现使冰元素位面的刺骨寒风愈发猛烈，如无数细小利刃般割裂你的血肉。~)
         Wait(1)
-        DisplayStringHead("C0AYUKI",~The orglashes... they empower this blizzard, and the freezing shroud that protects her. Do not attack the hag now! The orglashes must fall first!~)
+        DisplayStringHead("C0AYUKI",~奥格拉什……它们强化了这场暴风雪，也强化了保护她的寒冰帷幕。现在不要攻击鬼婆！必须先消灭奥格拉什！~)
         SetInterrupt(TRUE)
         Continue()
 END
@@ -85,7 +85,7 @@ THEN
         SetGlobal("HagCloak","C0AURF",4)
         ApplySpellRES("C0AUICE5","C0AICE01")
         CreateVisualEffectObject("ICRMPARI","C0AICE01")
-        DisplayStringHead("C0AYUKI",~Now! She is vulnerable! Strike her now!~)
+        DisplayStringHead("C0AYUKI",~就是现在！她很脆弱！趁现在攻击她！~)
         SetInterrupt(TRUE)
         Continue()
 END

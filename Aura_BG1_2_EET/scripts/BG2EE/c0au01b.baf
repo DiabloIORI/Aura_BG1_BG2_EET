@@ -7,7 +7,7 @@ IF
 	Global("C0AU01Telescope","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This massive, carefully-polished telescope points towards a skylight in the workshop's ceiling.~)
+	DisplayStringHead(Myself,~这架巨大而精心抛光的望远镜指向工作室天花板上的天窗。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Telescope","C0AU01",1)
-	DisplayStringHead(Myself,~This massive, carefully-polished telescope points towards a skylight in the workshop's ceiling.~)
+	DisplayStringHead(Myself,~这架巨大而精心抛光的望远镜指向工作室天花板上的天窗。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END
@@ -29,5 +29,5 @@ IF
 	GlobalGT("C0AU01Telescope","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This massive, carefully-polished telescope points towards a skylight in the workshop's ceiling.~)
+	DisplayStringHead(Myself,~这架巨大而精心抛光的望远镜指向工作室天花板上的天窗。~)
 END

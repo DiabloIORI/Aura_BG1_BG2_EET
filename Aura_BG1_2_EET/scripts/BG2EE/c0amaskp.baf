@@ -5,7 +5,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Mask","C0AU01",1)
-	DisplayStringHead(Myself,~A familiar-looking Kozakuran oni mask rests on the wall next to the ink paintings.~)
+	DisplayStringHead(Myself,~一幅看起来很眼熟的山樱国恶鬼面具挂在水墨画旁的墙上。~)
 END
 
 IF
@@ -19,5 +19,5 @@ THEN
 	Deactivate(Myself)
 	GiveItemCreate("C0AMASK1",LastTrigger,1,0,0)
 	ActionOverride(LastTrigger,SetItemFlags("C0AMASK1",IDENTIFIED,TRUE))
-	DisplayStringHead(Myself,~You take the mask from the wall and place it in your bag.~)
+	DisplayStringHead(Myself,~你从墙上取下恶鬼面具，放进包里。~)
 END

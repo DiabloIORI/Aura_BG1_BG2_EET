@@ -7,7 +7,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("Meteors","LOCALS",1)
-    DisplayStringHead(Myself,~BEHOLD MY POWER!~)
+    DisplayStringHead(Myself,~见识我的力量吧！~)
     ReallyForceSpell(Myself,WIZARD_COMET)
     ReallyForceSpell(Myself,WARRIOR_HARDINESS)
     ReallyForceSpell(Myself,CLERIC_REGENERATE)

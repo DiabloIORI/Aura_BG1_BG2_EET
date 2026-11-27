@@ -20,7 +20,7 @@ THEN
 RESPONSE #100
 SetInterrupt(FALSE)
 SetGlobal("Stage2","C0AURF",1)
-DisplayStringHead(Myself,~HyahahahahaHAHAAAA!~)
+DisplayStringHead(Myself,~呀哈哈哈哈哈——！~)
 ReallyForceSpell(Myself,WIZARD_TRUE_SIGHT)
 ApplySpellRES("C0AUICEA",Player1)
 SmallWait(1)

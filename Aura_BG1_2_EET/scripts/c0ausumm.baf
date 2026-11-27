@@ -50,7 +50,7 @@ IF
   !Dead("C0AUIN3")
   InMyArea("C0AUIN3")
 THEN RESPONSE #100
-	DisplayString("C0AURA",~An automaton is already currently active.~)
+	DisplayString("C0AURA",~当前已有一台自动机械处于激活状态。~)
 	DestroySelf()
 END
 
@@ -60,6 +60,6 @@ IF
   !InMyArea("C0AUIN3")
 THEN RESPONSE #100
 	MoveGlobalObject("C0AUIN3","C0AURA")
-	DisplayString("C0AURA",~An automaton is already currently active.~)
+	DisplayString("C0AURA",~当前已有一台自动机械处于激活状态。~)
 	DestroySelf()
 END

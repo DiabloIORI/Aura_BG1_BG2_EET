@@ -7,5 +7,5 @@ THEN
   RESPONSE #100
     SetGlobal("bd_hellevator_ot_C0Aura","bd4601",1)
     SetGlobalTimer("bd_hellevator_timer","bd4601",7)
-    DisplayStringHead("C0Aura",~Is it a bad time to mention I'm deadly terrified of heights...?~)
+    DisplayStringHead("C0Aura",~现在说我特别特别恐高，是不是不太合适……？~)
 END

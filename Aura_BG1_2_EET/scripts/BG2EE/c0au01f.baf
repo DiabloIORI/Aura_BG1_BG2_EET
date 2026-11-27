@@ -7,7 +7,7 @@ IF
 	Global("C0AU01Contraption","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~You have no idea what this bizarre contraption might do, but it certainly looks impressive.~)
+	DisplayStringHead(Myself,~你不知道这个古怪装置究竟有什么用途，但它看起来确实令人印象深刻。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Contraption","C0AU01",1)
-	DisplayStringHead(Myself,~You have no idea what this bizarre contraption might do, but it certainly looks impressive.~)
+	DisplayStringHead(Myself,~你不知道这个古怪装置究竟有什么用途，但它看起来确实令人印象深刻。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END
@@ -29,5 +29,5 @@ IF
 	GlobalGT("C0AU01Contraption","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~You have no idea what this bizarre contraption might do, but it certainly looks impressive.~)
+	DisplayStringHead(Myself,~你不知道这个古怪装置究竟有什么用途，但它看起来确实令人印象深刻。~)
 END

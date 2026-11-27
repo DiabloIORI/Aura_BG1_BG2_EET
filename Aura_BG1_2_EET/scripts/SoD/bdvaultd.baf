@@ -6,7 +6,7 @@ IF
 THEN
 	RESPONSE #100
 		SetGlobal("bd_MDD893a_ot","bd4300",1)
-		DisplayStringHead("C0Aura",~Look at that door... talk about creepy.~)
+		DisplayStringHead("C0Aura",~看那扇门……真够阴森的。~)
 		Wait(2)
-		DisplayStringHead("C0Aura",~My arcane sensors are going haywire too. That doesn't help.~)
+		DisplayStringHead("C0Aura",~我的奥术感应器也失灵了。这可一点都帮不上忙。~)
 END

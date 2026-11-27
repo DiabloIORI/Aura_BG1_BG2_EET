@@ -98,7 +98,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("C0AuraHostile","LOCALS",1)
-    DisplayStringHead(Myself,~What have you done...? WHAT HAVE YOU DONE?~)
+    DisplayStringHead(Myself,~你做了什么……？你究竟做了什么？~)
     LeaveParty()
     Enemy()
 END
@@ -122,7 +122,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("C0AuraHostile","LOCALS",1)
-    DisplayStringHead(Myself,~What have you done...? WHAT HAVE YOU DONE?~)
+    DisplayStringHead(Myself,~你做了什么……？你究竟做了什么？~)
     Enemy()
 END
 
@@ -559,7 +559,7 @@ THEN
   RESPONSE #100
 		SetGlobal("C0AuraKillRomance","GLOBAL",1)
         SetGlobal("C0AuraRomanceActive","GLOBAL",3)
-		DisplayStringHead(Myself,~Aura looks pained and seems about to speak, but turns away in clear disappointment.~)
+		DisplayStringHead(Myself,~奥拉面露痛苦，似乎想说什么，却带着明显的失望转过身去。~)
 END
 
 IF
@@ -1111,7 +1111,7 @@ IF
 	Global("Help","LOCALS",0)
   THEN
     RESPONSE #50
-      DisplayStringHead(Myself,~Help!~)
+      DisplayStringHead(Myself,~救命！~)
       ActionOverride("c0auin3",AttackReevaluate(Lastattackerof("c0aura"),15))
 	  SetGlobal("Help","LOCALS",1)
 	  SetGlobalTimer("HelpTimer","LOCALS",12)
@@ -1134,7 +1134,7 @@ IF
 	HasItemEquiped("c0aubo1b",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter II.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 II。）~ [GAM_11])
 	TransformItem("c0aubo1a","c0aubo2a")
 	TransformItem("c0aubo1b","c0aubo2b")
 	EquipRanged()
@@ -1148,7 +1148,7 @@ IF
 	HasItemEquiped("c0aubo2c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter III.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 III。）~ [GAM_11])
 	TransformItem("c0aubo2a","c0aubo3a")
 	TransformItem("c0aubo2b","c0aubo3b")
 	TransformItem("c0aubo2c","c0aubo3c")
@@ -1163,7 +1163,7 @@ IF
 	HasItemEquiped("c0aubo3c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter IV.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 IV。）~ [GAM_11])
 	TransformItem("c0aubo3a","c0aubo4a")
 	TransformItem("c0aubo3b","c0aubo4b")
 	TransformItem("c0aubo3c","c0aubo4c")
@@ -1178,7 +1178,7 @@ IF
 	HasItemEquiped("c0aubo4c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter V.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 V。）~ [GAM_11])
 	TransformItem("c0aubo4a","c0aubo5a")
 	TransformItem("c0aubo4b","c0aubo5b")
 	TransformItem("c0aubo4c","c0aubo5c")
@@ -1193,7 +1193,7 @@ IF
 	HasItemEquiped("c0aubo5c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Grand Artifice: Aura has upgraded her bow to the Perfect Sunshooter.)~ [GAM_11])
+	DisplayStringHead(Myself,~（大奇械师：奥拉已把弓升级为完美太阳射手。）~ [GAM_11])
 	TransformItem("c0aubo5a","c0aubo6")
 	TransformItem("c0aubo5b","c0aubo6")
 	TransformItem("c0aubo5c","c0aubo6")

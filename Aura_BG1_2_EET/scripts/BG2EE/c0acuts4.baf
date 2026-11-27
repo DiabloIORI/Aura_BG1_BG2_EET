@@ -12,11 +12,11 @@ THEN
         FaceObject("C0AQINT2")
         SwingOnce()
         ApplyDamage("C0AQINT2",40,SLASHING)
-        DisplayStringHead("C0AQINT2",~*ghrk!*~)
+        DisplayStringHead("C0AQINT2",~*呃咳！*~)
         SmallWait(1)
         ActionOverride("C0AQINT2",SetSequence(SEQ_DIE))
         Wait(2)
-        DisplayStringHead("C0AQINT2",~Why... y—you...~)
+        DisplayStringHead("C0AQINT2",~为什么……你、你……~)
         Wait(2)
         ActionOverride("C0DEDAL",StartDialogNoSet(Myself))
 END

@@ -5,7 +5,7 @@ THEN
     RESPONSE #100
     SetGlobal("OneTimeWarning","C0AURB",1)
 	Explore()
-    DisplayStringPointLog([379.338],~Beware! The overwhelming heat of the plane of fire is deadly to those without sufficient protection. All creatures with less than 50% fire resistance will take continuously suffer damage until certain death!~)
+    DisplayStringPointLog([379.338],~警告！火元素位面的酷热对缺乏足够防护者足以致命。所有火焰抗性低于 50% 的生物都会持续受到伤害，直至死亡！~)
     Continue()
 END
 
@@ -17,7 +17,7 @@ THEN
     SetInterrupt(FALSE)
     SetGlobal("Stage2","C0AURB",1)
     ClearActions("C0AFIR05")
-    DisplayStringHead("C0AFIR05",~Rrrgh... buuurrrrnnnNNNN!~)
+    DisplayStringHead("C0AFIR05",~呃……燃、燃烧吧啊啊！~)
     Wait(1)
     CreateVisualEffectObject("ICFIRSDI","C0AFIR05")
     CreateVisualEffect("ICFIRSDI",[288.225])
@@ -77,7 +77,7 @@ THEN
   RESPONSE #100
     SetInterrupt(FALSE)
     SetGlobal("Stage3","C0AURB",2)
-    DisplayStringHead("C0AFIR05",~RAAAAAAARRRGGHHH!~)
+    DisplayStringHead("C0AFIR05",~啊啊啊啊啊——！~)
     Wait(1)
     CreateVisualEffectObject("SPFLASNC","C0AFIR05")
     CreateVisualEffectObject("ICFIRSDI","C0AFIR05")
@@ -232,7 +232,7 @@ THEN
     RESPONSE #100
     SetGlobal("BossBattleWarning","C0AURB",1)
 	Explore()
-    DisplayStringPointLog([615.454],~The Flames of Sovereignty engulf the battlefield, increasing the fire resistance of the channeler's allies while reducing those of foes!~)
+    DisplayStringPointLog([615.454],~统御之焰席卷战场，提高引导者盟友的火焰抗性，同时降低敌人的火焰抗性！~)
     Continue()
 END
 

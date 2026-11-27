@@ -2,5 +2,5 @@ IF
 	Clicked([0])
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This massive glass container appears to be full of the a silver fluid. Horrifyingly, a malformed creature—possibly still living—is suspended within.~)
+	DisplayStringHead(Myself,~这个巨大的玻璃容器似乎装满了银色液体。令人毛骨悚然的是，一只畸形生物悬浮在其中——它可能还活着。~)
 END

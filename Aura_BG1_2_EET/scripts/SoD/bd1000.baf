@@ -40,5 +40,5 @@ THEN
   RESPONSE #50
     SetGlobal("bd_mdd016b_c0aura","bd1000",1)
     SetGlobalTimer("bd_mdd016b_timer","bd1000",ONE_ROUND)
-    DisplayStringHead("c0aura",~She's... very convincing. It's almost frightening.~)
+    DisplayStringHead("c0aura",~她……太有说服力了。几乎让人害怕。~)
 END

@@ -20,7 +20,7 @@ THEN
         ActionOverride("C0Dedal",ApplyDamagePercent("Aura Golem 2",50,SLASHING))
         SmallWait(5)
         ActionOverride("Aura Golem 2",SetSequence(SEQ_SLEEP))
-        DisplayStringHead("C0Dedal",~Aaargh!~)
+        DisplayStringHead("C0Dedal",~啊啊啊！~)
         ActionOverride("C0Aura",Face(N))
         ActionOverride("C0Dedal",Face(E))
         ActionOverride("C0Dedal",JumpToPoint([1020.670]))

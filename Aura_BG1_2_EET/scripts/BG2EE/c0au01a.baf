@@ -7,7 +7,7 @@ IF
 	!Global("C0AU01Portal","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This mechanical portal appears to be connected to the four generators at its side. It is currently inactive.~)
+	DisplayStringHead(Myself,~这座机械传送门似乎与旁边的四台发电机相连。目前处于未激活状态。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Portal","C0AU01",1)
-	DisplayStringHead(Myself,~This mechanical portal appears to be connected to the four generators at its side. It is currently inactive.~)
+	DisplayStringHead(Myself,~这座机械传送门似乎与旁边的四台发电机相连。目前处于未激活状态。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END

@@ -16,7 +16,7 @@ THEN
 	ActionOverride("c0akoko",FaceObject(Player1))
 	ActionOverride(Player1,FaceObject("c0akoko"))
 	SmallWait(5)
-	DisplayStringHead("c0akoko",~*meow!*~ [CAT01])
+	DisplayStringHead("c0akoko",~*喵！*~ [CAT01])
 	Wait(1)
 	GiveItemCreate("C0AUCAT2",Player1,0,0,0)
 	ActionOverride("c0akoko",DestroySelf())

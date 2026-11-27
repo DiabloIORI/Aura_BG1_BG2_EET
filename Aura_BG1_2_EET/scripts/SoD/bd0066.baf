@@ -6,5 +6,5 @@ IF
 THEN
 	RESPONSE #100
 		SetGlobal("BD_NPC02","MYAREA",1)
-		DisplayStringHead("C0Aura",~Wow, what a mess. There's few forces other than magic that could do this much damage.~)
+		DisplayStringHead("C0Aura",~哇，真是一团糟。除了魔法，很少有力量能造成这么大的破坏。~)
 END

@@ -1164,28 +1164,28 @@ IF
 THEN
 	RESPONSE #25
 	SmallWait(5)
-	DisplayStringHead(Myself,~Recharging~)
+	DisplayStringHead(Myself,~充能中~)
 	CreateVisualEffectObject("spsmkjet",Myself)
 	SetGlobal("Recharging","LOCALS",1)
 	ApplySpellRES("c0auto1",Myself)
 	SetGlobalTimer("RechargeTimer","LOCALS",6)
 	RESPONSE #25
 	SmallWait(5)
-	DisplayStringHead(Myself,~Recharging~)
+	DisplayStringHead(Myself,~充能中~)
 	CreateVisualEffectObject("spsmkjet",Myself)
 	SetGlobal("Recharging","LOCALS",1)
 	ApplySpellRES("c0auto1",Myself)
 	SetGlobalTimer("RechargeTimer","LOCALS",12)
 	RESPONSE #25
 	SmallWait(5)
-	DisplayStringHead(Myself,~Recharging~)
+	DisplayStringHead(Myself,~充能中~)
 	CreateVisualEffectObject("spsmkjet",Myself)
 	SetGlobal("Recharging","LOCALS",1)
 	ApplySpellRES("c0auto1",Myself)
 	SetGlobalTimer("RechargeTimer","LOCALS",18)
 	RESPONSE #25
 	SmallWait(5)
-	DisplayStringHead(Myself,~Recharging~)
+	DisplayStringHead(Myself,~充能中~)
 	CreateVisualEffectObject("spsmkjet",Myself)
 	SetGlobal("Recharging","LOCALS",1)
 	ApplySpellRES("c0auto1",Myself)
@@ -1201,7 +1201,7 @@ THEN
 	SetGlobal("Recharge","LOCALS",0)
 	SetGlobal("Recharging","LOCALS",0)
 	ApplySpellRES("c0auto3",Myself)
-	DisplayStringHead(Myself,~Recharged~)
+	DisplayStringHead(Myself,~充能完毕~)
 	CreateVisualEffectObject("sprotect",Myself)
 END
 
@@ -1211,7 +1211,7 @@ IF
 THEN
 RESPONSE #100
 	SetGlobal("Disabled","LOCALS",1)
-	DisplayStringHead(Myself,~Disabled~)
+	DisplayStringHead(Myself,~失效~)
 	ApplySpellRES("c0auto1",Myself)
 END
 
@@ -1221,7 +1221,7 @@ IF
 THEN
 RESPONSE #100
 	SetGlobal("Disabled","LOCALS",0)
-	DisplayStringHead(Myself,~Re-enabled~)
+	DisplayStringHead(Myself,~重新启用~)
 	ApplySpellRES("c0auto3",Myself)
 END
 
@@ -1235,7 +1235,7 @@ IF
 THEN
 RESPONSE #100
 	SetGlobal("Berserk","LOCALS",1)
-	DisplayStringHead(Myself,~Lost control~)
+	DisplayStringHead(Myself,~失控~)
 	ReallyForceSpellRES("c0auto2",Myself)
 END
 
@@ -1248,7 +1248,7 @@ IF
 THEN
 RESPONSE #100
 	SetGlobal("Berserk","LOCALS",0)
-	DisplayStringHead(Myself,~Regained control~)
+	DisplayStringHead(Myself,~恢复控制~)
 	ReallyForceSpellRES("c0auto3",Myself)
 END
 

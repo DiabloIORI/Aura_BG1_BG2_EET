@@ -7,7 +7,7 @@ IF
 	Global("C0AU01Desk","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~Various tools, writing implements and design schematics are scattered across this oaken desk.~)
+	DisplayStringHead(Myself,~这张橡木桌上散落着各种工具、书写用具和设计图。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Desk","C0AU01",1)
-	DisplayStringHead(Myself,~Various tools, writing implements and design schematics are scattered across this oaken desk.~)
+	DisplayStringHead(Myself,~这张橡木桌上散落着各种工具、书写用具和设计图。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END
@@ -29,5 +29,5 @@ IF
 	GlobalGT("C0AU01Desk","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~Various tools, writing implements and design schematics are scattered across this oaken desk.~)
+	DisplayStringHead(Myself,~这张橡木桌上散落着各种工具、书写用具和设计图。~)
 END

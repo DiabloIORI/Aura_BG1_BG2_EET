@@ -4,6 +4,6 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("Hostile","LOCALS",1)
-    DisplayStringHead(Myself,~"Omnes ad Interitus!"~)
+    DisplayStringHead(Myself,~“万物归于寂灭！”~)
     Enemy()
 END

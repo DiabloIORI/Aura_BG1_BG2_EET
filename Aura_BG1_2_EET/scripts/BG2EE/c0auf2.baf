@@ -34,15 +34,15 @@ THEN
         Wait(2)
         ActionOverride("C0AGOL01",Face(NE))
         Wait(4)
-		DisplayStringHead("C0AEINT3",~"Activate the Eye."~)
+		DisplayStringHead("C0AEINT3",~“启动灵眸。”~)
 		Wait(2)
 		ActionOverride("C0AGOL01",ForceSpellRES("C0AQEF7",Myself))
 		Wait(5)
-		DisplayStringHead(Player1,~You feel something oddly disconcerting as you realize that magic has suddenly ceased to function in the area.~)
+		DisplayStringHead(Player1,~你意识到这片区域的魔法突然失效，心中涌起一阵异样的不安。~)
 		Wait(2)
-		DisplayStringHead("C0AEINT3",~"Capture Aurelia Glimmershine alive if possible. Make certain to kill the godspawn <CHARNAME>. Other elements are inconsequential."~)
+		DisplayStringHead("C0AEINT3",~“尽可能活捉奥蕾莉亚·荧烁。务必杀死神裔<CHARNAME>。其他人无关紧要。”~)
 		Wait(2)
-		DisplayStringHead("C0AEINT3",~"Omnes ad Interitus!"~)
+		DisplayStringHead("C0AEINT3",~“万物归于寂灭！”~)
 		Wait(2)
 		ActionOverride("C0AEINT3",Enemy())
 		EndCutSceneMode()
@@ -69,7 +69,7 @@ THEN
 	RESPONSE #100
 	SetGlobal("C0AuraBG2Quest1FinalEncounter","GLOBAL",0)
 	ActionOverride("C0AGOL01",ForceSpellRES("C0AQEF7",Myself))
-	DisplayStringHead(Player1,~You feel something oddly disconcerting as you realize that magic has suddenly ceased to function in the area.~)
+	DisplayStringHead(Player1,~你意识到这片区域的魔法突然失效，心中涌起一阵异样的不安。~)
 END
 
 IF

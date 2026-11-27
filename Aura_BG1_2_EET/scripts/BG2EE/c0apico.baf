@@ -22,46 +22,46 @@ IF
 	RealGlobalTimerExpired("C0APicoTalkTimer","LOCALS")
 THEN
   RESPONSE #10
-	DisplayStringHead("C0APico",~Where's that darned capacitor? I really need to clean up after myself...~)
+	DisplayStringHead("C0APico",~那个该死的电容器跑哪儿去了？我真该收拾一下自己的烂摊子……~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~Garl's gold, I'm hungry. Could really use a turnip.~)
+	DisplayStringHead("C0APico",~加尔的黄金啊，我饿了。真想吃点芜菁。~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~You hungry, Koko?~)
+	DisplayStringHead("C0APico",~你饿了吗，可可？~)
 	Wait(1)
-	DisplayStringHead("C0AKoko",~*meow*~ [CAT01])
+	DisplayStringHead("C0AKoko",~*喵*~ [CAT01])
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~*sigh* Time to polish the telescope glass again...~)
+	DisplayStringHead("C0APico",~*叹气* 又该擦拭望远镜镜片了……~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~Maybe miss Aura will let me use the alembic next time.~)
+	DisplayStringHead("C0APico",~也许奥拉小姐下次会让我用蒸馏器。~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~Need to make sure that cat doesn't scratch up miss Aura's paintings...~)
+	DisplayStringHead("C0APico",~得看好那只猫，别让它抓坏奥拉小姐的画……~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~*whistles*~ [GNOMEM04])
+	DisplayStringHead("C0APico",~*吹口哨*~ [GNOMEM04])
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~One gram of glow powder and some quicksilver...~)
+	DisplayStringHead("C0APico",~一克荧光粉，再加点水银……~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
 	SetSequence(SEQ_DAMAGE)
-	DisplayStringHead("C0APico",~*achoo!*~)
+	DisplayStringHead("C0APico",~*阿嚏！*~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
   RESPONSE #10
-	DisplayStringHead("C0APico",~Ooh, is the turnip stew ready yet?~)
+	DisplayStringHead("C0APico",~哦，芜菁炖菜好了吗？~)
 	RealSetGlobalTimer("C0APicoTalkTimer","LOCALS",ONE_TURN)
 	Continue()
 END

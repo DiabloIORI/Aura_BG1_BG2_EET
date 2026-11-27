@@ -2,7 +2,7 @@ IF
 Global("C0AuraQuest1","GLOBAL",1)
 THEN
 RESPONSE #100
-AddJournalEntry(~The Package
-I've gained the company of Aura, a Lantanese gnome inventor and artificer. She's agreed to aid me in my mission, but has also requested that we visit the Adventurer's Mart to pick up an important package containing components for an invention she's working on. We should stop by the shop when we have a chance.~,QUEST)
+AddJournalEntry(~包裹
+兰檀侏儒发明家兼奇械师奥拉加入了我的队伍。她同意协助我完成任务，但也请我们前往冒险者市场，领取一个重要包裹，里面装着她正在制作的发明所需的元件。有机会时，我们应该去一趟那家店。~,QUEST)
 SetGlobal("C0AuraQuest1","GLOBAL",2)
 END

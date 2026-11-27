@@ -76,7 +76,7 @@ IF
 	AreaCheck("AR1000")
 THEN
   RESPONSE #100
-	DisplayStringHead(Player1,~You feel the effects of anti-magic dissipating.~)
+	DisplayStringHead(Player1,~你感到反魔法的效果正在消散。~)
 	SetGlobal("C0AuraBG2Quest1FinalEncounter","GLOBAL",1)
 	ActionOverride(Player1,ApplySpellRES("C0AQEF8",Myself))
     ForceRandomEncounterEntry("C0AUF2","Entrance1")
@@ -87,7 +87,7 @@ IF
     Global("C0GolemEyeBroken","GLOBAL",0)
 THEN
 	RESPONSE #100
-		DisplayStringHead(Player1,~You feel the effects of anti-magic dissipating.~)
+		DisplayStringHead(Player1,~你感到反魔法的效果正在消散。~)
 		SetGlobal("C0GolemEyeBroken","GLOBAL",1)
 		ActionOverride(Player1,ApplySpellRES("C0AQEF8",Myself))
 END

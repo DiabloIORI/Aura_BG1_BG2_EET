@@ -26,7 +26,7 @@ IF
   Die()
 THEN
   RESPONSE #100
-	DisplayString(Myself,~*drops potion of explosion*~)
+	DisplayString(Myself,~*扔下爆炸药水*~)
 	Wait(2)
     ReallyForceSpellDead(Myself,TRAP_FIREBALL)
 END

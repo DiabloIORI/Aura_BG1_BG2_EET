@@ -7,7 +7,7 @@ IF
 	Global("C0AU01Clock","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This strange flame changes its colour depending on the time of day.~)
+	DisplayStringHead(Myself,~这团奇异的火焰会随一天中的时辰改变颜色。~)
 END
 
 IF
@@ -19,7 +19,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("C0AU01Clock","C0AU01",1)
-	DisplayStringHead(Myself,~This strange flame changes its colour depending on the time of day.~)
+	DisplayStringHead(Myself,~这团奇异的火焰会随一天中的时辰改变颜色。~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogOverride("c0au01tk",Player1))
 END
@@ -29,5 +29,5 @@ IF
 	GlobalGT("C0AU01Clock","C0AU01",0)
 THEN
 	RESPONSE #100
-	DisplayStringHead(Myself,~This strange flame changes its colour depending on the time of day.~)
+	DisplayStringHead(Myself,~这团奇异的火焰会随一天中的时辰改变颜色。~)
 END

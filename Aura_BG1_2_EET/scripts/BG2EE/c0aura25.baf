@@ -15,7 +15,7 @@ IF
 	HasItemEquiped("c0aubo1b",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter II.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 II。）~ [GAM_11])
 	TransformItem("c0aubo1a","c0aubo2a")
 	TransformItem("c0aubo1b","c0aubo2b")
 	EquipRanged()
@@ -29,7 +29,7 @@ IF
 	HasItemEquiped("c0aubo2c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter III.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 III。）~ [GAM_11])
 	TransformItem("c0aubo2a","c0aubo3a")
 	TransformItem("c0aubo2b","c0aubo3b")
 	TransformItem("c0aubo2c","c0aubo3c")
@@ -44,7 +44,7 @@ IF
 	HasItemEquiped("c0aubo3c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter IV.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 IV。）~ [GAM_11])
 	TransformItem("c0aubo3a","c0aubo4a")
 	TransformItem("c0aubo3b","c0aubo4b")
 	TransformItem("c0aubo3c","c0aubo4c")
@@ -59,7 +59,7 @@ IF
 	HasItemEquiped("c0aubo4c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Aura has upgraded her bow to Sunshooter V.)~ [GAM_11])
+	DisplayStringHead(Myself,~（奥拉已把弓升级为太阳射手 V。）~ [GAM_11])
 	TransformItem("c0aubo4a","c0aubo5a")
 	TransformItem("c0aubo4b","c0aubo5b")
 	TransformItem("c0aubo4c","c0aubo5c")
@@ -74,7 +74,7 @@ IF
 	HasItemEquiped("c0aubo5c",Myself)
 THEN
 RESPONSE #100
-	DisplayStringHead(Myself,~(Grand Artifice: Aura has upgraded her bow to the Perfect Sunshooter.)~ [GAM_11])
+	DisplayStringHead(Myself,~（大奇械师：奥拉已把弓升级为完美太阳射手。）~ [GAM_11])
 	TransformItem("c0aubo5a","c0aubo6")
 	TransformItem("c0aubo5b","c0aubo6")
 	TransformItem("c0aubo5c","c0aubo6")

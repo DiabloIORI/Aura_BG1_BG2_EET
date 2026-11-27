@@ -22,5 +22,5 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("C02AuraCryptComment","bd0120",2)
-	DisplayStringHead("C0Aura",~Ugh. Glad that's over. I could really do with a cup of tea to warm up right now. Or maybe some hot cocoa. Mmm...~)
+	DisplayStringHead("C0Aura",~呃，总算结束了。我现在真想喝杯热茶暖暖身子。或者来点热可可。嗯……~)
 END

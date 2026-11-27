@@ -6,5 +6,5 @@ IF
 THEN
 	RESPONSE #100
 		SetGlobal("BD_NPC01","MYAREA",1)
-		DisplayStringHead("C0Aura",~Uh oh. Dead magic zone. I thought something was off about the air here when we walked in.~)
+		DisplayStringHead("C0Aura",~不好。死魔法区。我就说刚进来时这里的空气怎么不对劲。~)
 END

@@ -13,11 +13,11 @@ THEN
 	TakePartyItem("C0DGCoin")
 	DestroyItem("C0DGCoin")
 	CreateVisualEffectObject("SPFLESHS","C0Aura")
-	DisplayString("C0Aura",~(The Gold Coin given to Aura by the little girl glows and vanishes.)~)
+	DisplayString("C0Aura",~（小女孩送给奥拉的金币发出光芒，随后消失了。）~)
 	Wait(1)
 	PlaySound("EFF_P10")
 	ApplySpellRES("C0DGSPL1","C0Aura")
-	DisplayString("C0Aura",~(Aura has gained a permanent +1 bonus to Luck and Saving Throws.)~)
+	DisplayString("C0Aura",~（奥拉的幸运与豁免检定永久获得 +1 加值。）~)
 	Wait(1)
 	ActionOverride("C0Aura",StartDialogNoSet(Player1))
 END
